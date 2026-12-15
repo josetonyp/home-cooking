@@ -1,0 +1,56 @@
+{
+  "id": "classic-cheesecake",
+  "slug": "classic-cheesecake",
+  "title": "Classic Baked Cheesecake with Zwieback Crust",
+  "original_title": "Cheese Cake",
+  "source_language": "de",
+  "source_file": "Recipe_Cheese_cake.pdf",
+  "source_type": "family_recipe",
+  "description": "A European-style baked cheesecake on a sweet Zwieback-crumb base, flavored with vanilla and orange zest, finished with a soured-cream topping.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 55,
+  "total_time_min": 75,
+  "difficulty": "easy",
+  "category": "dessert",
+  "cuisine": "European",
+  "tags": ["cheesecake", "baked", "dessert", "vanilla"],
+  "allergens": ["gluten", "milk", "eggs"],
+  "image": {
+    "url": "images/recipes/classic-cheesecake.webp",
+    "thumb_url": "images/recipes/thumbs/classic-cheesecake.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Small springform pan (~14 cm)",
+    "Food processor",
+    "Mixing bowls",
+    "Whisk"
+  ],
+  "ingredients": [
+    { "name": "Zwieback biscuits", "quantity": 4, "unit": "pcs", "preparation": "or substitute with Leibniz biscuits or ladyfingers", "aisle": "bakery", "optional": false, "pantry_staple": false },
+    { "name": "unsalted butter", "quantity": 25, "unit": "g", "preparation": "melted", "aisle": "dairy", "optional": false, "pantry_staple": false },
+    { "name": "sugar", "quantity": 1, "unit": "tbsp", "preparation": "for the crust", "aisle": "pantry", "optional": false, "pantry_staple": true },
+    { "name": "cream cheese", "quantity": 200, "unit": "g", "preparation": "room temperature", "aisle": "dairy", "optional": false, "pantry_staple": false },
+    { "name": "sour cream (Schmand)", "quantity": 70, "unit": "ml", "preparation": "for the filling", "aisle": "dairy", "optional": false, "pantry_staple": false },
+    { "name": "vanilla sugar or extract", "quantity": 1, "unit": "tsp", "preparation": "", "aisle": "spices", "optional": false, "pantry_staple": false },
+    { "name": "orange zest", "quantity": 1, "unit": "tsp", "preparation": "from 1 orange", "aisle": "produce", "optional": false, "pantry_staple": false },
+    { "name": "eggs", "quantity": 1, "unit": "pcs", "preparation": "", "aisle": "dairy", "optional": false, "pantry_staple": false },
+    { "name": "sugar", "quantity": 60, "unit": "g", "preparation": "for the filling", "aisle": "pantry", "optional": false, "pantry_staple": true },
+    { "name": "sour cream (Schmand)", "quantity": 1, "unit": "small tub", "preparation": "for the topping", "aisle": "dairy", "optional": false, "pantry_staple": false },
+    { "name": "icing sugar", "quantity": 1, "unit": "tbsp", "preparation": "sifted, for the topping", "aisle": "pantry", "optional": false, "pantry_staple": false }
+  ],
+  "steps": [
+    { "step_number": 1, "title": "Make the crust", "instruction": "Pulse the Zwieback in a food processor to fine crumbs. Mix with melted butter and sugar, press onto the base of a small springform pan, and pre-bake at 180°C for 5–8 minutes until the edges are lightly brown. Remove and let cool a little.", "timer_min": 8 },
+    { "step_number": 2, "title": "Mix the filling", "instruction": "In a bowl, combine the cream cheese, sour cream, vanilla, orange zest, egg, and sugar until smooth.", "timer_min": null },
+    { "step_number": 3, "title": "Bake the cheesecake", "instruction": "Pour the filling onto the pre-baked crust. If using a springform pan, wrap the outside in foil in case it leaks. Bake at 170°C for about 40 minutes — the center (about the size of a 1-euro coin) should still wobble slightly when done.", "timer_min": 40 },
+    { "step_number": 4, "title": "Add the topping", "instruction": "Whisk the sour cream with the sifted icing sugar. About 10 minutes before the end of baking, spread the topping over the cheesecake and finish baking.", "timer_min": 10 }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "If substituting Leibniz biscuits or ladyfingers for the Zwieback, reduce the sugar in the crust — those biscuits are already sweeter.",
+    "Scaled to roughly 1/3 of the original 26 cm springform recipe. Use a small springform pan or a loaf tin."
+  ],
+  "needs_review": true,
+  "review_notes": "Scaled down from original 26 cm springform (about 12 portions) to 4 portions — roughly 1/3 ratios. Egg count rounded from 1 egg (exact proportion was 1 egg = original 3 eggs × 1/3). First bake may need the egg to be adjusted (use 1 large or 1.5 medium egg to keep the filling set correctly)."
+}

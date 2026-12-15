@@ -1,0 +1,70 @@
+{
+  "id": "fruity-curry-chicken",
+  "slug": "fruity-curry-chicken",
+  "title": "Fruity Curry Chicken with Broccoli and Sesame Basmati Rice",
+  "original_title": "Frugtig karrykylling med broccoli og basmatiris med sesam",
+  "source_language": "da",
+  "source_file": "MarleySpoon_Frugtig_karrykylling.pdf",
+  "source_type": "marley_spoon",
+  "description": "A creamy curry sauce with tender chicken, fruity apple pieces, crisp broccoli, and a hint of ginger — served over basmati rice with black sesame seeds.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "total_time_min": 40,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "European-fusion",
+  "tags": ["chicken", "curry", "rice", "quick"],
+  "allergens": ["milk", "mustard", "sesame"],
+  "image": {
+    "url": "images/recipes/fruity-curry-chicken.webp",
+    "thumb_url": "images/recipes/thumbs/fruity-curry-chicken.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "2 medium pots",
+    "Immersion blender",
+    "Measuring cup",
+    "Sieve or colander"
+  ],
+  "ingredients": [
+    { "name": "onions", "quantity": 2, "unit": "pcs", "preparation": "peeled, halved, thinly sliced", "aisle": "produce", "optional": false, "pantry_staple": false },
+    { "name": "garlic clove", "quantity": 1, "unit": "pcs", "preparation": "peeled, finely chopped", "aisle": "produce", "optional": false, "pantry_staple": false },
+    { "name": "fresh ginger", "quantity": 1, "unit": "piece", "preparation": "peeled, finely chopped (thumb-size)", "aisle": "produce", "optional": false, "pantry_staple": false },
+    { "name": "apple", "quantity": 1, "unit": "pcs", "preparation": "peeled, cored, diced", "aisle": "produce", "optional": false, "pantry_staple": false },
+    { "name": "broccoli", "quantity": 1, "unit": "pcs", "preparation": "cut into 3 cm florets", "aisle": "produce", "optional": false, "pantry_staple": false },
+    { "name": "chicken breast fillets", "quantity": 2, "unit": "packets", "preparation": "patted dry, cubed into 2–3 cm pieces", "aisle": "protein", "optional": false, "pantry_staple": false },
+    { "name": "basmati rice", "quantity": 300, "unit": "g", "preparation": "rinsed until water runs clear", "aisle": "pantry", "optional": false, "pantry_staple": false },
+    { "name": "madras curry powder", "quantity": 2, "unit": "small packets", "preparation": "", "aisle": "spices", "optional": false, "pantry_staple": false },
+    { "name": "vegetable stock powder", "quantity": 1, "unit": "small packet", "preparation": "", "aisle": "pantry", "optional": false, "pantry_staple": false },
+    { "name": "crème fraîche", "quantity": 1, "unit": "tub", "preparation": "", "aisle": "dairy", "optional": false, "pantry_staple": false },
+    { "name": "black sesame seeds", "quantity": 10, "unit": "g", "preparation": "", "aisle": "spices", "optional": false, "pantry_staple": false },
+    { "name": "butter", "quantity": 1, "unit": "tbsp", "preparation": "", "aisle": "dairy", "optional": false, "pantry_staple": true },
+    { "name": "vegetable oil", "quantity": 2, "unit": "tbsp", "preparation": "", "aisle": "pantry", "optional": false, "pantry_staple": true },
+    { "name": "salt", "quantity": 1, "unit": "to taste", "preparation": "", "aisle": "spices", "optional": false, "pantry_staple": true },
+    { "name": "black pepper", "quantity": 1, "unit": "to taste", "preparation": "", "aisle": "spices", "optional": false, "pantry_staple": true }
+  ],
+  "steps": [
+    { "step_number": 1, "title": "Prep the vegetables", "instruction": "Peel and thinly slice the onions. Peel and finely chop the garlic and ginger. Peel the apple, core it, and dice into small cubes. Cut the broccoli into 3 cm florets.", "timer_min": null },
+    { "step_number": 2, "title": "Sear the chicken", "instruction": "Pat the chicken dry, cube it, and sear in a medium pot with 2 tbsp oil over medium heat for 2–3 minutes. Season with salt and pepper, remove, and set aside. Bring 600 ml salted water to a boil in a separate pot for the rice.", "timer_min": 5 },
+    { "step_number": 3, "title": "Start the sauce", "instruction": "In the same chicken pot, melt 1 tbsp butter and sauté the onion, garlic, ginger, and apple for 2–3 minutes. Stir in the curry powder, then the stock powder with 300 ml water.", "timer_min": 5 },
+    { "step_number": 4, "title": "Cook the rice", "instruction": "Rinse the basmati rice under running water until the water runs clear. Add to the boiling water, cover, and cook on low for 10–12 minutes until the water is absorbed. Turn off the heat and let it rest, covered, for 5 more minutes.", "timer_min": 17 },
+    { "step_number": 5, "title": "Cook the broccoli", "instruction": "Bring lightly salted water to a boil in a third pot. Add the broccoli florets and cook for about 3 minutes — they should still have bite. Drain in a sieve.", "timer_min": 3 },
+    { "step_number": 6, "title": "Finish the sauce", "instruction": "Stir the crème fraîche into the sauce. Blend with an immersion blender until smooth and creamy. Return the chicken to the pot and warm through.", "timer_min": 3 },
+    { "step_number": 7, "title": "Plate", "instruction": "Fluff the rice with a fork and sprinkle with black sesame seeds. Serve the curry chicken with the broccoli on the side.", "timer_min": null }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 719,
+    "protein_g": 39.3,
+    "carbs_g": 75.8,
+    "fat_g": 27.0,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Remember to wash the vegetables thoroughly, especially leafy greens and salads."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

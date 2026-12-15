@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-15",
+  "excluded": [
+    {
+      "source_file": "20220825_Perfume Recipe Clean01 JP.pdf",
+      "reason": "non_food",
+      "notes": "Perfume formulation guide — not a culinary recipe."
+    },
+    {
+      "source_file": "GreeSeeds_Manual_de_germinados.pdf",
+      "reason": "non_food",
+      "notes": "Sprouting / germination manual, not a recipe set."
+    }
+  ]
+}

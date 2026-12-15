@@ -1,0 +1,31 @@
+{
+  "id": "korean-bibimbap-beef-spinach",
+  "slug": "korean-bibimbap-beef-spinach",
+  "title": "Korean Bibimbap with Ground Beef and Spinach",
+  "original_title": "Koreanisches Bibimbap mit Rinderhack und Spinat",
+  "source_language": "de",
+  "source_file": "Koreanisches Bibimbap mit Rinderhack und Spinat.pdf",
+  "source_type": "marley_spoon",
+  "description": "This traditional Korean dish is served unmixed. Each element — fine jasmine rice, fried carrots, mushrooms, and spinach, crispy ground beef, and soybean chili paste — has its place in the bowl before everything is stirred together just before eating.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "total_time_min": 40,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Korean",
+  "tags": ["rice", "beef", "spinach", "asian"],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/korean-bibimbap-beef-spinach.webp",
+    "thumb_url": "images/recipes/thumbs/korean-bibimbap-beef-spinach.webp",
+    "source": "placeholder"
+  },
+  "equipment": [],
+  "ingredients": [],
+  "steps": [],
+  "nutrition_per_serving": null,
+  "tips": [],
+  "needs_review": true,
+  "review_notes": "Cross-scan defect: page 1 of the source PDF carries the Bibimbap title, description, timing, and servings, but page 2 (the ingredients + steps) belongs to a different Marley Spoon card (Hokkaido squash, red beet, onions, lemon-poppyseed dressing, pistachios). Ingredients and steps have been left empty intentionally. A human needs to locate the matching page 2 (a second Marley Spoon card titled 'Koreanisches Bibimbap') or re-source the recipe before this card can ship. Title, description, and timing are preserved so the entry still appears in the Search index."
+}

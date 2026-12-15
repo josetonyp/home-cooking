@@ -1,0 +1,21 @@
+{
+  "name": "home-cooking",
+  "private": true,
+  "type": "module",
+  "version": "0.0.1",
+  "description": "Family cookbook PWA served from GitHub Pages. See MISSION.md.",
+  "scripts": {
+    "serve": "python3 -m http.server 8080 --bind 127.0.0.1",
+    "test": "node --test tests/js/*.mjs",
+    "lint": "echo 'lint: no-op in skeleton — wire eslint/biome in a factory issue'",
+    "typecheck": "echo 'typecheck: no-op in skeleton — wire tsc --allowJs in a factory issue'",
+    "e2e": "playwright test",
+    "e2e:install": "playwright install --with-deps chromium",
+    "build:index": "python3 scripts/build_index.py",
+    "check:sim-purity": "python3 scripts/check_sim_purity.py",
+    "validate": "npm run check:sim-purity && npm test && npm run build:index && npm run e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}

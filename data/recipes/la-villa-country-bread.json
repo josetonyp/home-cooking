@@ -1,0 +1,50 @@
+{
+  "id": "la-villa-country-bread",
+  "slug": "la-villa-country-bread",
+  "title": "La Villa Country Bread",
+  "original_title": "Country bread",
+  "source_language": "en",
+  "source_file": "EN_OCR_1_N2023-02-27_231839.pdf",
+  "source_type": "cooking_class_booklet",
+  "description": "A rustic half-wheat half-plain-flour loaf from the La Villa Mysore cooking classes — long fermentation, steam in the oven, classic crumb.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 50,
+  "total_time_min": 190,
+  "difficulty": "medium",
+  "category": "bread",
+  "cuisine": "European",
+  "tags": ["bread", "yeast", "half-wholemeal"],
+  "allergens": ["gluten"],
+  "image": {
+    "url": "images/recipes/la-villa-country-bread.webp",
+    "thumb_url": "images/recipes/thumbs/la-villa-country-bread.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Stand mixer with dough hook (or large mixing bowl)",
+    "Baking tray",
+    "Small oven-safe bowl for steam"
+  ],
+  "ingredients": [
+    { "name": "plain flour (maida)", "quantity": 250, "unit": "g", "preparation": "", "aisle": "pantry", "optional": false, "pantry_staple": false },
+    { "name": "whole wheat flour (atta)", "quantity": 250, "unit": "g", "preparation": "", "aisle": "pantry", "optional": false, "pantry_staple": false },
+    { "name": "fresh yeast", "quantity": 20, "unit": "g", "preparation": "", "aisle": "bakery", "optional": false, "pantry_staple": false },
+    { "name": "fine salt", "quantity": 10, "unit": "g", "preparation": "", "aisle": "spices", "optional": false, "pantry_staple": true },
+    { "name": "water", "quantity": 350, "unit": "g", "preparation": "approximately — add as needed", "aisle": "pantry", "optional": false, "pantry_staple": true }
+  ],
+  "steps": [
+    { "step_number": 1, "title": "First knead (no salt)", "instruction": "Put all the ingredients EXCEPT the salt in the mixing bowl. Knead on the lowest speed for 10–12 minutes. Add water gradually if the dough feels dry.", "timer_min": 12 },
+    { "step_number": 2, "title": "Add the salt", "instruction": "Add the salt and knead for a further 3–4 minutes on the lowest speed.", "timer_min": 4 },
+    { "step_number": 3, "title": "Ferment", "instruction": "Keep the dough in the mixing bowl, cover with a clean cotton cloth, and let it rise for 60–90 minutes until roughly doubled.", "timer_min": 75 },
+    { "step_number": 4, "title": "Scale and shape", "instruction": "Turn the dough out, cut to the desired loaf weight, and place on a baking tray dusted with flour.", "timer_min": 5 },
+    { "step_number": 5, "title": "Final proof", "instruction": "Cover the shaped loaves with a cotton cloth and let them proof for 60–90 minutes.", "timer_min": 75 },
+    { "step_number": 6, "title": "Bake with steam", "instruction": "Preheat the oven to 250°C. Place a small bowl of water on the lower rack to create steam. Score the loaves and bake for 45–60 minutes until the crust is deep golden and the loaf sounds hollow when tapped underneath.", "timer_min": 50 }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "One of five recipes from the La Villa Mysore cooking-class booklet — see also Pâte Feuilletée, Mango Tatin, Quiche Base, and Floating Island."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,164 @@
+{
+  "generated_at": "2026-12-15T14:17:17+00:00",
+  "recipe_count": 5,
+  "recipes": [
+    {
+      "id": "classic-cheesecake",
+      "slug": "classic-cheesecake",
+      "title": "Classic Baked Cheesecake with Zwieback Crust",
+      "original_title": "Cheese Cake",
+      "category": "dessert",
+      "cuisine": "European",
+      "total_time_min": 75,
+      "servings": 4,
+      "tags": [
+        "cheesecake",
+        "baked",
+        "dessert",
+        "vanilla"
+      ],
+      "allergens": [
+        "gluten",
+        "milk",
+        "eggs"
+      ],
+      "needs_review": true,
+      "thumb_url": "images/recipes/thumbs/classic-cheesecake.webp",
+      "ingredient_names": [
+        "Zwieback biscuits",
+        "unsalted butter",
+        "sugar",
+        "cream cheese",
+        "sour cream (Schmand)",
+        "vanilla sugar or extract",
+        "orange zest",
+        "eggs",
+        "sugar",
+        "sour cream (Schmand)",
+        "icing sugar"
+      ]
+    },
+    {
+      "id": "fruity-curry-chicken",
+      "slug": "fruity-curry-chicken",
+      "title": "Fruity Curry Chicken with Broccoli and Sesame Basmati Rice",
+      "original_title": "Frugtig karrykylling med broccoli og basmatiris med sesam",
+      "category": "main",
+      "cuisine": "European-fusion",
+      "total_time_min": 40,
+      "servings": 4,
+      "tags": [
+        "chicken",
+        "curry",
+        "rice",
+        "quick"
+      ],
+      "allergens": [
+        "milk",
+        "mustard",
+        "sesame"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/fruity-curry-chicken.webp",
+      "ingredient_names": [
+        "onions",
+        "garlic clove",
+        "fresh ginger",
+        "apple",
+        "broccoli",
+        "chicken breast fillets",
+        "basmati rice",
+        "madras curry powder",
+        "vegetable stock powder",
+        "crème fraîche",
+        "black sesame seeds",
+        "butter",
+        "vegetable oil",
+        "salt",
+        "black pepper"
+      ]
+    },
+    {
+      "id": "korean-bibimbap-beef-spinach",
+      "slug": "korean-bibimbap-beef-spinach",
+      "title": "Korean Bibimbap with Ground Beef and Spinach",
+      "original_title": "Koreanisches Bibimbap mit Rinderhack und Spinat",
+      "category": "main",
+      "cuisine": "Korean",
+      "total_time_min": 40,
+      "servings": 4,
+      "tags": [
+        "rice",
+        "beef",
+        "spinach",
+        "asian"
+      ],
+      "allergens": [],
+      "needs_review": true,
+      "thumb_url": "images/recipes/thumbs/korean-bibimbap-beef-spinach.webp",
+      "ingredient_names": []
+    },
+    {
+      "id": "la-villa-country-bread",
+      "slug": "la-villa-country-bread",
+      "title": "La Villa Country Bread",
+      "original_title": "Country bread",
+      "category": "bread",
+      "cuisine": "European",
+      "total_time_min": 190,
+      "servings": 4,
+      "tags": [
+        "bread",
+        "yeast",
+        "half-wholemeal"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/la-villa-country-bread.webp",
+      "ingredient_names": [
+        "plain flour (maida)",
+        "whole wheat flour (atta)",
+        "fresh yeast",
+        "fine salt",
+        "water"
+      ]
+    },
+    {
+      "id": "pissaladiere",
+      "slug": "pissaladiere",
+      "title": "Pissaladière (French Onion & Anchovy Flatbread)",
+      "original_title": "Pissaladière",
+      "category": "main",
+      "cuisine": "French",
+      "total_time_min": 70,
+      "servings": 4,
+      "tags": [
+        "bread",
+        "savory-bake",
+        "mediterranean",
+        "onion"
+      ],
+      "allergens": [
+        "gluten",
+        "fish"
+      ],
+      "needs_review": true,
+      "thumb_url": "images/recipes/thumbs/pissaladiere.webp",
+      "ingredient_names": [
+        "plain flour",
+        "fresh yeast",
+        "acacia honey",
+        "olive oil",
+        "fine salt",
+        "lukewarm water",
+        "onions",
+        "garlic cloves",
+        "dried thyme",
+        "black olives",
+        "anchovy fillets"
+      ]
+    }
+  ]
+}

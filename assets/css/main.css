@@ -1,0 +1,247 @@
+:root {
+  --paper: #f5ecd7;
+  --cream: #faf5e6;
+  --ink: #2a241a;
+  --muted: #7a6f5f;
+  --accent: #a0522d;
+  --border: #e3d8be;
+  --max-width: 720px;
+  color-scheme: light dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family:
+    "Iowan Old Style",
+    "Palatino Linotype",
+    Palatino,
+    Georgia,
+    serif;
+  margin: 0.6rem 0;
+}
+
+#app {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem;
+  min-height: 100dvh;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border-radius: 10px;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--border);
+  background: var(--cream);
+  color: var(--ink);
+  min-height: 44px;
+}
+
+button.primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: transparent;
+}
+
+button.ghost {
+  background: transparent;
+  border-color: var(--border);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+input[type="search"],
+input[type="password"] {
+  width: 100%;
+  font: inherit;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  background: var(--cream);
+  color: var(--ink);
+  border-radius: 10px;
+  min-height: 44px;
+}
+
+/* PIN screen */
+.screen-pin {
+  margin-top: 25dvh;
+  text-align: center;
+}
+.pin-form {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 320px;
+  margin: 1rem auto;
+}
+.pin-error {
+  color: var(--accent);
+  min-height: 1.2em;
+}
+
+/* Search screen */
+.app-header {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+}
+.recipe-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+  display: grid;
+  gap: 0.75rem;
+}
+.recipe-card-btn {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 0.75rem;
+  text-align: left;
+  padding: 0.5rem;
+  background: var(--cream);
+}
+.thumb {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: var(--border);
+}
+.recipe-card-title {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+/* Recipe screen */
+.hero {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 12px;
+  background: var(--border);
+}
+.recipe-title {
+  margin-top: 0.75rem;
+}
+.servings-control {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 1rem 0;
+}
+.servings-btn {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  font-size: 1.2rem;
+}
+.servings-value {
+  min-width: 2ch;
+  text-align: center;
+  font-weight: 600;
+}
+.ingredients {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.ingredients li {
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.ing-qty {
+  font-weight: 600;
+  margin-right: 0.35rem;
+}
+.needs-review {
+  margin-top: 1rem;
+  padding: 0.6rem 0.8rem;
+  border-left: 3px solid var(--accent);
+  background: #fff6ea;
+  color: var(--ink);
+  font-size: 0.9rem;
+}
+
+/* Cooking screen */
+.cooking-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.cooking-title {
+  font-family:
+    "Iowan Old Style",
+    "Palatino Linotype",
+    Palatino,
+    Georgia,
+    serif;
+  font-size: 1rem;
+  color: var(--muted);
+}
+.step-counter {
+  color: var(--muted);
+  margin: 0;
+}
+.step-title {
+  font-size: 1.6rem;
+  margin: 0.25rem 0 0.75rem;
+}
+.step-instruction {
+  font-size: 1.15rem;
+  line-height: 1.55;
+  margin: 0 0 1.5rem;
+}
+.cooking-nav {
+  display: flex;
+  gap: 0.5rem;
+}
+.cooking-nav .primary {
+  flex: 1;
+}
+
+.fatal {
+  color: #a02020;
+  padding: 1rem;
+  white-space: pre-wrap;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1a1613;
+    --cream: #221d18;
+    --ink: #f3ead6;
+    --muted: #a69782;
+    --border: #3b322a;
+  }
+}

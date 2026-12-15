@@ -1,0 +1,59 @@
+{
+  "id": "pissaladiere",
+  "slug": "pissaladiere",
+  "title": "Pissaladière (French Onion & Anchovy Flatbread)",
+  "original_title": "Pissaladière",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-02-27_232334.pdf",
+  "source_type": "family_recipe",
+  "description": "A slow-cooked onion flatbread from Provence, topped with black olives and anchovies on a homemade yeast dough.",
+  "servings": 4,
+  "prep_time_min": 40,
+  "cook_time_min": 30,
+  "total_time_min": 70,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "French",
+  "tags": ["bread", "savory-bake", "mediterranean", "onion"],
+  "allergens": ["gluten", "fish"],
+  "image": {
+    "url": "images/recipes/pissaladiere.webp",
+    "thumb_url": "images/recipes/thumbs/pissaladiere.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Large mixing bowl",
+    "Baking sheet",
+    "Rolling pin",
+    "Large skillet",
+    "Oven"
+  ],
+  "ingredients": [
+    { "name": "plain flour", "quantity": 250, "unit": "g", "preparation": "plus extra for rolling", "aisle": "pantry", "optional": false, "pantry_staple": false },
+    { "name": "fresh yeast", "quantity": 10, "unit": "g", "preparation": "crumbled", "aisle": "bakery", "optional": false, "pantry_staple": false },
+    { "name": "acacia honey", "quantity": 1, "unit": "tsp", "preparation": "", "aisle": "pantry", "optional": false, "pantry_staple": false },
+    { "name": "olive oil", "quantity": 1, "unit": "tbsp", "preparation": "for dough, plus more for the pan", "aisle": "pantry", "optional": false, "pantry_staple": true },
+    { "name": "fine salt", "quantity": 0.25, "unit": "tsp", "preparation": "", "aisle": "spices", "optional": false, "pantry_staple": true },
+    { "name": "lukewarm water", "quantity": 165, "unit": "ml", "preparation": "approximate — add gradually", "aisle": "pantry", "optional": false, "pantry_staple": true },
+    { "name": "onions", "quantity": 250, "unit": "g", "preparation": "thinly sliced", "aisle": "produce", "optional": false, "pantry_staple": false },
+    { "name": "garlic cloves", "quantity": 1, "unit": "pcs", "preparation": "chopped", "aisle": "produce", "optional": false, "pantry_staple": false },
+    { "name": "dried thyme", "quantity": 0.25, "unit": "tsp", "preparation": "", "aisle": "spices", "optional": false, "pantry_staple": true },
+    { "name": "black olives", "quantity": 1, "unit": "handful", "preparation": "pitted", "aisle": "pantry", "optional": false, "pantry_staple": false },
+    { "name": "anchovy fillets", "quantity": 12, "unit": "g", "preparation": "drained", "aisle": "pantry", "optional": false, "pantry_staple": false }
+  ],
+  "steps": [
+    { "step_number": 1, "title": "Activate the yeast", "instruction": "Crumble the fresh yeast into a small bowl and stir it with the honey until it liquefies.", "timer_min": null },
+    { "step_number": 2, "title": "Mix the dough", "instruction": "Combine flour and salt in a large bowl, make a well, add the yeast mixture, then pour in the water gradually while mixing. Add less water at first — some flours need more, some less.", "timer_min": null },
+    { "step_number": 3, "title": "Knead", "instruction": "Knead the dough well, then work in a splash of olive oil. The dough should form a smooth, non-sticky ball. Too wet: add a tablespoon of flour and knead. Too dry: add a tablespoon of water and knead.", "timer_min": 10 },
+    { "step_number": 4, "title": "First proof", "instruction": "Cover the bowl with a towel and let the dough rise until doubled in size.", "timer_min": 60 },
+    { "step_number": 5, "title": "Cook the onions", "instruction": "Heat olive oil in a large skillet and cook the sliced onions over low heat with the chopped garlic and thyme — not just translucent, but cooked all the way through, soft and golden.", "timer_min": 25 },
+    { "step_number": 6, "title": "Shape and second proof", "instruction": "Preheat the oven to 200°C. Punch down the dough, knead briefly, roll out, and transfer to a greased baking sheet. Let it rise again briefly.", "timer_min": 15 },
+    { "step_number": 7, "title": "Top and bake", "instruction": "Spread the cooked onions over the dough. Scatter black olives and anchovy fillets on top. Bake at 200°C for 20–25 minutes until the edges are golden brown.", "timer_min": 25 }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Scaled from a family recipe sized for two baking sheets — the original yields roughly 16 portions."
+  ],
+  "needs_review": true,
+  "review_notes": "Scaling ratio approximated as 1/4 of the original family-recipe quantities (original: 1 kg flour, 1 kg onions, 50 g anchovies, 'enough for 2 baking sheets'). Verify ratios on first bake and adjust water to feel."
+}
