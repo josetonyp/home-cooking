@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:32:45+00:00",
+  "generated_at": "2026-12-15T20:14:52+00:00",
   "recipe_count": 240,
   "recipes": [
     {
@@ -32,7 +32,8 @@
         "butter",
         "superfine sugar",
         "salt"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "arabian-chickpea-salad-with-parsnip-orange-and-mint",
@@ -71,7 +72,8 @@
         "olive oil",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "ashgourd-yogurt",
@@ -108,7 +110,8 @@
         "curry leaves",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "asian-grilled-eggplant-with-peanut-satay-and-coconut-rice",
@@ -153,7 +156,8 @@
         "pepper",
         "vegetable oil",
         "water"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "asian-kale-shiitake-curry-with-yellow-curry-paste-and-cashews-9898",
@@ -191,7 +195,8 @@
         "water",
         "salt",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "asian-kale-shiitake-curry-with-yellow-curry-paste-and-cashews",
@@ -227,7 +232,8 @@
         "cashews (roasted & salted)",
         "salt",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "asparagus-fennel-risotto-with-saffron-and-lemon",
@@ -266,7 +272,8 @@
         "salt",
         "pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "baked-beef-kofta-with-tahini-sauce-on-bulgur-salad-6181",
@@ -311,7 +318,8 @@
         "sugar",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "baked-beef-kofta-with-tahini-sauce-on-bulgur-salad",
@@ -357,7 +365,8 @@
         "salt",
         "black pepper",
         "sugar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "baked-pork-meatballs-with-apple-sauce-on-potato-spinach-puree",
@@ -401,7 +410,8 @@
         "salt",
         "pepper",
         "sugar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "baked-potatoes-with-creamy-mushroom-sauce-and-green-salad",
@@ -443,7 +453,8 @@
         "salt",
         "pepper",
         "balsamic vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "baked-vegetables-on-whole-grain-rice-with-baby-spinach-and-lemon-poppy-seed-dressing",
@@ -491,7 +502,8 @@
         "olive oil",
         "mint",
         "parsley"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "baos-with-red-cabbage-and-pork-belly-with-carrot-cucumber-salad",
@@ -539,7 +551,8 @@
         "vegetable oil",
         "vinegar",
         "water"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "baos-with-vegan-chicken-schnitzel-and-teriyaki-eggplant-vegetables",
@@ -582,7 +595,8 @@
         "pepper",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "bee-sting-cake",
@@ -620,7 +634,8 @@
         "egg",
         "acacia honey",
         "almond flakes"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "beef-sausage-with-brussels-sprouts-and-truffle-potato-parsnip-puree",
@@ -660,7 +675,8 @@
         "pepper",
         "sugar",
         "water"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "beetroot-salad-with-peanut-seasoning",
@@ -697,7 +713,8 @@
         "curry leaves",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "bibimbap-with-kimchi-omelette",
@@ -737,7 +754,8 @@
         "vinegar, light",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "bio-kofte-with-lemon-hummus-and-tomato-cucumber-salad",
@@ -777,7 +795,8 @@
         "salt",
         "pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "boiled-egg-on-miso-eggplants-with-tomato-salad-and-naan-bread",
@@ -823,7 +842,8 @@
         "olive oil",
         "vinegar",
         "water"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "braised-pork-belly-with-roasted-vegetables-and-sushi-rice",
@@ -862,7 +882,8 @@
         "salt",
         "vegetable oil",
         "white vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "butternut-squash-lasagna-with-creamy-sage-sauce-tomato-and-basil-cream",
@@ -905,7 +926,8 @@
         "water",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "cantonese-tofu-and-oyster-mushroom-stir-fry-with-udon-noodles-and-hoisin-sauce",
@@ -948,7 +970,8 @@
         "black pepper",
         "vegetable oil",
         "water"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "carrot-bread",
@@ -981,7 +1004,8 @@
         "currants",
         "walnuts",
         "cumin seeds"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "carrot-halwa",
@@ -1015,7 +1039,8 @@
         "raisins",
         "almonds",
         "pistachio"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "carrot-salad-with-mung-sprouts",
@@ -1052,7 +1077,8 @@
         "curry leaves",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "cashew-masala-with-soft-boiled-eggs-and-baby-corn-over-basmati-rice",
@@ -1096,7 +1122,8 @@
         "black pepper",
         "sugar",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "cauliflower-and-mango-ceviche-style-bowl-with-quinoa-and-guacamole",
@@ -1133,7 +1160,8 @@
         "salt",
         "black pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "cauliflower-steak-mexicana-with-sweet-potato-puree-and-pico-de-gallo",
@@ -1170,7 +1198,8 @@
         "olive oil",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "chana-masala",
@@ -1205,7 +1234,8 @@
         "kasuri meethi",
         "salt",
         "sugar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "cherry-pie",
@@ -1240,7 +1270,8 @@
         "salt",
         "cornstarch",
         "milk"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "chicken-burger-with-tomato-and-salad-and-oven-baked-crushed-potatoes",
@@ -1280,7 +1311,8 @@
         "sugar",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "chicken-stroganoff-with-mushrooms-and-carrots",
@@ -1320,7 +1352,8 @@
         "parsley",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "chickpea-and-spinach-korma-with-zucchini-and-roasted-almonds",
@@ -1359,7 +1392,8 @@
         "salt",
         "black pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "chickpea-spinach-korma-with-zucchini-and-roasted-almonds-with-rice",
@@ -1398,7 +1432,8 @@
         "salt",
         "pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "chickpeas-on-beetroot-pachadi-with-coconut-masala-and-tomato-salad",
@@ -1445,7 +1480,8 @@
         "honey or sugar",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "chinese-beef-stir-fry-with-pepper-honey-sauce-and-rice",
@@ -1481,7 +1517,8 @@
         "vegetable oil",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "chinese-style-pork-stir-fry-with-sweet-and-spicy-sauce-and-rice",
@@ -1517,7 +1554,8 @@
         "salt",
         "black pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "choux-cream",
@@ -1549,7 +1587,8 @@
         "all-purpose flour",
         "rose water or rose extract",
         "flavor powder"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "choux-pastry-base",
@@ -1580,7 +1619,8 @@
         "butter",
         "all-purpose flour",
         "eggs"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "classic-cheesecake",
@@ -1616,7 +1656,8 @@
         "sugar",
         "sour cream (Schmand)",
         "icing sugar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "cocoa-sponge-cake",
@@ -1645,7 +1686,8 @@
         "vanilla",
         "cornstarch",
         "cocoa"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "coconut-lentil-dal-with-curry-and-lime",
@@ -1687,7 +1729,8 @@
         "salt",
         "pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "coconut-lentil-dal-with-lime-and-roasted-eggplant-pumpkin-vegetables",
@@ -1730,7 +1773,8 @@
         "salt",
         "black pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "coconut-sweet-potato-curry-with-cashews-and-dried-apricots-served-with-rice",
@@ -1773,7 +1817,8 @@
         "black pepper",
         "vegetable oil",
         "water"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "colored-icing-glaze",
@@ -1797,7 +1842,8 @@
         "icing sugar",
         "water",
         "food color"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "colorful-chorizo-bean-stew-with-fresh-herbs-and-apple",
@@ -1838,7 +1884,8 @@
         "olive oil",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "colorful-lentil-vegetable-bowl-with-pecans-and-tahini-dressing",
@@ -1882,7 +1929,8 @@
         "vinegar",
         "water",
         "pepper"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "colorful-roasted-vegetable-salad-with-avocado-cream-and-pistachios-3429",
@@ -1925,7 +1973,8 @@
         "olive oil",
         "vinegar",
         "water"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "colorful-roasted-vegetable-salad-with-avocado-cream-and-pistachios",
@@ -1967,7 +2016,8 @@
         "pepper",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "cornbread",
@@ -2001,7 +2051,8 @@
         "salt",
         "buttermilk",
         "eggs"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "creamed-mushrooms-with-cheese-roasted-potatoes-and-red-cabbage-slaw",
@@ -2043,7 +2094,8 @@
         "salt",
         "black pepper",
         "sugar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "creamy-low-carb-cauliflower-risotto-with-smoked-almonds-and-cheese-crisps",
@@ -2087,7 +2139,8 @@
         "olive oil",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "crispy-sweet-tofu-cubes-with-jasmine-rice-and-carrot-peanut-salad",
@@ -2132,7 +2185,8 @@
         "plant oil",
         "vinegar",
         "water"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "crispy-tempeh-on-rice-ribbon-noodles-with-vegetables-and-peanut-sauce",
@@ -2179,7 +2233,8 @@
         "water",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "crispy-tempeh-on-udon-noodles-with-vegetables-and-peanut-sauce",
@@ -2203,7 +2258,8 @@
       ],
       "needs_review": true,
       "thumb_url": "images/recipes/thumbs/crispy-tempeh-on-udon-noodles-with-vegetables-and-peanut-sauce.webp",
-      "ingredient_names": []
+      "ingredient_names": [],
+      "diet": "vegan"
     },
     {
       "id": "crispy-tempeh-with-ketjap-manis-on-potato-pak-choi-mash-with-curry",
@@ -2246,7 +2302,8 @@
         "salt",
         "pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "death-by-chocolate",
@@ -2282,7 +2339,8 @@
         "butter",
         "dark chocolate",
         "eggs"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "dum-aloo",
@@ -2325,7 +2383,8 @@
         "cloves",
         "bay leaves",
         "fresh coriander"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "dutch-sausage-rolls-with-colorful-spinach-salad-3035",
@@ -2369,7 +2428,8 @@
         "vinegar",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "dutch-sausage-rolls-with-colorful-spinach-salad",
@@ -2412,7 +2472,8 @@
         "pepper",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "eggplant-and-sweet-potato-tacos-with-guacamole-and-mole-beans",
@@ -2455,7 +2516,8 @@
         "pepper",
         "sugar",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "eggplant-egg-curry-massaman-style-with-basmati-rice",
@@ -2498,7 +2560,8 @@
         "salt",
         "sugar",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "eggplants-with-tahini-sauce-on-chickpea-spinach-vegetables",
@@ -2537,7 +2600,8 @@
         "olive oil",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "falafel-and-egg-on-natural-rice-with-chioggia-beet-and-yogurt-dip",
@@ -2577,7 +2641,8 @@
         "sugar",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "falafel-bulgur-bowl-with-carrot-vegetables-red-cabbage-and-yogurt",
@@ -2620,7 +2685,8 @@
         "sugar",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "falafel-rice-bowl-with-hummus-and-tomato-cucumber-salad-with-dates",
@@ -2665,7 +2731,8 @@
         "salt",
         "sugar",
         "white vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "falafel-with-creamy-tahini-sauce-on-pearl-couscous-and-salad",
@@ -2709,7 +2776,8 @@
         "white vinegar",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "fennel-tart",
@@ -2753,7 +2821,8 @@
         "taleggio",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "filled-butternut-squash-with-creamy-sage-squash-sauce-and-salad",
@@ -2795,7 +2864,8 @@
         "sugar",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "floating-island",
@@ -2825,7 +2895,8 @@
         "egg yolks",
         "sugar",
         "egg whites"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "fruity-curry-chicken-with-broccoli-and-sesame-basmati-rice",
@@ -2869,7 +2940,8 @@
         "vegetable oil",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "fruity-curry-chicken",
@@ -2909,7 +2981,8 @@
         "vegetable oil",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "fruity-thai-salad-with-tofu-and-colorful-orange-cashew-vegetables",
@@ -2954,7 +3027,8 @@
         "sugar",
         "plant oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "fulkopir-daal-lentil-curry-with-cauliflower",
@@ -2991,7 +3065,8 @@
         "garam masala",
         "salt",
         "sugar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "ginger-root-beer",
@@ -3020,7 +3095,8 @@
         "dried fruits",
         "ginger",
         "lemon"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "greek-lemon-chicken-with-zucchini-gnocchi-and-tomato",
@@ -3055,7 +3131,8 @@
         "salt",
         "pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "greek-pork-steak-with-olive-sauce-and-eggplant-gratin-1082",
@@ -3095,7 +3172,8 @@
         "olive oil",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "greek-pork-steak-with-olive-sauce-and-eggplant-gratin",
@@ -3134,7 +3212,8 @@
         "salt",
         "pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "green-gram-sprout-salad",
@@ -3163,7 +3242,8 @@
         "raisins",
         "cashews",
         "sunflower oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "grilled-cheese-with-apple-onion-chutney-and-indian-oven-vegetables",
@@ -3203,7 +3283,8 @@
         "olive oil",
         "vinegar",
         "water"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "grilled-cheese-with-muhammara-dip-and-roasted-vegetables",
@@ -3242,7 +3323,8 @@
         "salt",
         "pepper",
         "sugar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "grilled-cheese-with-roasted-vegetables-and-paprika-walnut-dip",
@@ -3286,7 +3368,8 @@
         "pepper",
         "olive oil",
         "balsamic vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "halloumi-with-beetroot-borani-and-pearl-couscous-with-dukkah",
@@ -3327,7 +3410,8 @@
         "salt",
         "pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "hearty-beef-sausage-with-onion-sauce-on-potato-savoy-cabbage-mash",
@@ -3367,7 +3451,8 @@
         "salt",
         "black pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "hoisin-tofu-with-bell-peppers-and-broccoli-with-sesame-cilantro-rice",
@@ -3413,7 +3498,8 @@
         "salt",
         "black pepper",
         "sugar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "homemade-kombucha",
@@ -3440,7 +3526,8 @@
         "sugar",
         "SCOBY",
         "starter tea"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "indian-cauliflower-with-turmeric-rice-and-mango-salsa",
@@ -3479,7 +3566,8 @@
         "pepper",
         "sugar",
         "water"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "indian-restaurant-curry-base",
@@ -3513,7 +3601,8 @@
         "vegetable oil",
         "water",
         "diced tomatoes"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "indonesian-style-ground-beef-soup-with-glass-noodles-and-soft-boiled-eggs",
@@ -3556,7 +3645,8 @@
         "pepper",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "iranian-lentil-spinach-stew-with-fresh-herbs-and-basmati-rice",
@@ -3596,7 +3686,8 @@
         "salt",
         "pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "jaggery-poha",
@@ -3628,7 +3719,8 @@
         "coconut",
         "cardamom",
         "sunflower oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "kashmiri-pulao",
@@ -3670,7 +3762,8 @@
         "fennel seeds",
         "green cardamom",
         "cloves"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "kimchi-noodle-pan-with-fried-egg-and-broccoli",
@@ -3713,7 +3806,8 @@
         "salt",
         "black pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "kimchi-noodle-pan-with-fried-egg",
@@ -3754,7 +3848,8 @@
         "salt",
         "pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "kimchi",
@@ -3795,7 +3890,8 @@
         "gochugaru",
         "gochujang paste",
         "salt"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "konigsberg-style-meatballs-with-caper-sauce-and-beet-potato-medley",
@@ -3839,7 +3935,8 @@
         "salt",
         "black pepper",
         "water"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "korean-beef-bulgogi-with-pear-and-carrot-on-rice",
@@ -3881,7 +3978,8 @@
         "salt",
         "pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "korean-bibimbap-beef-spinach",
@@ -3901,7 +3999,8 @@
       "allergens": [],
       "needs_review": true,
       "thumb_url": "images/recipes/thumbs/korean-bibimbap-beef-spinach.webp",
-      "ingredient_names": []
+      "ingredient_names": [],
+      "diet": "vegan"
     },
     {
       "id": "korean-bibimbap-with-organic-beef-mince-and-baby-spinach-4526",
@@ -3941,7 +4040,8 @@
         "pepper",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "korean-bibimbap-with-organic-beef-mince-and-baby-spinach",
@@ -3981,7 +4081,8 @@
         "pepper",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "korean-style-chicken-wings-with-sesame-spinach-and-sushi-rice",
@@ -4023,7 +4124,8 @@
         "pepper",
         "sugar",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "korean-style-meatballs-with-rice-and-spicy-carrot-salad",
@@ -4067,7 +4169,8 @@
         "black pepper",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "korean-sweet-and-sour-noodle-pan-with-shrimp-and-crispy-vegetables",
@@ -4111,7 +4214,8 @@
         "salt",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "korma-chicken-thighs-with-coconut-sauce-and-basmati-rice",
@@ -4147,7 +4251,8 @@
         "wheat flour",
         "salt",
         "plant oil"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "la-villa-country-bread",
@@ -4174,7 +4279,8 @@
         "fresh yeast",
         "fine salt",
         "water"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "lebanese-bread-salad-with-oranges-and-baba-ghanoush",
@@ -4217,7 +4323,8 @@
         "olive oil",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "lemon-blueberry-muffins",
@@ -4250,7 +4357,8 @@
         "lemon",
         "egg",
         "milk"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "lemon-poha",
@@ -4286,7 +4394,8 @@
         "turmeric powder",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "light-melon-bean-salad-with-paprika-miso-dressing-and-sesame",
@@ -4330,7 +4439,8 @@
         "black pepper",
         "olive oil",
         "water"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "loaded-fries-with-vegan-burger-meat",
@@ -4368,7 +4478,8 @@
         "water",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "loaded-sweet-potato-fries-nacho-style",
@@ -4408,7 +4519,8 @@
         "salt",
         "sugar",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "meatballs-with-tomato-bean-ragout-and-grilled-zucchini-with-lemon",
@@ -4446,7 +4558,8 @@
         "olive oil",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "mexican-bean-stew-with-baked-feta-and-garlic-bread",
@@ -4484,7 +4597,8 @@
         "salt",
         "pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "mexican-bean-tortillas-with-guacamole-tomato-salsa",
@@ -4520,7 +4634,8 @@
         "sugar",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "mexican-fish-bowl-with-avocado",
@@ -4564,7 +4679,8 @@
         "sugar",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "mexican-grilled-vegetables-on-quinoa-with-pumpkin-seeds-and-cilantro-lime-cream-9437",
@@ -4601,7 +4717,8 @@
         "salt",
         "black pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "mexican-grilled-vegetables-on-quinoa-with-pumpkin-seeds-and-cilantro-lime-cream",
@@ -4637,7 +4754,8 @@
         "salt",
         "pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "mexican-paprika-soup-with-tortilla-chips-and-corn",
@@ -4678,7 +4796,8 @@
         "sugar",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "mexican-stew-with-vegan-chicken-red-beans-and-lime",
@@ -4717,7 +4836,8 @@
         "pepper",
         "olive oil",
         "water"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "moroccan-eggplant-ragout-with-olives-and-beans-served-with-couscous",
@@ -4761,7 +4881,8 @@
         "sugar",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "mushroom-peanut-baos-vegan-with-chinese-cucumber-salad",
@@ -4804,7 +4925,8 @@
         "plant oil",
         "rice vinegar",
         "water"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "mushroom-porcini-risotto-with-tricolor-beet-salad",
@@ -4847,7 +4969,8 @@
         "pepper",
         "sugar",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "mushroom-risotto-with-roasted-parsnips-and-maple-syrup-3153",
@@ -4884,7 +5007,8 @@
         "pepper",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "mushroom-risotto-with-roasted-parsnips-and-maple-syrup",
@@ -4921,7 +5045,8 @@
         "pepper",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "mushroom-risotto-with-spinach-pesto-and-fresh-cherry-tomatoes-2769",
@@ -4962,7 +5087,8 @@
         "salt",
         "black pepper",
         "vinegar"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "mushroom-risotto-with-spinach-pesto-and-fresh-cherry-tomatoes",
@@ -5000,7 +5126,8 @@
         "pepper",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "mushroom-risotto-with-spinach-walnut-pesto-and-cherry-tomatoes",
@@ -5041,7 +5168,8 @@
         "salt",
         "black pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "north-african-chicken-ragout-with-apricot-couscous",
@@ -5081,7 +5209,8 @@
         "salt",
         "pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "oat-lentil-burger-with-cheese-and-miso-6891",
@@ -5128,7 +5257,8 @@
         "sugar",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "oat-lentil-burger-with-cheese-and-miso",
@@ -5175,7 +5305,8 @@
         "sugar",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "oats-with-apple-juice-and-cinnamon",
@@ -5206,7 +5337,8 @@
         "brown sugar",
         "cinnamon",
         "honey"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "oriental-minced-meat-pockets-with-tomato-cucumber-salad-and-yogurt",
@@ -5228,7 +5360,8 @@
       ],
       "needs_review": true,
       "thumb_url": "images/recipes/thumbs/oriental-minced-meat-pockets-with-tomato-cucumber-salad-and-yogurt.webp",
-      "ingredient_names": []
+      "ingredient_names": [],
+      "diet": "vegan"
     },
     {
       "id": "oriental-roasted-vegetables-with-feta-and-hazelnuts-on-arugula",
@@ -5266,7 +5399,8 @@
         "vinegar",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "palak-paneer",
@@ -5305,7 +5439,8 @@
         "butter",
         "fresh cream",
         "water"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "pan-fried-hake-fillet-with-thyme-on-colorful-lentil-salad",
@@ -5348,7 +5483,8 @@
         "sugar",
         "olive oil",
         "water"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "pan-seared-chicken-breast-with-yogurt-dip-on-beet-mandarin-quinoa",
@@ -5385,7 +5521,8 @@
         "olive oil",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "paprika-chickpea-stew-with-herb-yogurt-and-pita-crostini-8895",
@@ -5425,7 +5562,8 @@
         "salt",
         "pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "paprika-chickpea-stew-with-herb-yogurt-and-pita-crostini",
@@ -5466,7 +5604,8 @@
         "water",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "peanut-banana-porridge",
@@ -5497,7 +5636,8 @@
         "jaggery syrup",
         "cardamom",
         "lemon juice"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "pissaladiere",
@@ -5532,7 +5672,8 @@
         "dried thyme",
         "black olives",
         "anchovy fillets"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "poke-bowl-with-tiger-shrimp-guacamole-and-jasmine-rice",
@@ -5575,7 +5716,8 @@
         "black pepper",
         "sugar",
         "vegetable oil"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "pork-burger-with-beetroot-and-crispy-potato-wedges",
@@ -5619,7 +5761,8 @@
         "olive oil",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "pork-fillet-with-onion-sauce-sweet-potato-mash-and-tomato-salad",
@@ -5661,7 +5804,8 @@
         "black pepper",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "pork-schnitzel-tonkatsu-style-with-marinated-root-vegetables-and-sushi-rice",
@@ -5706,7 +5850,8 @@
         "sugar",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "portobello-mushrooms-with-porcini-sauce",
@@ -5752,7 +5897,8 @@
         "wheat flour",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "portobello-tacos-with-beans-and-tomato-cilantro-guacamole",
@@ -5793,7 +5939,8 @@
         "sugar",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "portobello-tacos-with-black-beans-and-tomato-cilantro-guacamole",
@@ -5835,7 +5982,8 @@
         "pepper",
         "sugar",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "potatoes-and-eggplant-with-kimchi-and-avocado-carrot-salad",
@@ -5871,7 +6019,8 @@
         "vegetable oil",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "pre-christmas-fettucine-with-chestnut-sauce-and-wild-herb-salad",
@@ -5907,7 +6056,8 @@
         "vegetable broth",
         "olive oil",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "provencal-pollock-on-vegetable-chickpea-cassoulet",
@@ -5949,7 +6099,8 @@
         "salt",
         "black pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "pumpkin-lasagne-with-creamy-sage-sauce",
@@ -5992,7 +6143,8 @@
         "salt",
         "pepper",
         "water"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "quick-shrimp-vegetable-curry-with-coconut-milk-and-thai-basil-with-rice",
@@ -6030,7 +6182,8 @@
         "pepper",
         "sugar",
         "vegetable oil"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "radicchio-bean-salad-with-feta-figs-with-paprika-walnut-cream",
@@ -6074,7 +6227,8 @@
         "olive oil",
         "vinegar",
         "water"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "raspberry-tart",
@@ -6110,7 +6264,8 @@
         "water",
         "sugar",
         "whipped cream stiffener"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "red-chicken-curry-with-peanut-butter-on-glass-noodles-with-carrot-beetroot-salad",
@@ -6150,7 +6305,8 @@
         "sugar",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "red-korma-vegetable-curry-with-basmati-rice-and-almond-flakes",
@@ -6186,7 +6342,8 @@
         "salt",
         "pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "red-lentil-dal-with-coconut-yogurt-and-pickled-onions-on-basmati-rice",
@@ -6226,7 +6383,8 @@
         "coconut yogurt",
         "salt",
         "plant oil"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "red-vegetable-korma-with-basmati-rice-and-almond-flakes",
@@ -6266,7 +6424,8 @@
         "salt",
         "black pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "rice-bowl-with-apple-and-egg-with-sea-lettuce-and-guacamole",
@@ -6307,7 +6466,8 @@
         "sesame seed",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "risoni-risotto-with-smoked-tofu-and-truffle-oil",
@@ -6348,7 +6508,8 @@
         "black pepper",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "risotto-with-grilled-cheese-and-brussels-sprouts-with-parsley-and-lemon",
@@ -6386,7 +6547,8 @@
         "pepper",
         "sugar",
         "olive oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "roasted-cauliflower-and-feta-on-beet-hummus-with-olive-dressing",
@@ -6431,7 +6593,8 @@
         "salt",
         "pepper",
         "water"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "roasted-potato-and-broccoli-vegetables-with-spicy-yogurt-and-tomato-salsa",
@@ -6470,7 +6633,8 @@
         "olive oil",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "roasted-vegetables-with-lentils-and-feta-cheese",
@@ -6506,7 +6670,8 @@
         "salt",
         "pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "rocket-and-walnut-salad",
@@ -6538,7 +6703,8 @@
         "olive oil",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "saffron-pilaf-with-fennel-and-broccoli-with-pomegranate-molasses-and-smoked-almonds",
@@ -6582,7 +6748,8 @@
         "sugar",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "saffron-shrimp-risotto-with-zucchini-and-lemon",
@@ -6605,7 +6772,8 @@
       ],
       "needs_review": true,
       "thumb_url": "images/recipes/thumbs/saffron-shrimp-risotto-with-zucchini-and-lemon.webp",
-      "ingredient_names": []
+      "ingredient_names": [],
+      "diet": "vegan"
     },
     {
       "id": "sambal-eggplant-with-soft-boiled-egg-and-jasmine-rice",
@@ -6651,7 +6819,8 @@
         "salt",
         "pepper",
         "plant oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "sandesh",
@@ -6679,7 +6848,8 @@
         "lemon juice or vinegar",
         "sugar or jaggery",
         "dry fruits"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "savory-meatballs-with-orange-couscous-and-paprika-sauce",
@@ -6719,7 +6889,8 @@
         "black pepper",
         "sugar",
         "olive oil"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "senegalese-peanut-stew-with-sweet-potatoes-red-lentils-and-spinach",
@@ -6763,7 +6934,8 @@
         "salt",
         "pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "sesame-tofu-on-glass-noodles-with-baby-corn-and-pak-choi",
@@ -6805,7 +6977,8 @@
         "salt",
         "pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "shakshuka-with-feta-and-egg",
@@ -6849,7 +7022,8 @@
         "salt",
         "black pepper",
         "sugar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "shepherds-pie-with-sweet-potato-and-beef-vegetable-filling",
@@ -6889,7 +7063,8 @@
         "wheat flour",
         "salt",
         "olive oil"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "shrimp-on-fennel-cucumber-bulgur-with-roasted-tomato-orange-dressing-3611",
@@ -6931,7 +7106,8 @@
         "olive oil",
         "vinegar",
         "water"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "shrimp-on-fennel-cucumber-bulgur-with-roasted-tomato-orange-dressing",
@@ -6972,7 +7148,8 @@
         "black pepper",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "sichuan-eggplants-with-peanuts-in-spicy-sauce-and-fried-tofu",
@@ -7020,7 +7197,8 @@
         "black pepper",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "sloppy-joes-with-bean-vegetables-and-jalapeno-mayo-salad",
@@ -7066,7 +7244,8 @@
         "pepper",
         "plant oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "smoked-mackerel-on-warm-lentil-salad-with-roasted-vegetables-walnuts-and-cranberries",
@@ -7108,7 +7287,8 @@
         "black pepper",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "smoked-salmon-and-braised-pointed-cabbage-with-potato-cauliflower-mash-and-mustard-sauce",
@@ -7149,7 +7329,8 @@
         "honey or sugar",
         "olive oil",
         "butter"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "soft-boiled-egg-artichoke-vegetables-on-warm-whole-grain-flatbread",
@@ -7190,7 +7371,8 @@
         "olive oil",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "spanish-roasted-vegetables-with-bean-tomato-sauce-and-aioli",
@@ -7232,7 +7414,8 @@
         "salt",
         "black pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "spatzle-with-mushrooms-and-hazelnut-crumbles-with-romaine-salad",
@@ -7273,7 +7456,8 @@
         "pepper",
         "vinegar",
         "sugar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "special-low-carb-shepherds-pie-with-sweet-potato-and-ground-beef-vegetable-filling",
@@ -7314,7 +7498,8 @@
         "wheat flour",
         "salt",
         "olive oil"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "spiced-brown-rice-with-fried-eggs-and-pineapple",
@@ -7351,7 +7536,8 @@
         "soy sauce",
         "salt",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "spiced-roasted-vegetables-on-herb-bulgur-with-lemony-tahini-sauce",
@@ -7393,7 +7579,8 @@
         "pepper",
         "olive oil",
         "water"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "spicy-curry-rice-balls-with-coconut-vegetable-and-lime",
@@ -7436,7 +7623,8 @@
         "salt",
         "pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "spicy-curry-rice-balls-with-coconut-vegetables-and-lime",
@@ -7477,7 +7665,8 @@
         "salt",
         "black pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "spicy-kimchi-fried-rice-with-egg",
@@ -7520,7 +7709,8 @@
         "salt",
         "pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "spicy-rice-pan-with-kimchi-and-egg",
@@ -7561,7 +7751,8 @@
         "salt",
         "pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "spicy-thai-noodles-with-tofu-vegetables-and-cilantro",
@@ -7601,7 +7792,8 @@
         "pepper",
         "sugar",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "sukto-bengali-mixed-vegetable",
@@ -7642,7 +7834,8 @@
         "salt",
         "sugar",
         "water"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "surinamese-style-chicken-sandwich-with-baked-potatoes-and-salad",
@@ -7685,7 +7878,8 @@
         "sugar",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "sweet-potato-and-mushroom-vegetables-laotian-style-on-iceberg-salad-with-peanuts-and-crispy-onions",
@@ -7729,7 +7923,8 @@
         "salt",
         "sugar",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "sweet-potato-and-parsnip-rosti-with-cheese",
@@ -7777,7 +7972,8 @@
         "dried apricots",
         "chili flakes",
         "bratkartoffel spice mix"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "sweet-potato-curry-soup-with-coconut-milk-and-udon-noodles",
@@ -7818,7 +8014,8 @@
         "cashews",
         "salt",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "sweet-potato-shepherds-pie-with-ground-beef-and-vegetable-filling",
@@ -7859,7 +8056,8 @@
         "wheat flour",
         "salt",
         "olive oil"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "sweet-tart-dough",
@@ -7890,7 +8088,8 @@
         "butter",
         "egg",
         "water"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "tacos-with-scrambled-eggs-and-feta-with-bean-puree-and-red-cabbage-slaw",
@@ -7935,7 +8134,8 @@
         "olive oil",
         "vinegar",
         "milk"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "tamarind-poha",
@@ -7972,7 +8172,8 @@
         "urad dhal (black gram)",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "tart-cream",
@@ -8002,7 +8203,8 @@
         "egg yolks",
         "sugar",
         "all-purpose flour"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "tart-with-meringue",
@@ -8038,7 +8240,8 @@
         "jam",
         "egg whites",
         "sugar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "tender-salmon-fillet-with-sesame-potatoes-oyster-mushrooms-and-pak-choi-from-the-oven",
@@ -8080,7 +8283,8 @@
         "olive oil",
         "vinegar",
         "water"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "teriyaki-chicken-wraps-with-carrot-salad-and-peanuts",
@@ -8119,7 +8323,8 @@
         "mayonnaise",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "thai-oyster-mushroom-pan-with-lemongrass-on-coconut-rice",
@@ -8161,7 +8366,8 @@
         "pepper",
         "sugar",
         "vegetable oil"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "thai-pak-choi-in-coconut-peanut-sauce-with-jasmine-rice-and-cashews",
@@ -8207,7 +8413,8 @@
         "vinegar",
         "sugar",
         "oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "thai-vegetable-curry-with-tofu-and-jasmine-rice",
@@ -8246,7 +8453,8 @@
         "salt",
         "black pepper",
         "plant oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "tofu-and-quinoa-bowl-with-broccoli-and-pickled-carrots",
@@ -8288,7 +8496,8 @@
         "honey",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "tofu-quinoa-bowl-with-asian-red-cabbage-pineapple-salad",
@@ -8336,7 +8545,8 @@
         "black pepper",
         "sugar",
         "plant oil"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "tomato-bean-curry-with-paneer-basmati-rice-and-carrot-lime-salad",
@@ -8381,7 +8591,8 @@
         "pepper",
         "vegetable oil",
         "vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "tomato-soup-with-gnocchi-and-chorizo",
@@ -8425,7 +8636,8 @@
         "olive oil",
         "balsamic vinegar",
         "water"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "turkish-yogurt-cake",
@@ -8461,7 +8673,8 @@
         "vanilla sugar",
         "coconut flakes",
         "raisins"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "vegan-burger-bowl-with-sriracha-mayo-8180",
@@ -8501,7 +8714,8 @@
         "olive oil",
         "vinegar",
         "sriracha sauce"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "vegan-burger-bowl-with-sriracha-mayo",
@@ -8541,7 +8755,8 @@
         "sugar",
         "olive oil",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "vegan-coconut-quinoa-curry-with-tofu-sweet-potatoes-and-peanuts",
@@ -8584,7 +8799,8 @@
         "salt",
         "black pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "vegan-fajitas-with-colorful-vegetable-mix",
@@ -8623,7 +8839,8 @@
         "vinegar",
         "sugar",
         "black pepper"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "vegan-korean-style-fire-meat-with-sushi-rice-and-carrot-pear-salad-1629",
@@ -8667,7 +8884,8 @@
         "pepper",
         "sugar",
         "vinegar"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "vegan-korean-style-fire-meat-with-sushi-rice-and-carrot-pear-salad",
@@ -8712,7 +8930,8 @@
         "sugar",
         "vinegar",
         "water"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "vegan-red-pepper-cream-soup-with-guacamole-bread",
@@ -8752,7 +8971,8 @@
         "olive oil",
         "vinegar",
         "water"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "vegan-sweet-potato-black-bean-chili-with-cilantro-lime-pesto",
@@ -8789,7 +9009,8 @@
         "pepper",
         "sugar",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "vegan-tofu-quinoa-bowl-with-fruity-red-cabbage-pineapple-salad",
@@ -8837,7 +9058,8 @@
         "pepper",
         "sugar",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "vegan-tofu-vegetable-pan-with-brown-rice-and-coriander-mayo-sauce",
@@ -8883,7 +9105,8 @@
         "pepper",
         "sugar",
         "plant oil"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "vegetable-curry-with-peanut-coconut-topping",
@@ -8923,7 +9146,8 @@
         "yogurt",
         "salt",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "vegetable-gratin-with-shrimp-and-crispy-crouton-topping",
@@ -8964,7 +9188,8 @@
         "salt",
         "black pepper",
         "olive oil"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "vegetable-pan-with-tandoori-paneer",
@@ -9004,7 +9229,8 @@
         "vegetable oil",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "vegetarian-bibimbap-with-fried-egg-and-vegetables",
@@ -9046,7 +9272,8 @@
         "sugar",
         "vegetable oil",
         "white vinegar or rice vinegar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "vegetarian-rice-noodles-bibimbap-style-with-fried-tofu-and-fried-egg",
@@ -9066,7 +9293,8 @@
       "allergens": [],
       "needs_review": true,
       "thumb_url": "images/recipes/thumbs/vegetarian-rice-noodles-bibimbap-style-with-fried-tofu-and-fried-egg.webp",
-      "ingredient_names": []
+      "ingredient_names": [],
+      "diet": "vegetarian"
     },
     {
       "id": "vegetarian-ricotta-vegetable-lasagna-with-tomato-sauce-and-herb-bechamel",
@@ -9112,7 +9340,8 @@
         "olive oil",
         "vinegar",
         "water"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "vegetarian-vegetable-bean-enchiladas-with-cheese-sauce",
@@ -9153,7 +9382,8 @@
         "salt",
         "pepper",
         "sugar"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "veggie-burger-with-mushroom-cheese-patty-and-crispy-potato-wedges",
@@ -9197,7 +9427,8 @@
         "olive oil",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "vietnamese-tofu-tomato-stew-with-carrot-salad-and-rice",
@@ -9242,7 +9473,8 @@
         "pepper",
         "sugar",
         "vegetable oil"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "warm-broccoli-quinoa-salad-with-sriracha-dip-and-smoked-almonds-6814",
@@ -9286,7 +9518,8 @@
         "olive oil",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     },
     {
       "id": "warm-broccoli-quinoa-salad-with-sriracha-dip-and-smoked-almonds",
@@ -9327,7 +9560,8 @@
         "olive oil",
         "salt",
         "pepper"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "water-kefir-1350",
@@ -9354,7 +9588,8 @@
         "water kefir grains",
         "dried fruit",
         "lemon"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "water-kefir",
@@ -9383,7 +9618,8 @@
         "sugar",
         "dried fruits",
         "lemon"
-      ]
+      ],
+      "diet": "vegan"
     },
     {
       "id": "west-african-jollof-rice-with-vegan-chicken-and-broccoli",
@@ -9424,7 +9660,8 @@
         "olive oil",
         "vinegar",
         "water"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "winter-special-low-carb-bean-and-sausage-stew-with-basil-garlic-oil-and-mozzarella",
@@ -9466,7 +9703,8 @@
         "black pepper",
         "vinegar",
         "water"
-      ]
+      ],
+      "diet": "meat"
     },
     {
       "id": "yellow-curry-with-saithe-and-hokkaido-squash",
@@ -9506,7 +9744,8 @@
         "salt",
         "black pepper",
         "vegetable oil"
-      ]
+      ],
+      "diet": "fish"
     },
     {
       "id": "zucchini-coconut-cream-soup-with-gnocchi-and-sunflower-seeds",
@@ -9548,7 +9787,8 @@
         "olive oil",
         "salt",
         "black pepper"
-      ]
+      ],
+      "diet": "vegetarian"
     }
   ]
 }

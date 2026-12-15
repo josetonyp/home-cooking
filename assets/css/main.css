@@ -411,3 +411,58 @@ button.secondary {
   color: var(--muted);
 }
 .sm-empty { padding: 2rem 0.5rem; text-align: center; }
+
+/* ---- Filter chips ---- */
+.filters { margin: 0.5rem 0 1rem; display: grid; gap: 0.4rem; }
+.filter-label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.chip-row {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+  -webkit-overflow-scrolling: touch;
+}
+.chip-row::-webkit-scrollbar { height: 2px; }
+.chip {
+  flex-shrink: 0;
+  background: var(--cream);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.35rem 0.75rem;
+  min-height: 36px;
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.chip-active {
+  background: var(--accent);
+  color: #fff;
+  border-color: transparent;
+}
+.chip-count {
+  background: rgba(0,0,0,0.08);
+  padding: 0 0.4rem;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.chip-active .chip-count { background: rgba(255,255,255,0.22); }
+.chip-more { font-style: italic; }
+.chip-clear {
+  margin-left: auto;
+  min-height: 32px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.8rem;
+}
+.results-summary { margin: 0.2rem 0 0; }

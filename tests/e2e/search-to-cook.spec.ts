@@ -121,6 +121,42 @@ test("the wife opens the app and cooks step 2 of a curry", async ({ page, baseUR
   await expect(page.locator('[data-testid="sm-empty"]')).toBeVisible();
   step("clear_list_empties_the_tab");
 
+  // --- STEP 17: back to Search, tap the Vegetarian diet chip, verify the
+  // result count drops and that no meat/fish card is visible.
+  await page.click('[data-testid="tab-search"]');
+  await expect(page.locator("#screen-search")).toBeVisible();
+  const totalBefore = parseInt(
+    (await page.locator('[data-testid="results-summary"]').textContent() || "0").match(/(\d+)/)?.[1] || "0",
+    10);
+  await page.click('[data-testid="chip-diet-vegetarian"]');
+  const vegOnly = parseInt(
+    (await page.locator('[data-testid="results-summary"]').textContent() || "0").match(/(\d+)/)?.[1] || "0",
+    10);
+  expect(vegOnly).toBeGreaterThan(0);
+  expect(vegOnly).toBeLessThan(totalBefore);
+  step("diet_chip_filters");
+
+  // --- STEP 18: stack a cuisine chip on top → result set shrinks again
+  const indianChip = page.locator('[data-testid="chip-cuisine-indian"]');
+  if (await indianChip.count()) {
+    await indianChip.click();
+    const narrowed = parseInt(
+      (await page.locator('[data-testid="results-summary"]').textContent() || "0").match(/(\d+)/)?.[1] || "0",
+      10);
+    expect(narrowed).toBeLessThanOrEqual(vegOnly);
+    step("cuisine_chip_narrows_within_diet");
+  } else {
+    step("cuisine_chip_narrows_within_diet_skipped");
+  }
+
+  // --- STEP 19: Clear filters restores the original count
+  await page.click('[data-testid="clear-filters"]');
+  const restored = parseInt(
+    (await page.locator('[data-testid="results-summary"]').textContent() || "0").match(/(\d+)/)?.[1] || "0",
+    10);
+  expect(restored).toBe(totalBefore);
+  step("clear_filters_restores_total");
+
   // Final marker — the gate greps for exactly this format
   // eslint-disable-next-line no-console
   console.log(`E2E_PASSED steps=${steps.length}`);

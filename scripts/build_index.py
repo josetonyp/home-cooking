@@ -8,6 +8,7 @@ lightweight index. Run before every commit that adds or changes a recipe.
 from __future__ import annotations
 
 import json
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -31,6 +32,57 @@ INDEX_FIELDS = (
     "needs_review",
 )
 
+# MIRROR OF assets/js/sim/diet.mjs — kept in sync by hand so the Python
+# builder and the JS runtime agree on diet classification. If one list
+# changes, the other MUST change in the same commit. Tests pin the
+# contract against known archetype recipes.
+MEAT_WORDS = {
+    "chicken", "beef", "pork", "lamb", "veal", "turkey", "duck", "rabbit",
+    "venison", "mutton", "goat", "ham", "bacon", "sausage", "sausages",
+    "chorizo", "pancetta", "prosciutto", "salami", "pepperoni", "mortadella",
+    "liver", "heart", "kidney", "bresaola", "jamón", "jamon", "nduja",
+    "ground meat", "ground beef", "ground pork", "minced beef", "minced pork",
+    "rindswurst", "rinderhack", "schinken", "speck",
+}
+FISH_WORDS = {
+    "fish", "salmon", "trout", "cod", "haddock", "pollock", "saithe", "tuna",
+    "anchovy", "anchovies", "sardine", "sardines", "mackerel", "herring",
+    "shrimp", "prawn", "prawns", "scallop", "scallops", "mussel", "mussels",
+    "oyster", "oysters", "clam", "clams", "crab", "lobster", "squid", "octopus",
+    "calamari", "seafood", "surimi", "lachs", "garnelen", "forelle",
+}
+VEGETARIAN_MARKERS = {
+    "cheese", "butter", "milk", "yogurt", "yoghurt", "cream", "crème fraîche",
+    "creme fraiche", "sour cream", "ricotta", "mozzarella", "parmesan",
+    "feta", "cottage cheese", "egg", "eggs", "honey", "ghee", "paneer",
+    "käse", "quark", "schmand",
+}
+
+
+def _has_word(text: str, dictionary: set[str]) -> bool:
+    text_l = (text or "").lower()
+    for word in dictionary:
+        if re.search(rf"\b{re.escape(word)}\b", text_l):
+            return True
+    return False
+
+
+def classify_diet(tags: list[str], ingredient_names: list[str]) -> str:
+    low_tags = [str(t).lower() for t in (tags or [])]
+    joined = ", ".join(str(n) for n in (ingredient_names or [])).lower()
+
+    if _has_word(joined, FISH_WORDS):
+        return "fish"
+    if _has_word(joined, MEAT_WORDS):
+        return "meat"
+    if "vegan" in low_tags:
+        return "vegan"
+    if "vegetarian" in low_tags:
+        return "vegetarian"
+    if _has_word(joined, VEGETARIAN_MARKERS):
+        return "vegetarian"
+    return "vegan"
+
 
 def summarize(recipe: dict) -> dict:
     thumb = ""
@@ -47,6 +99,7 @@ def summarize(recipe: dict) -> dict:
     summary = {k: recipe.get(k) for k in INDEX_FIELDS}
     summary["thumb_url"] = thumb
     summary["ingredient_names"] = ingredient_names
+    summary["diet"] = classify_diet(recipe.get("tags") or [], ingredient_names)
     return summary
 
 

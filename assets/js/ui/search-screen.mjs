@@ -1,10 +1,17 @@
 import { el, mount } from "./dom.mjs";
-import { searchRecipes } from "../sim/search.mjs";
+import { filterRecipes, facetCounts, cuisinesByFrequency } from "../sim/filters.mjs";
+import { DIET_LABELS, DIET_ORDER } from "../sim/diet.mjs";
 import { navBar } from "./nav-bar.mjs";
+
+const CUISINE_CHIP_LIMIT = 8;   // shown as chips; rest live under "More…"
 
 export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSelectTab }) {
   let selectMode = false;
   const selected = new Set();
+  const dietSet = new Set();       // multi-select across meat/fish/vegetarian/vegan
+  const cuisineSet = new Set();    // multi-select across cuisines
+  let showAllCuisines = false;
+  let query = "";
 
   const input = el("input", {
     type: "search",
@@ -14,6 +21,9 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
   });
 
   const list = el("ul", { class: "recipe-list", id: "recipe-list" });
+  const dietRow = el("div", { class: "chip-row", dataset: { testid: "diet-chips" } });
+  const cuisineRow = el("div", { class: "chip-row", dataset: { testid: "cuisine-chips" } });
+  const resultsSummary = el("p", { class: "muted results-summary", dataset: { testid: "results-summary" } }, "");
 
   const selectToggle = el("button", {
     type: "button",
@@ -45,6 +55,90 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
     addBatchBtn.disabled = selected.size === 0;
   }
 
+  function filteredResults() {
+    return filterRecipes(index, {
+      query,
+      diets: [...dietSet],
+      cuisines: [...cuisineSet],
+    });
+  }
+
+  function chipButton({ key, label, count, active, kind, onToggle }) {
+    return el(
+      "button",
+      {
+        type: "button",
+        class: `chip ${active ? "chip-active" : ""}`,
+        dataset: { chip: key, kind, testid: `chip-${kind}-${key}` },
+        "aria-pressed": active ? "true" : "false",
+        onClick: () => { onToggle(); refresh(); },
+      },
+      [
+        el("span", { class: "chip-label" }, label),
+        count != null
+          ? el("span", { class: "chip-count" }, String(count))
+          : null,
+      ],
+    );
+  }
+
+  function renderDietChips(counts) {
+    dietRow.replaceChildren(
+      ...DIET_ORDER.map((key) =>
+        chipButton({
+          key,
+          label: DIET_LABELS[key],
+          count: counts.get(key) || 0,
+          active: dietSet.has(key),
+          kind: "diet",
+          onToggle: () => {
+            if (dietSet.has(key)) dietSet.delete(key);
+            else dietSet.add(key);
+          },
+        }),
+      ),
+    );
+  }
+
+  function renderCuisineChips(counts) {
+    const all = cuisinesByFrequency(index);
+    const visible = showAllCuisines ? all : all.slice(0, CUISINE_CHIP_LIMIT);
+    const hidden = all.length - visible.length;
+
+    const chips = visible.map(({ name }) =>
+      chipButton({
+        key: name.toLowerCase(),
+        label: name,
+        count: counts.get(name) || 0,
+        active: cuisineSet.has(name.toLowerCase()),
+        kind: "cuisine",
+        onToggle: () => {
+          const k = name.toLowerCase();
+          if (cuisineSet.has(k)) cuisineSet.delete(k);
+          else cuisineSet.add(k);
+        },
+      }),
+    );
+
+    if (hidden > 0) {
+      chips.push(el("button", {
+        type: "button",
+        class: "chip chip-more",
+        dataset: { testid: "chip-cuisine-more" },
+        onClick: () => { showAllCuisines = true; refresh(); },
+      }, `More… (${hidden})`));
+    } else if (showAllCuisines && all.length > CUISINE_CHIP_LIMIT) {
+      chips.push(el("button", {
+        type: "button",
+        class: "chip chip-more",
+        dataset: { testid: "chip-cuisine-less" },
+        onClick: () => { showAllCuisines = false; refresh(); },
+      }, "Less"));
+    }
+
+    cuisineRow.replaceChildren(...chips);
+  }
+
   function renderList(results) {
     list.replaceChildren(
       ...results.map((r) => {
@@ -64,7 +158,7 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
                   if (selected.has(r.slug)) selected.delete(r.slug);
                   else selected.add(r.slug);
                   updateBatchBtn();
-                  renderList(lastResults);
+                  renderList(results);
                 } else {
                   onOpen(r.slug);
                 }
@@ -84,6 +178,7 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
                   { class: "muted" },
                   [
                     r.cuisine,
+                    r.diet ? DIET_LABELS[r.diet] : null,
                     r.total_time_min ? `${r.total_time_min} min` : null,
                     r.needs_review ? "needs review" : null,
                     inList ? "in list" : null,
@@ -106,21 +201,31 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
     }
   }
 
-  let lastResults = [];
-
-  input.addEventListener("input", () => {
-    lastResults = searchRecipes(index, input.value);
-    renderList(lastResults);
-  });
-
-  selectToggle.textContent = selectMode ? "Cancel" : "Select";
-
   function refresh() {
+    const results = filteredResults();
+    const { byDiet, byCuisine } = facetCounts(index, {
+      query,
+      diets: [...dietSet],
+      cuisines: [...cuisineSet],
+    });
+    renderDietChips(byDiet);
+    renderCuisineChips(byCuisine);
+    renderList(results);
     selectToggle.textContent = selectMode ? "Cancel" : "Select";
     updateBatchBtn();
-    renderList(lastResults);
     addBatchBtn.hidden = !selectMode;
+    resultsSummary.textContent = `${results.length} recipe${results.length === 1 ? "" : "s"}`;
   }
+
+  input.addEventListener("input", () => {
+    query = input.value;
+    refresh();
+  });
+
+  const clearFiltersBtn = el("button", {
+    type: "button", class: "ghost chip-clear", dataset: { testid: "clear-filters" },
+    onClick: () => { dietSet.clear(); cuisineSet.clear(); refresh(); },
+  }, "Clear filters");
 
   const outstanding = supermarket.size();
 
@@ -130,14 +235,19 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
       selectToggle,
     ]),
     input,
+    el("div", { class: "filters" }, [
+      el("div", { class: "filter-label" }, [el("span", {}, "Diet"), clearFiltersBtn]),
+      dietRow,
+      el("div", { class: "filter-label" }, "Country"),
+      cuisineRow,
+      resultsSummary,
+    ]),
     list,
     addBatchBtn,
     navBar("search", { outstanding, onSelect: onSelectTab }),
   ]);
 
   mount(root, screen);
-  lastResults = searchRecipes(index, "");
-  renderList(lastResults);
   refresh();
   input.focus();
 }
