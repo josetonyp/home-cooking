@@ -1,0 +1,32 @@
+name: New recipe or recipe fix
+description: A recipe to add, a recipe to re-translate, or a needs_review flag to clear.
+labels: [recipe]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Add a new recipe
+        - Fix an existing recipe
+        - Clear a needs_review flag
+    validations:
+      required: true
+  - type: input
+    id: slug
+    attributes:
+      label: Slug
+      description: For fixes, the existing slug under data/recipes/. For a new recipe, propose one.
+      placeholder: "classic-cheesecake"
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source PDF (if adding)
+      placeholder: "Recetario source file name under Recetas/, or a URL / description for a brand-new recipe."
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes for the factory
+      description: Anything the pipeline needs to know — original language, double-check nutrition, specific photo to extract, etc.

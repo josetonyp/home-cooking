@@ -36,9 +36,18 @@ npm-debug.log*
 yarn-debug.log*
 .pnpm-debug.log*
 
-# Factory state (checked into gitignore because the factory writes it during runs)
+# Factory state the dispatcher and runner write during a lap. The LOCKS directory
+# contains the floor.json ratchet which IS committed; everything else inside it
+# is runtime noise.
 .factory/runs/
-.factory/locks/
+.factory/locks-runtime/
+.factory/needs-human.md
+.factory/prs/
+.factory/STOP
+
+# Factory build artifacts (deploy.sh writes these)
+.factory/build/
+.factory/deploy.log
 
 # Playwright / test artifacts
 playwright-report/

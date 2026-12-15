@@ -1,0 +1,69 @@
+name: scheduled-regression
+# The watchdog. Runs the E2E against the deployed GitHub Pages site every day.
+# A silent-death deploy (GITHUB_TOKEN trap, Pages stuck on an old build, SW
+# cache poisoned) looks exactly like a factory with nothing to do until this
+# fires. A failure here files a priority:high bug through normal triage.
+#
+# Two trap notes from references/deployment.md:
+#   - Scheduled workflows only run from the default branch — sitting this on a
+#     feature branch means it never fires, with no warning.
+#   - On a public repo, GitHub disables scheduled workflows after 60 days of
+#     repo inactivity. A factory that goes quiet gets switched off for being
+#     quiet. Any manual commit resets the counter.
+on:
+  schedule:
+    - cron: "0 7 * * *"   # 07:00 UTC daily
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  LIVE_URL: https://josetonyp.github.io/home-cooking/
+
+jobs:
+  live-e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Install
+        run: npm ci && npx playwright install --with-deps chromium
+
+      - name: Run the E2E against the live site
+        id: e2e
+        env:
+          E2E_BASE_URL: ${{ env.LIVE_URL }}
+          CI: "1"
+        run: npx playwright test --reporter=line
+
+      - name: File a bug if the live E2E failed
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const title = `scheduled-regression: live E2E failed at ${new Date().toISOString()}`;
+            const body = [
+              `The scheduled regression against the live site failed.`,
+              ``,
+              `Live URL: ${{ env.LIVE_URL }}`,
+              `Run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`,
+              ``,
+              `This is a factory-filed bug (FACTORY_RULES.md §4). Two consecutive`,
+              `failures escalate to factory:needs-human.`,
+            ].join('\n');
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title,
+              body,
+              labels: ['factory:accepted', 'priority:high', 'bug', 'scheduled-regression'],
+            });

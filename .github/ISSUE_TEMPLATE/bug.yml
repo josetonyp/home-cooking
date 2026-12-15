@@ -1,0 +1,36 @@
+name: Bug report
+description: Something the wife noticed, or a regression.
+labels: [bug]
+body:
+  - type: input
+    id: what
+    attributes:
+      label: What broke
+      description: One sentence. Which mode (Search / Supermarket / Cook) or which recipe.
+      placeholder: "Cooking Mode: Next-Step button does nothing on recipe 'classic-cheesecake'"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the app, enter the PIN
+        2. Search for 'cheesecake'
+        3. Tap the first result
+        4. Tap 'Start Cooking'
+        5. Tap 'Next step' — nothing changes
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device / browser
+      placeholder: "iPhone 14, iOS Safari 17"
+  - type: dropdown
+    id: offline
+    attributes:
+      label: Online or offline when it broke?
+      options: [Online, Offline, Unsure]
+    validations:
+      required: true
