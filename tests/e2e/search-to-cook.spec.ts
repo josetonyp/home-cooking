@@ -160,6 +160,23 @@ test("the wife opens the app and cooks step 2 of a curry", async ({ page, baseUR
   expect(restored).toBe(totalBefore);
   step("clear_filters_restores_total");
 
+  // --- STEP 20: open a recipe, then use the BROWSER back button to return
+  // to Search. The URL round-trip proves hash routing is wired — not a
+  // single-screen app that eats back-presses.
+  await page.locator('[data-testid="recipe-card"]').first().click();
+  await expect(page.locator("#screen-recipe")).toBeVisible();
+  expect(page.url()).toMatch(/#\/recipe\//);
+  await page.goBack();
+  await expect(page.locator("#screen-search")).toBeVisible();
+  expect(page.url()).toMatch(/#\/$/);
+  step("browser_back_returns_to_search");
+
+  // --- STEP 21: the browser forward button re-opens the same recipe.
+  await page.goForward();
+  await expect(page.locator("#screen-recipe")).toBeVisible();
+  expect(page.url()).toMatch(/#\/recipe\//);
+  step("browser_forward_restores_recipe");
+
   // Final marker — the gate greps for exactly this format
   // eslint-disable-next-line no-console
   console.log(`E2E_PASSED steps=${steps.length}`);

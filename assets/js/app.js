@@ -13,6 +13,35 @@ async function loadJson(url) {
   return res.json();
 }
 
+// Hash-based routing so the browser's back button navigates between screens
+// instead of exiting the app. Routes:
+//   #/            → Search
+//   #/supermarket → Supermarket
+//   #/recipe/<slug>
+//   #/cook/<slug>
+// We keep PIN out of the history entirely — navigating back past the first
+// unlocked route lands on Search again rather than the PIN gate, which is
+// what she'd expect since the PIN persists for the session.
+
+function parseHash() {
+  const raw = (window.location.hash || "").replace(/^#/, "");
+  if (!raw || raw === "/") return { name: "search" };
+  if (raw === "/supermarket") return { name: "supermarket" };
+  const r = raw.match(/^\/recipe\/(.+)$/);
+  if (r) return { name: "recipe", slug: decodeURIComponent(r[1]) };
+  const c = raw.match(/^\/cook\/(.+)$/);
+  if (c) return { name: "cook", slug: decodeURIComponent(c[1]) };
+  return { name: "search" };
+}
+
+function hashFor(route) {
+  if (route.name === "search") return "#/";
+  if (route.name === "supermarket") return "#/supermarket";
+  if (route.name === "recipe") return `#/recipe/${encodeURIComponent(route.slug)}`;
+  if (route.name === "cook") return `#/cook/${encodeURIComponent(route.slug)}`;
+  return "#/";
+}
+
 async function main() {
   const [config, index] = await Promise.all([
     loadJson("config.json"),
@@ -25,6 +54,10 @@ async function main() {
     index,
     recipeCache: new Map(),
     supermarket: createSupermarketStore({ storage: window.localStorage }),
+    unlocked: false,
+    // Remember where she wanted to go if she was deep-linking into a recipe
+    // and had to unlock first.
+    pendingRoute: parseHash(),
   };
 
   async function loadRecipe(slug) {
@@ -34,53 +67,84 @@ async function main() {
     return r;
   }
 
+  function navigate(route, { replace = false } = {}) {
+    const h = hashFor(route);
+    if (replace) history.replaceState(route, "", h);
+    else if (window.location.hash !== h) history.pushState(route, "", h);
+    void renderRoute(route);
+  }
+
   function selectTab(tab) {
-    if (tab === "search") showSearch();
-    else if (tab === "supermarket") showSupermarket();
+    navigate({ name: tab });
   }
 
-  function showSearch() {
-    renderSearchScreen(
-      root,
-      { index: state.index, supermarket: state.supermarket },
-      {
-        onOpen: (slug) => showRecipe(slug),
-        onSelectTab: selectTab,
-      },
-    );
+  async function renderRoute(route) {
+    if (!state.unlocked) {
+      renderPinScreen(root, { configuredPin: state.config.pin }, onUnlocked);
+      return;
+    }
+    if (route.name === "search") {
+      renderSearchScreen(
+        root,
+        { index: state.index, supermarket: state.supermarket },
+        {
+          onOpen: (slug) => navigate({ name: "recipe", slug }),
+          onSelectTab: selectTab,
+        },
+      );
+    } else if (route.name === "supermarket") {
+      await renderSupermarketScreen(
+        root,
+        { store: state.supermarket, loadRecipe },
+        {
+          onSelectTab: selectTab,
+          onOpenRecipe: (slug) => navigate({ name: "recipe", slug }),
+        },
+      );
+    } else if (route.name === "recipe") {
+      const recipe = await loadRecipe(route.slug).catch(() => null);
+      if (!recipe) return navigate({ name: "search" }, { replace: true });
+      renderRecipeScreen(
+        root,
+        { recipe, supermarket: state.supermarket },
+        {
+          onBack: () => history.back(),
+          onStartCooking: (s) => navigate({ name: "cook", slug: s }),
+          onSelectTab: selectTab,
+        },
+      );
+    } else if (route.name === "cook") {
+      const recipe = await loadRecipe(route.slug).catch(() => null);
+      if (!recipe) return navigate({ name: "search" }, { replace: true });
+      renderCookingScreen(
+        root,
+        { recipe },
+        {
+          onExit: () => history.back(),
+          onSelectTab: selectTab,
+        },
+      );
+    }
   }
 
-  async function showRecipe(slug) {
-    const recipe = await loadRecipe(slug);
-    renderRecipeScreen(
-      root,
-      { recipe, supermarket: state.supermarket },
-      {
-        onBack: showSearch,
-        onStartCooking: (s) => showCooking(s),
-        onSelectTab: selectTab,
-      },
-    );
+  function onUnlocked() {
+    state.unlocked = true;
+    // After unlock, either honour the deep link in the URL or default to Search.
+    const target = state.pendingRoute || { name: "search" };
+    navigate(target, { replace: true });
   }
 
-  async function showCooking(slug) {
-    const recipe = await loadRecipe(slug);
-    renderCookingScreen(
-      root,
-      { recipe },
-      { onExit: () => showRecipe(slug), onSelectTab: selectTab },
-    );
-  }
+  window.addEventListener("popstate", (ev) => {
+    const route = ev.state && ev.state.name ? ev.state : parseHash();
+    void renderRoute(route);
+  });
 
-  async function showSupermarket() {
-    await renderSupermarketScreen(
-      root,
-      { store: state.supermarket, loadRecipe },
-      { onSelectTab: selectTab, onOpenRecipe: (slug) => showRecipe(slug) },
-    );
-  }
+  // Normalise URL on first boot so the user is on a known route.
+  const initialRoute = parseHash();
+  history.replaceState(initialRoute, "", hashFor(initialRoute));
 
-  renderPinScreen(root, { configuredPin: config.pin }, showSearch);
+  // Always start at PIN; onUnlocked will route to the desired screen.
+  renderPinScreen(root, { configuredPin: state.config.pin }, onUnlocked);
 }
 
 main().catch((err) => {

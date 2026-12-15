@@ -596,3 +596,69 @@ button.secondary {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
+
+/* ---- Recipe detail layout at larger viewports ----
+ * Mobile keeps the vertical rhythm we already had. At ≥720 px the recipe
+ * expands into a two-column layout: hero + title + CTAs on the left,
+ * ingredients panel on the right. At ≥1080 px the content spreads a bit
+ * further but still caps the hero to a readable size.
+ */
+@media (min-width: 720px) {
+  .screen-recipe {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    grid-template-areas:
+      "back back"
+      "hero ingredients-head"
+      "hero ingredients"
+      "title ingredients"
+      "desc ingredients"
+      "servings ingredients"
+      "cta ingredients"
+      "needs ingredients"
+      "nav nav";
+    gap: 0.75rem 1.5rem;
+    align-items: start;
+  }
+
+  .screen-recipe > .ghost:first-of-type { grid-area: back; }
+  .screen-recipe > .hero { grid-area: hero; aspect-ratio: 3 / 2; max-height: 480px; object-fit: cover; }
+  .screen-recipe > .recipe-title { grid-area: title; }
+  .screen-recipe > .recipe-desc { grid-area: desc; }
+  .screen-recipe > .servings-control { grid-area: servings; }
+  .screen-recipe > .cta-row { grid-area: cta; }
+  .screen-recipe > h2 { grid-area: ingredients-head; margin: 0; align-self: end; }
+  .screen-recipe > .ingredients { grid-area: ingredients; margin: 0; }
+  .screen-recipe > .needs-review { grid-area: needs; }
+  .screen-recipe > .nav-bar { grid-area: nav; }
+}
+
+@media (min-width: 1080px) {
+  .screen-recipe {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 1rem 2rem;
+  }
+  .screen-recipe > .hero { max-height: 560px; }
+}
+
+/* ---- Supermarket detail layout — recipe list column & items column ---- */
+@media (min-width: 1080px) {
+  .screen-supermarket {
+    display: grid;
+    grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+    grid-template-areas:
+      "header header"
+      "recipes groups"
+      "actions groups"
+      "nav nav";
+    gap: 1rem 2rem;
+    align-items: start;
+  }
+  .screen-supermarket > .app-header { grid-area: header; }
+  .screen-supermarket > .sm-recipes,
+  .screen-supermarket > .sm-empty { grid-area: recipes; }
+  .screen-supermarket > .sm-actions { grid-area: actions; }
+  .screen-supermarket > .sm-groups,
+  .screen-supermarket > .muted:not(.sm-empty):not(.sm-summary) { grid-area: groups; }
+  .screen-supermarket > .nav-bar { grid-area: nav; }
+}
