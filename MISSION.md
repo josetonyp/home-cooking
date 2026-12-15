@@ -19,7 +19,7 @@ Single tenant (one family), single channel (one GH Pages site), zero backend. Th
 - **The wife.** Phone in the kitchen (hands busy, Wake Lock on), supermarket (no signal, one-handed), couch (planning the week).
 - **Jose.** Maintains content locally; publishes new recipes via `git push`.
 
-home-cooking is **not** a recipe platform, a social cookbook, a Marley Spoon clone, or a meal-planning SaaS.
+home-cooking is **not** a recipe platform, a social cookbook, a meal-kit catalog, or a meal-planning SaaS.
 
 ## Core capabilities (in scope)
 
