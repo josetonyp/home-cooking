@@ -1,0 +1,248 @@
+{
+  "id": "falafel-with-creamy-tahini-sauce-on-pearl-couscous-and-salad",
+  "slug": "falafel-with-creamy-tahini-sauce-on-pearl-couscous-and-salad",
+  "title": "Falafel with Creamy Tahini Sauce on Pearl Couscous and Salad",
+  "original_title": "Falafeln mit cremiger Tahinisauce auf Perlencouscous und Salat",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094435_008.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A Mediterranean-inspired falafel bowl featuring golden fried falafel and toasted sunflower seeds served over pearl couscous, fresh lettuce, and spiced tomatoes, with a creamy tahini sauce drizzled on top.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 20,
+  "total_time_min": 35,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Mediterranean",
+  "tags": [
+    "falafel",
+    "tahini",
+    "couscous",
+    "salad",
+    "vegetarian",
+    "quick"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/falafel-with-creamy-tahini-sauce-on-pearl-couscous-and-salad.webp",
+    "thumb_url": "images/recipes/thumbs/falafel-with-creamy-tahini-sauce-on-pearl-couscous-and-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large pan",
+    "Garlic press",
+    "Measuring cup"
+  ],
+  "ingredients": [
+    {
+      "name": "red onions",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "halved and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth seasoning",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "water",
+      "quantity": 1600.0,
+      "unit": "ml",
+      "preparation": "hot, plus additional 4-5 tbsp for tahini sauce",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pearl couscous",
+      "quantity": 800.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 8.0,
+      "unit": "pcs",
+      "preparation": "diced into 2cm pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sriracha sauce",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "pressed or finely minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tahini",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sunflower seeds",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "falafel",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "frozen",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "za'atar spice mix",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "iceberg lettuce",
+      "quantity": 800.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mayonnaise",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 8.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "white vinegar",
+      "quantity": 8.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Fry onions",
+      "instruction": "Peel, halve, and finely dice the red onions. Dissolve the vegetable broth seasoning in 800ml hot water. Fry the onion pieces in 2 tablespoons of olive oil over medium heat for about 1 minute, stirring frequently.",
+      "timer_min": 1
+    },
+    {
+      "step_number": 2,
+      "title": "Cook pearl couscous",
+      "instruction": "Add the pearl couscous to the onions and fry for about 1 minute, stirring. Deglaze the pan with the vegetable broth, then bring to a boil. Reduce heat to medium, cover, and simmer gently for 8-10 minutes until all broth is absorbed and the couscous is tender.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Season tomatoes",
+      "instruction": "Dice the tomatoes into approximately 2cm pieces. Mix with the sriracha sauce, 2 tablespoons of white vinegar, and salt and pepper to taste. Set aside.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare tahini sauce",
+      "instruction": "Press the garlic clove through a garlic press or mince it very finely. In a bowl, mix the garlic with tahini, 4-5 tablespoons of hot water, 3 tablespoons of mayonnaise, 2 tablespoons of white vinegar, and a pinch each of salt and pepper. Stir until smooth, adding more water or mayonnaise if needed to reach desired consistency.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Toast seeds and fry falafel",
+      "instruction": "Toast the sunflower seeds in a large pan over medium heat without any oil for 1-2 minutes until golden brown, stirring frequently to prevent burning. Transfer to a plate to cool. In the same pan, fry the falafel packages in 2 tablespoons of olive oil over medium heat for 4-5 minutes until golden brown on all sides.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Mix the cooked pearl couscous with half of the za'atar spice mix and season with salt and pepper to taste. Arrange the couscous and iceberg lettuce on serving plates. Top with the warm falafel and seasoned tomato pieces. Drizzle generously with the tahini sauce. Garnish with the toasted sunflower seeds and remaining za'atar spice mix. Serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 982,
+    "protein_g": 25.1,
+    "carbs_g": 105.7,
+    "fat_g": 51.3,
+    "fiber_g": 13.1,
+    "salt_g": 2.8
+  },
+  "tips": [
+    "Toast sunflower seeds carefully as they can quickly burn - remove from heat immediately when golden.",
+    "For a milder dish suitable for children, omit the sriracha sauce from the main recipe and add it only to your own portion when serving."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

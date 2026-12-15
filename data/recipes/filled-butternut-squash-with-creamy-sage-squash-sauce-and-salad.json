@@ -1,0 +1,241 @@
+{
+  "id": "filled-butternut-squash-with-creamy-sage-squash-sauce-and-salad",
+  "slug": "filled-butternut-squash-with-creamy-sage-squash-sauce-and-salad",
+  "title": "Filled Butternut Squash with Creamy Sage-Squash Sauce and Salad",
+  "original_title": "Gefüllter Butternusskürbis mit cremiger Salbei-Kürbis-Sauce und Salat",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091423_005.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Butternut squash halves are roasted until tender, then scooped and filled with caramelized red onions, roasted Brussels sprouts, walnuts, and tart dried cranberries, topped with melted hard cheese. Served with a silky sage and squash cream sauce and a fresh red chard salad dressed in vinaigrette.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 50,
+  "total_time_min": 65,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "European",
+  "tags": [
+    "vegetarian",
+    "squash",
+    "roasted",
+    "brussels sprouts",
+    "autumn",
+    "walnuts"
+  ],
+  "allergens": [
+    "dairy",
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/filled-butternut-squash-with-creamy-sage-squash-sauce-and-salad.webp",
+    "thumb_url": "images/recipes/thumbs/filled-butternut-squash-with-creamy-sage-squash-sauce-and-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet and parchment paper",
+    "Small pot",
+    "Immersion blender",
+    "Measuring cup",
+    "Box grater",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "butternut squashes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "halved lengthwise, seeds removed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "dried cranberries",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "coarsely chopped and soaked in warm water",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "brussels sprouts",
+      "quantity": 800.0,
+      "unit": "g",
+      "preparation": "halved",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic-herb seasoning mix",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh parsley and sage",
+      "quantity": 60.0,
+      "unit": "g",
+      "preparation": "leaves removed and finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onions",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "peeled and very thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "walnuts",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "coarsely chopped",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hard cheese",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "coarsely grated",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "creme fraiche",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red chard",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat and roast squash",
+      "instruction": "Preheat oven to 240°C (220°C convection). Halve butternut squashes lengthwise, remove seeds, and place on parchment-lined baking sheet. Bake for 30-35 minutes.",
+      "timer_min": 35
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare ingredients",
+      "instruction": "Coarsely chop cranberries and soak in warm water. Halve Brussels sprouts. Remove fresh herb leaves and chop finely. Peel and finely dice garlic. Peel and very thinly slice onions. Coarsely chop walnuts. Coarsely grate hard cheese.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Roast vegetables and caramelize onions",
+      "instruction": "Mix Brussels sprouts with half the garlic-herb seasoning mix, 1 tablespoon olive oil, salt and pepper. During the last 8 minutes of squash cooking, add Brussels sprouts to baking sheet and roast together. In a small pot, caramelize sliced onions with 1 tablespoon olive oil, salt, and sugar over medium heat for 3-5 minutes. Drain soaked cranberries.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 4,
+      "title": "Fill and bake squash",
+      "instruction": "Using a spoon, scoop out 2-3cm depth from squash halves, reserving the flesh. Mix roasted Brussels sprouts with caramelized onions and chopped walnuts, then fill squash halves. Sprinkle with drained cranberries and grated cheese. Bake for another 10-15 minutes until cheese is melted.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 5,
+      "title": "Make sage-squash sauce",
+      "instruction": "In small pot, gently simmer reserved squash flesh with 80ml water, creme fraiche, and fresh sage over medium heat for about 4 minutes. Season with diced garlic, salt, and pepper to taste. Blend until creamy using an immersion blender.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 6,
+      "title": "Prepare salad and serve",
+      "instruction": "Make vinaigrette by whisking together 2 tablespoons olive oil, 2 tablespoons vinegar, 1-2 tablespoons water, pinch of sugar, 1/2 teaspoon salt, and pepper. Toss with red chard. Arrange filled squash halves on plate, spoon sage-squash sauce alongside, add dressed salad, garnish with fresh parsley, and serve.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 639,
+    "protein_g": 15.6,
+    "carbs_g": 41.2,
+    "fat_g": 44.9,
+    "fiber_g": null,
+    "salt_g": 2.5
+  },
+  "tips": [
+    "If your baking sheet is small, you may need two sheets to roast the squash and Brussels sprouts together.",
+    "The squash flesh can be scooped out more easily after cooling for a few minutes."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

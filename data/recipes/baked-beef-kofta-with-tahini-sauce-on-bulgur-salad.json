@@ -1,0 +1,264 @@
+{
+  "id": "baked-beef-kofta-with-tahini-sauce-on-bulgur-salad",
+  "slug": "baked-beef-kofta-with-tahini-sauce-on-bulgur-salad",
+  "title": "Baked Beef Kofta with Tahini Sauce on Bulgur Salad",
+  "original_title": "Gebackene Bio-Kofta mit Tahinisauce auf Bulgursalat mit Gurke und Tomate",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091423.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Seasoned beef kofta baked in the oven and topped with creamy tahini sauce, served over fluffy bulgur salad with fresh cucumber and tomatoes. This Middle Eastern-inspired main course is protein-rich and flavorful.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 25,
+  "total_time_min": 45,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Middle Eastern",
+  "tags": [
+    "beef",
+    "kofta",
+    "tahini",
+    "bulgur",
+    "salad",
+    "lemon"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/baked-beef-kofta-with-tahini-sauce-on-bulgur-salad.webp",
+    "thumb_url": "images/recipes/thumbs/baked-beef-kofta-with-tahini-sauce-on-bulgur-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven and baking dish",
+    "Small pot with lid",
+    "Immersion blender with tall vessel",
+    "Measuring cup",
+    "Citrus press"
+  ],
+  "ingredients": [
+    {
+      "name": "beef broth seasoning",
+      "quantity": 2.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 6.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bulgur",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved, finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 4.0,
+      "unit": "clove",
+      "preparation": "finely diced or pressed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ground beef",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "greek spice mix",
+      "quantity": 4.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved, juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tahini",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cucumber",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered lengthwise, thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "cut into wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh dill",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "coarsely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 60.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 30.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "water",
+      "quantity": 600.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook bulgur",
+      "instruction": "Preheat the oven to 220°C (200°C fan). In a small pot, bring 300ml water with half of the beef broth seasoning and 1 teaspoon butter to a boil. Stir in the bulgur and cover. Simmer on low heat for 8-10 minutes until the water is absorbed and bulgur is tender.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 2,
+      "title": "Season ground beef",
+      "instruction": "Butter a medium baking dish. Peel and finely dice the onion and garlic. Mix the ground beef with the diced onion, half of the diced garlic, the Greek spice mix, and a pinch each of salt and pepper.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Bake kofta",
+      "instruction": "With slightly damp hands, roll the meat mixture into 4 equal balls and shape into 2cm-wide, 5cm-long kofta. Place in the prepared baking dish and bake for about 8 minutes.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 4,
+      "title": "Make tahini sauce and finish",
+      "instruction": "Halve the lemon and juice it. Add the lemon juice, tahini, remaining garlic, 1 teaspoon flour, and a pinch of salt to a tall vessel. Blend with an immersion blender, slowly adding 100-150ml water until a thick, creamy sauce forms. Drizzle the sauce over the kofta and bake for another 5-8 minutes until the sauce thickens and bubbles.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare salad",
+      "instruction": "Quarter the cucumber lengthwise and slice thinly. Cut the tomatoes into wedges. Coarsely chop the dill. Toss the cucumber, tomatoes, and dill with 2 tablespoons olive oil, 1 tablespoon vinegar, a pinch of salt, and a pinch of sugar.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Fluff the cooked bulgur with a fork and fold in the salad vegetables. Distribute the bulgur onto plates, top with the kofta and tahini sauce, and serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 986,
+    "protein_g": 42.6,
+    "carbs_g": 72.4,
+    "fat_g": 56.9,
+    "fiber_g": 16.8,
+    "salt_g": 4.5
+  },
+  "tips": [],
+  "needs_review": false,
+  "review_notes": ""
+}

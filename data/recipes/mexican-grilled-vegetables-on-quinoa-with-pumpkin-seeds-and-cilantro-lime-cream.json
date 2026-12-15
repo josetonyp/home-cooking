@@ -1,0 +1,221 @@
+{
+  "id": "mexican-grilled-vegetables-on-quinoa-with-pumpkin-seeds-and-cilantro-lime-cream",
+  "slug": "mexican-grilled-vegetables-on-quinoa-with-pumpkin-seeds-and-cilantro-lime-cream",
+  "title": "Mexican Grilled Vegetables on Quinoa with Pumpkin Seeds and Cilantro-Lime Cream",
+  "original_title": "Mexikanisches Grillgemüse an Quinoa mit Kürbiskernen und Koriander-Limetten-Creme",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091239_010.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A vibrant vegan main course featuring roasted seasonal vegetables tossed with Mexican spices, served over tricolor quinoa and topped with a zesty cilantro-lime cream. Light, protein-rich, and full of fresh flavors.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 25,
+  "total_time_min": 45,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Mexican",
+  "tags": [
+    "vegan",
+    "quinoa",
+    "vegetables",
+    "quick",
+    "gluten-free"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/mexican-grilled-vegetables-on-quinoa-with-pumpkin-seeds-and-cilantro-lime-cream.webp",
+    "thumb_url": "images/recipes/thumbs/mexican-grilled-vegetables-on-quinoa-with-pumpkin-seeds-and-cilantro-lime-cream.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven with grill function",
+    "2 baking sheets and parchment paper",
+    "Medium pot with lid",
+    "Measuring cup",
+    "Grater",
+    "Citrus press",
+    "Garlic press",
+    "Colander"
+  ],
+  "ingredients": [
+    {
+      "name": "quinoa tricolore",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "baby corn",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "canned, drained",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "zucchini",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut into sticks",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "pressed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pumpkin seeds",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mexican spice mix",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cilantro",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "chopped with stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lime",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "zested and juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chili pepper",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "sliced into thin rings",
+      "aisle": "produce",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegan mayonnaise",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat and start quinoa",
+      "instruction": "Preheat oven to 220°C with grill function or convection setting. Bring 800ml lightly salted water to a boil in a medium pot. Rinse quinoa in a fine-mesh sieve under warm water, then add to the boiling water and simmer covered on low-medium heat for 10–12 minutes. Remove from heat and keep warm until serving.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare vegetables",
+      "instruction": "Drain baby corn in a sieve and pat dry if needed. Cut zucchini lengthwise into slices about 1 cm wide, then cut those slices into sticks about 4 cm long. Peel garlic and press through a garlic press.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Roast vegetables",
+      "instruction": "Distribute baby corn, zucchini sticks, and pumpkin seeds on two parchment-lined baking sheets. Drizzle with 2 tbsp olive oil total, add pressed garlic and Mexican spice mix, then season generously with salt and pepper. Toss to combine. Roast in the oven for 10–15 minutes, stirring halfway through and swapping sheet positions if needed.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 4,
+      "title": "Make cilantro-lime cream",
+      "instruction": "Roughly chop cilantro with stems. Zest one lime, then cut both limes in half and squeeze the juice. Slice the chili into thin rings. In a bowl, mix 6 tbsp vegan mayonnaise with the chopped cilantro, lime zest, lime juice, and chili rings to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Finish quinoa",
+      "instruction": "Finely dice the tomatoes and fold them into the cooked warm quinoa.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Divide the tomato-quinoa mixture among serving plates. Top with roasted vegetables and garnish generously with cilantro-lime cream. Serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 621,
+    "protein_g": 19.3,
+    "carbs_g": 55.7,
+    "fat_g": 34.0,
+    "fiber_g": 10.6,
+    "salt_g": 0.8
+  },
+  "tips": [
+    "If you prefer less heat, remove the seeds from the chili pepper or omit it entirely.",
+    "Wash all vegetables thoroughly before use.",
+    "The cilantro-lime cream can be made ahead and refrigerated for up to 1 day."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

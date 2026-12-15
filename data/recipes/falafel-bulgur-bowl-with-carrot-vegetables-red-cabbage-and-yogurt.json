@@ -1,0 +1,239 @@
+{
+  "id": "falafel-bulgur-bowl-with-carrot-vegetables-red-cabbage-and-yogurt",
+  "slug": "falafel-bulgur-bowl-with-carrot-vegetables-red-cabbage-and-yogurt",
+  "title": "Falafel-Bulgur Bowl with Carrot Vegetables, Red Cabbage and Yogurt",
+  "original_title": "Falafel-Bulgur-Bowl mit Karottengemüse, Rotkohl und Joghurt",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094857_002.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A vibrant vegetarian bowl featuring crispy falafels and roasted carrots served over fluffy bulgur, topped with pickled red cabbage, fresh vegetables, and a creamy yogurt-herb sauce.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "total_time_min": 40,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Mediterranean",
+  "tags": [
+    "vegetarian",
+    "falafel",
+    "bulgur",
+    "quick",
+    "healthy",
+    "bowl"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/falafel-bulgur-bowl-with-carrot-vegetables-red-cabbage-and-yogurt.webp",
+    "thumb_url": "images/recipes/thumbs/falafel-bulgur-bowl-with-carrot-vegetables-red-cabbage-and-yogurt.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Medium pot",
+    "Large frying pan",
+    "Measuring cup"
+  ],
+  "ingredients": [
+    {
+      "name": "bulgur",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced into thin rounds",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "smoked paprika powder",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "falafel",
+      "quantity": 2.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "frozen",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsley and chives",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "minced or grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yogurt",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red cabbage",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "sliced into fine strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cucumber",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "sliced into thin rounds",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "diced into small pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 45.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 45.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook the bulgur",
+      "instruction": "Bring 600ml lightly salted water to a boil in a medium pot with lid. Stir the bulgur into the boiling water and simmer covered over low heat for 8-10 minutes until the water is absorbed and bulgur is cooked through. Let rest without heat for approximately 5 minutes.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare the carrots",
+      "instruction": "Peel the carrots if necessary and slice into thin rounds. Toss the carrot slices with 1 tablespoon olive oil and add a generous pinch each of salt and smoked paprika powder.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Fry carrots and falafel",
+      "instruction": "Heat 2 tablespoons olive oil in a large frying pan over medium heat. Fry the seasoned carrot slices for 2-3 minutes on each side. Add the falafels and continue frying for 5-6 minutes total until the falafels are golden brown and the carrots are tender. Keep warm until serving.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 4,
+      "title": "Make the yogurt sauce",
+      "instruction": "Finely chop the parsley with stems and chives. Peel and mince or grate the garlic. Mix the yogurt with the herbs, garlic, 1-2 tablespoons water, and a generous pinch each of salt and pepper. Add more water if the sauce is too thick.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare the pickled red cabbage",
+      "instruction": "Slice the red cabbage into fine strips. Peel and finely dice the red onion. Bring the diced onion to a boil in a medium pot with 3 tablespoons vinegar, 2 tablespoons water, 1 teaspoon sugar, and a generous pinch of salt. Remove from heat immediately when boiling. Stir in the red cabbage strips and season with pepper.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Cut vegetables and assemble",
+      "instruction": "Halve the cucumber lengthwise and slice into thin rounds. Dice the tomatoes into small pieces. Distribute the cooked bulgur among serving plates. Arrange the sliced cucumbers, diced tomatoes, fried carrots, red cabbage, and falafels on top. Drizzle generously with the yogurt sauce and serve.",
+      "timer_min": 5
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 698,
+    "protein_g": 20.6,
+    "carbs_g": 80.7,
+    "fat_g": 27.9,
+    "fiber_g": 21.5,
+    "salt_g": 1.0
+  },
+  "tips": [
+    "Wash vegetables thoroughly before preparation, especially leafy greens.",
+    "The red cabbage can be prepared ahead of time and kept refrigerated."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

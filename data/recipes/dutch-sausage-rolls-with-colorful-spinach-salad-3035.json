@@ -1,0 +1,248 @@
+{
+  "id": "dutch-sausage-rolls-with-colorful-spinach-salad-3035",
+  "slug": "dutch-sausage-rolls-with-colorful-spinach-salad-3035",
+  "title": "Dutch Sausage Rolls with Colorful Spinach Salad",
+  "original_title": "Niederländische Sausage Rolls mit buntem Spinatsalat",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094715_001.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Homemade Dutch-style sausage rolls made with ground beef, panko breadcrumbs, and ras-el-hanout spice wrapped in puff pastry. Served alongside a fresh, colorful spinach salad with cucumber, tomatoes, and a tangy vinaigrette.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 22,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Dutch",
+  "tags": [
+    "sausage rolls",
+    "puff pastry",
+    "ground beef",
+    "spinach",
+    "baked"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "soy",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/dutch-sausage-rolls-with-colorful-spinach-salad-3035.webp",
+    "thumb_url": "images/recipes/thumbs/dutch-sausage-rolls-with-colorful-spinach-salad-3035.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "oven",
+    "2 baking sheets",
+    "pastry brush",
+    "mixing bowl"
+  ],
+  "ingredients": [
+    {
+      "name": "ground beef",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "panko breadcrumbs",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ras-el-hanout spice mix",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "puff pastry sheets",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggs",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "water",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "for egg wash",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cucumber",
+      "quantity": 1.0,
+      "unit": "large",
+      "preparation": "quartered lengthwise, diced into 0.5 cm pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomato ketchup",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mustard",
+      "quantity": 1.5,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "honey",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare the filling",
+      "instruction": "Preheat oven to 220°C (200°C convection). Whisk 2 eggs and reserve 2 tbsp for step 3. Mix the remaining egg with ground beef, panko breadcrumbs, ras-el-hanout spice mix, soy sauce, 1 tsp mustard, salt, and pepper until well combined.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare the sausage rolls",
+      "instruction": "Unroll puff pastry sheets on 2 baking sheets with parchment paper facing down and cut each into 8 rectangles. Form the beef mixture into 16 small sausages and place one in the center of each pastry rectangle. Fold the pastry edges over and press down with your fingers.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Bake the sausage rolls",
+      "instruction": "Place sausage rolls on baking sheets with the seam side facing out and make two diagonal cuts on the top. Mix reserved egg with 2 tbsp water, brush over the rolls, then bake for 18-22 minutes until pastry is golden brown and filling is cooked through.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 4,
+      "title": "Make the dressing",
+      "instruction": "Whisk together 4 tbsp olive oil, 2 tbsp vinegar, 0.5 tsp mustard, 0.5 tsp honey, salt, and pepper.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare the vegetables",
+      "instruction": "Quarter the cucumber lengthwise and cut into approximately 0.5 cm pieces. Roughly dice the tomatoes.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Assemble and serve",
+      "instruction": "Toss together the cucumber, tomatoes, and baby spinach with the dressing. Serve the sausage rolls with the salad and 1 tbsp ketchup per portion.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 1132,
+    "protein_g": 40.1,
+    "carbs_g": 66.5,
+    "fat_g": 76.9,
+    "fiber_g": 4.2,
+    "salt_g": null
+  },
+  "tips": [
+    "Depending on your oven, switch the baking sheets halfway through cooking for even browning.",
+    "Wash vegetables thoroughly, especially leafy greens."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

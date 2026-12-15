@@ -1,0 +1,220 @@
+{
+  "id": "grilled-cheese-with-apple-onion-chutney-and-indian-oven-vegetables",
+  "slug": "grilled-cheese-with-apple-onion-chutney-and-indian-oven-vegetables",
+  "title": "Grilled Cheese with Apple-Onion Chutney and Indian Oven Vegetables",
+  "original_title": "Grillkäse mit Apfel-Zwiebel-Chutney und indischem Ofengemüse",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091632_007.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Warm slices of grilled cheese topped with tangy apple-onion chutney and accompanied by tandoori-spiced roasted potatoes and cauliflower—a vegetarian main with Indian flavors from a German meal-kit service.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 30,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Indian",
+  "tags": [
+    "cheese",
+    "tandoori",
+    "roasted vegetables",
+    "chutney",
+    "vegetarian",
+    "quick"
+  ],
+  "allergens": [
+    "dairy",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/grilled-cheese-with-apple-onion-chutney-and-indian-oven-vegetables.webp",
+    "thumb_url": "images/recipes/thumbs/grilled-cheese-with-apple-onion-chutney-and-indian-oven-vegetables.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "2 baking sheets",
+    "Parchment paper",
+    "Medium pot with lid",
+    "Large pan",
+    "Vegetable peeler",
+    "Measuring cup"
+  ],
+  "ingredients": [
+    {
+      "name": "waxy potatoes",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cauliflower",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tandoori masala",
+      "quantity": 5.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onions",
+      "quantity": 6.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "apples",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "peeled and cored",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sesame seeds",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "grilled cheese",
+      "quantity": 800.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsley",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "brown sugar",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 12.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 200.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "water",
+      "quantity": 200.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Roast vegetables",
+      "instruction": "Preheat oven to 220°C (200°C convection). Cut potatoes (with skin) into 2-3cm wide wedges. Cut cauliflower into ~3cm florets. Toss vegetables with 2 tbsp olive oil, 2/3 of the tandoori masala, and a generous pinch of salt. Spread onto two parchment-lined baking sheets and roast for about 25 minutes until golden brown, swapping sheets halfway through.",
+      "timer_min": 25
+    },
+    {
+      "step_number": 2,
+      "title": "Sauté onions and prepare apples",
+      "instruction": "Peel and halve red onions, then slice thinly. In a medium pot, sauté the onions in 2 tbsp olive oil over medium heat for 2-3 minutes. Meanwhile, peel, quarter, and core apples, then cut into 1-2cm pieces.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 3,
+      "title": "Cook chutney",
+      "instruction": "Add apple pieces and 1 tbsp brown sugar to the onions, stirring to melt the sugar. Add 1 tbsp sesame seeds, about 100ml vinegar, and 100ml water, then bring to a boil. Simmer the chutney covered for about 15 minutes, adding more water if needed. Season with salt and pepper to taste.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 4,
+      "title": "Season grilled cheese",
+      "instruction": "Cut grilled cheese lengthwise into ~0.5cm thick slices and rub with the remaining tandoori masala mixture.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Pan-fry grilled cheese",
+      "instruction": "In a large pan, fry the seasoned cheese slices in 2 tbsp olive oil over medium heat until golden brown on each side, about 1-2 minutes per side.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Divide the fried cheese, roasted vegetables, and chutney among plates. Garnish with fresh parsley and serve.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 846,
+    "protein_g": 34.6,
+    "carbs_g": 62.9,
+    "fat_g": 49.3,
+    "fiber_g": 9.9,
+    "salt_g": 2.5
+  },
+  "tips": [],
+  "needs_review": false,
+  "review_notes": ""
+}

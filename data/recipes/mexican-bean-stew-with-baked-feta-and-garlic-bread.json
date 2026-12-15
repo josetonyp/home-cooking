@@ -1,0 +1,207 @@
+{
+  "id": "mexican-bean-stew-with-baked-feta-and-garlic-bread",
+  "slug": "mexican-bean-stew-with-baked-feta-and-garlic-bread",
+  "title": "Mexican Bean Stew with Baked Feta and Garlic Bread",
+  "original_title": "Bohneneintopf mit Feta überbacken, mexikanische Art mit Vollkornbaguette",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091632_008.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A hearty Mexican-style bean stew made with Borlotti beans, bell peppers, and tomatoes, topped with crumbled feta cheese and baked until golden. Served with toasted whole grain baguette slices spread with fresh garlic and olive oil.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "total_time_min": 40,
+  "difficulty": "easy",
+  "category": "soup",
+  "cuisine": "Mexican",
+  "tags": [
+    "beans",
+    "Mexican",
+    "feta",
+    "one-pot",
+    "vegetarian"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/mexican-bean-stew-with-baked-feta-and-garlic-bread.webp",
+    "thumb_url": "images/recipes/thumbs/mexican-bean-stew-with-baked-feta-and-garlic-bread.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven and baking dish",
+    "Baking sheet and baking paper",
+    "Large pot",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrot",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced thin",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bell pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered, diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh coriander",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "roughly chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "borlotti beans",
+      "quantity": 2.0,
+      "unit": "cans",
+      "preparation": "drained",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mexican spice mix",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "diced tomatoes",
+      "quantity": 2.0,
+      "unit": "cans",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "feta cheese",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "crumbled",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "whole grain baguette roll",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables and preheat",
+      "instruction": "Preheat oven to 200°C (180°C convection). Peel and finely dice garlic and onion. Peel carrots if needed and slice thin. Quarter bell peppers, remove seeds, and dice roughly. Roughly chop fresh coriander with stems. Drain and rinse beans in a sieve.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 2,
+      "title": "Cook the stew base",
+      "instruction": "In a large pot, sauté the onions and carrots with 2 tablespoons olive oil, 2 teaspoons Mexican spice mix, and a good pinch of salt over medium heat for 2-3 minutes. Add the bell pepper, diced garlic, and drained beans. Add the diced tomatoes. Season with more spice mix, salt, and pepper to taste. Simmer for 4-5 minutes.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 3,
+      "title": "Crumble the feta",
+      "instruction": "While the stew simmers, crumble the feta cheese with your fingers or a fork.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 4,
+      "title": "Bake the stew",
+      "instruction": "Transfer the stew to a baking dish. Distribute the crumbled feta evenly over the top. Bake in the preheated oven for about 10 minutes.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 5,
+      "title": "Toast the garlic bread",
+      "instruction": "Slice the baguette rolls and place on a baking sheet lined with baking paper. Peel the remaining garlic clove, finely mince or press through a garlic press, and distribute over the bread slices. Drizzle with 2 tablespoons olive oil total. Toast in the oven for 4-5 minutes until crispy.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Garnish the baked stew with fresh coriander to taste. Serve with the toasted garlic bread.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 692,
+    "protein_g": 26.8,
+    "carbs_g": 67.7,
+    "fat_g": 31.3,
+    "fiber_g": 19.3,
+    "salt_g": 2.8
+  },
+  "tips": [],
+  "needs_review": false,
+  "review_notes": ""
+}

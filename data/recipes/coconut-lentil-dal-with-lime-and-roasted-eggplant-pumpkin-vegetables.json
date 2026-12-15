@@ -1,0 +1,238 @@
+{
+  "id": "coconut-lentil-dal-with-lime-and-roasted-eggplant-pumpkin-vegetables",
+  "slug": "coconut-lentil-dal-with-lime-and-roasted-eggplant-pumpkin-vegetables",
+  "title": "Coconut Lentil Dal with Lime and Roasted Eggplant-Pumpkin Vegetables",
+  "original_title": "Winterspecial: Kokos-Linsendal mit Limette dazu Auberginen-Kürbis-Gemüse und Reis",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094543_005.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A winter special featuring creamy coconut red lentil dal flavored with aromatic curry spices and lime. Served alongside roasted eggplant and pumpkin vegetables with basmati rice.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 30,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Indian",
+  "tags": [
+    "lentils",
+    "coconut",
+    "dal",
+    "curry",
+    "rice",
+    "eggplant",
+    "roasted",
+    "vegan",
+    "gluten-free"
+  ],
+  "allergens": [
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/coconut-lentil-dal-with-lime-and-roasted-eggplant-pumpkin-vegetables.webp",
+    "thumb_url": "images/recipes/thumbs/coconut-lentil-dal-with-lime-and-roasted-eggplant-pumpkin-vegetables.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet and parchment paper",
+    "Large pot",
+    "Medium pot with lid",
+    "Immersion blender with tall container",
+    "Measuring cup",
+    "Microplane or zester",
+    "Citrus press",
+    "Sieve or strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "lime",
+      "quantity": 1.33,
+      "unit": "pcs",
+      "preparation": "untreated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "peeled and roughly chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "ginger",
+      "quantity": 1.33,
+      "unit": "piece",
+      "preparation": "peeled and roughly chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chili pepper",
+      "quantity": 1.33,
+      "unit": "pcs",
+      "preparation": "deseeded and roughly chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "madras curry powder",
+      "quantity": 1.33,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "shredded coconut",
+      "quantity": 33.33,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut milk",
+      "quantity": 400.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red lentils",
+      "quantity": 266.67,
+      "unit": "g",
+      "preparation": "rinsed until water runs clear",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hokkaido pumpkin",
+      "quantity": 1.33,
+      "unit": "pcs",
+      "preparation": "small, halved, seeded, cut into 1cm wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggplant",
+      "quantity": 1.33,
+      "unit": "pcs",
+      "preparation": "halved lengthwise, cut into 1-2cm wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 1.33,
+      "unit": "pcs",
+      "preparation": "peeled, halved, cut into 3 wedges per half",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "basmati rice",
+      "quantity": 266.67,
+      "unit": "g",
+      "preparation": "rinsed until water runs clear",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare masala paste",
+      "instruction": "Preheat oven to 240°C (220°C convection). Zest one lime, then halve both limes and squeeze the juice. Peel garlic and ginger, chop roughly. Deseed chilies and chop roughly. Blend garlic, ginger, curry powder, coconut flakes, 4 tablespoons coconut milk, and 3 tablespoons lime juice into a smooth paste.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 2,
+      "title": "Cook lentils",
+      "instruction": "Rinse lentils in a sieve under cold water until water runs clear. Heat 2 tablespoons oil in a large pot over medium heat. Fry the masala paste for 4-5 minutes until fragrant. Add rinsed lentils and remaining coconut milk, plus 700 milliliters water. Bring to a boil, then simmer for 15-20 minutes, stirring occasionally.",
+      "timer_min": 25
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare vegetables",
+      "instruction": "Halve pumpkins, remove seeds, and cut into approximately 1 centimeter thick wedges. Halve eggplants lengthwise, then cut lengthwise into 1-2 centimeter thick wedges. Peel onions, halve them, and cut each half into 3 wedges.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 4,
+      "title": "Roast vegetables",
+      "instruction": "Place prepared vegetables on a parchment-lined baking sheet. Toss with 4 tablespoons oil, 1 teaspoon salt, and 1/2 teaspoon pepper, ensuring even coating. Distribute vegetables in a single layer and roast in the preheated oven for 20-25 minutes until golden brown.",
+      "timer_min": 25
+    },
+    {
+      "step_number": 5,
+      "title": "Cook rice",
+      "instruction": "Bring 800 milliliters lightly salted water to a boil in a medium pot. Rinse basmati rice in a sieve until water runs clear. Add rice to the boiling water, cover, and cook on the lowest heat for 10-12 minutes until water is absorbed and rice is tender. Remove from heat and let rest, covered, for about 5 minutes.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Cut remaining lime into wedges. Sprinkle lime zest over roasted vegetables and return to oven for 2-3 minutes. Taste lentil dal and season with salt, pepper, and remaining lime juice as desired. Serve dal with rice, top with roasted vegetables, and garnish with lime wedges.",
+      "timer_min": 5
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 1349,
+    "protein_g": 33.8,
+    "carbs_g": 166.1,
+    "fat_g": 64.5,
+    "fiber_g": 34.4,
+    "salt_g": 0.0
+  },
+  "tips": [
+    "Use a second baking sheet if needed to ensure vegetables roast evenly without crowding.",
+    "Hokkaido pumpkins are ideal for this recipe as they cook evenly; any firm winter squash works as an alternative.",
+    "Rinse the rice thoroughly until water runs clear for fluffier, more separated grains.",
+    "The dal can be thinned or thickened by adjusting the water amount to your preference."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

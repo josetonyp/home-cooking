@@ -1,0 +1,245 @@
+{
+  "id": "winter-special-low-carb-bean-and-sausage-stew-with-basil-garlic-oil-and-mozzarella",
+  "slug": "winter-special-low-carb-bean-and-sausage-stew-with-basil-garlic-oil-and-mozzarella",
+  "title": "Winter Special Low Carb Bean and Sausage Stew with Basil-Garlic Oil and Mozzarella",
+  "original_title": "Winterspecial Low Carb: Bohnen-Wurst-Eintopf mit Basilikum-Knoblauch-öl und Mozzarella",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094543_004.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A hearty, low-carb German stew made with sausage, beans, root vegetables, and smoked paprika, finished with creamy mozzarella and fragrant basil-garlic oil. This warming one-pot dish combines tender vegetables, protein-rich beans, and flavorful sausage in a simple, satisfying meal.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 30,
+  "total_time_min": 45,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "low-carb",
+    "stew",
+    "sausage",
+    "beans",
+    "hearty",
+    "one-pot"
+  ],
+  "allergens": [
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/winter-special-low-carb-bean-and-sausage-stew-with-basil-garlic-oil-and-mozzarella.webp",
+    "thumb_url": "images/recipes/thumbs/winter-special-low-carb-bean-and-sausage-stew-with-basil-garlic-oil-and-mozzarella.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot with lid",
+    "Measuring cup"
+  ],
+  "ingredients": [
+    {
+      "name": "red onions",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "halved and thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic cloves",
+      "quantity": 4.0,
+      "unit": "clove",
+      "preparation": "thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "carrots",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "halved lengthwise and thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsnips",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "halved lengthwise and thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pork sausages",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "casing removed and cut into bite-sized pieces",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "smoked paprika",
+      "quantity": 4.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth seasoning packet",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "canned diced tomatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "canned white beans",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh basil leaves",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh thyme sprigs",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mozzarella cheese",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 16.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 400.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare the vegetables",
+      "instruction": "Peel the onions, halve them, and slice into thin strips. Peel the garlic and cut into thin slices. Peel the carrots and parsnips if desired, halve them lengthwise, and slice thinly crosswise.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cook the sausage",
+      "instruction": "Remove the casing from the sausages, cut into bite-sized pieces, and fry in a large pot with 2 tablespoons olive oil over medium-low heat for about 4 minutes until golden brown and easily lifting from the pot. Add the onions and cook for another 2-3 minutes.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 3,
+      "title": "Add the remaining vegetables",
+      "instruction": "Add the carrots, parsnips, two-thirds of the garlic, 2 teaspoons smoked paprika, and the vegetable broth seasoning to the pot. Cook for 2-3 minutes while stirring. Add 2 teaspoons olive oil if needed.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 4,
+      "title": "Simmer the stew",
+      "instruction": "Add the canned diced tomatoes, canned white beans with their liquid, the thyme sprigs, and 200 ml water to the pot. Simmer for about 20 minutes. Add more water if the stew becomes too thick.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 5,
+      "title": "Make the basil-garlic oil",
+      "instruction": "While the stew simmers, pluck some basil leaves from the stems and reserve for garnish. Finely chop the remaining basil and stems. Finely dice the remaining garlic and mix with the chopped basil, 6 tablespoons olive oil, and a pinch of salt.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Remove the thyme from the stew and season with smoked paprika, 1 tablespoon vinegar, salt, and pepper to taste. Cut the mozzarella into coarse chunks. Ladle the stew into deep bowls, top with mozzarella pieces, drizzle with 1 tablespoon basil-garlic oil per bowl, and garnish with reserved basil leaves and pepper.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 824,
+    "protein_g": 33.5,
+    "carbs_g": 42.1,
+    "fat_g": 56.0,
+    "fiber_g": 16.8,
+    "salt_g": null
+  },
+  "tips": [
+    "Leftover basil-garlic oil can be used for pizza or pasta dishes within 3 days.",
+    "This low-carb recipe is suitable for various dietary preferences.",
+    "Adjust the water amount based on your preferred stew consistency."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

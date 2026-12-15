@@ -1,0 +1,242 @@
+{
+  "id": "pork-burger-with-beetroot-and-crispy-potato-wedges",
+  "slug": "pork-burger-with-beetroot-and-crispy-potato-wedges",
+  "title": "Pork Burger with Beetroot and Crispy Potato Wedges",
+  "original_title": "Burger mit Schweinehack und Roter Bete dazu knusprige Kartoffelwedges",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091632.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Homemade pork burgers topped with roasted beetroot, crispy onion rings, fresh spinach, and tomato, served with golden baked potato wedges. A hearty German-style burger featuring savory meat patties seasoned with onion jam and garlic herbs.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 35,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "burger",
+    "pork",
+    "beetroot",
+    "potato wedges",
+    "grilled"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "dairy",
+    "mustard",
+    "sulfites"
+  ],
+  "image": {
+    "url": "images/recipes/pork-burger-with-beetroot-and-crispy-potato-wedges.webp",
+    "thumb_url": "images/recipes/thumbs/pork-burger-with-beetroot-and-crispy-potato-wedges.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet and parchment paper",
+    "Small pot with lid",
+    "Large skillet",
+    "Vegetable peeler"
+  ],
+  "ingredients": [
+    {
+      "name": "beetroot",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "peeled, thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby potatoes",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "cut into 1cm thick wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "grill spice mix",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "one half finely diced, one half sliced into rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pork mince",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion jam",
+      "quantity": 2,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic herb spice mix",
+      "quantity": 2,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "brioche burger buns",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mayonnaise",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mustard",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Bake potato wedges",
+      "instruction": "Preheat oven to 220°C (200°C fan). Peel beetroot, slice thinly, place in small pot with enough water, bring to boil, and simmer covered over high heat for about 15 minutes. Cut potatoes into 1cm thick wedges, toss with 2 tbsp olive oil, half the grill spice mix, 1 tsp salt, and 1 pinch pepper, then bake for 20-25 minutes.",
+      "timer_min": 40
+    },
+    {
+      "step_number": 2,
+      "title": "Form patties",
+      "instruction": "Peel onions and halve one. Finely dice one half and slice the other into rings. Mix diced onion with pork mince, onion jam, garlic herb spice mix, 2 tbsp mustard, 1 tsp salt, and 1/2 tsp pepper. Form into 4 equal patties approximately 10cm in diameter.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare onions and tomatoes",
+      "instruction": "Mix 4 tbsp flour and remaining grill spice on a deep plate. Separate onion rings, coat in spice flour mixture, and set aside. Slice tomatoes and season each slice with 1 pinch salt and pepper.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Fry onion rings",
+      "instruction": "Fry onion rings in large skillet with 4 tbsp olive oil over medium heat for 2-3 minutes on each side until crispy. Drain on paper towels. Drain beetroot in sieve.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 5,
+      "title": "Cook patties and toast buns",
+      "instruction": "Fry patties in same skillet with 2 tbsp olive oil over medium heat for 3-4 minutes on each side until cooked through. Meanwhile, cut buns in half and toast in oven for 2-3 minutes.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 6,
+      "title": "Assemble burgers",
+      "instruction": "Spread cut sides of buns with total of 4 tbsp mayonnaise, layer with patty, beetroot, spinach, tomatoes, and onion rings. Serve with potato wedges.",
+      "timer_min": 2
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 959,
+    "protein_g": 37.4,
+    "carbs_g": 87.3,
+    "fat_g": 51.0,
+    "fiber_g": 10.0,
+    "salt_g": 2.3
+  },
+  "tips": [
+    "Drain beetroot thoroughly before assembling to avoid soggy burgers.",
+    "Prep all vegetables and form patties ahead for faster final assembly.",
+    "The onion jam adds sweetness that balances the savory burger patty."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,241 @@
+{
+  "id": "korean-sweet-and-sour-noodle-pan-with-shrimp-and-crispy-vegetables",
+  "slug": "korean-sweet-and-sour-noodle-pan-with-shrimp-and-crispy-vegetables",
+  "title": "Korean Sweet and Sour Noodle Pan with Shrimp and Crispy Vegetables",
+  "original_title": "Koreanische Nudelpfanne mit Garnelen süß-sauer mit knackigem Gemüse",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091423_002.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A vibrant sweet and sour noodle stir-fry featuring plump shrimp, tender vegetables, and mie noodles. The dish balances soy sauce, vinegar, and honey in a glossy sauce finished with aromatic roasted sesame oil and Hawaiian spice seasoning for complex, satisfying flavors.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 15,
+  "total_time_min": 35,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Korean",
+  "tags": [
+    "shrimp",
+    "noodles",
+    "stir-fry",
+    "sweet and sour",
+    "asian",
+    "vegetables"
+  ],
+  "allergens": [
+    "gluten",
+    "crustaceans",
+    "soy",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/korean-sweet-and-sour-noodle-pan-with-shrimp-and-crispy-vegetables.webp",
+    "thumb_url": "images/recipes/thumbs/korean-sweet-and-sour-noodle-pan-with-shrimp-and-crispy-vegetables.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot",
+    "Large pan or wok",
+    "Box grater",
+    "Strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "mie noodles, wide",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bell pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered, seeded, thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mushrooms",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "halved, thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "carrot",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "coarsely grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "green onion",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "thinly sliced, white and green parts separated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "shrimp, thawed",
+      "quantity": 4.0,
+      "unit": "packages",
+      "preparation": "rinsed and patted dry",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 150.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sesame oil, roasted",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hawaiian spice mix",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "honey",
+      "quantity": 4.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "light or white",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare water and vegetables",
+      "instruction": "Bring a large pot of salted water to a boil. Quarter and seed the bell pepper, then cut into thin strips. Clean the mushrooms if needed and slice thinly. Peel the onions, halve, and slice into thin strips. Peel the garlic and mince finely.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Grate carrots and slice scallions",
+      "instruction": "Peel the carrots if needed and grate coarsely. Thinly slice the green onions, separating the white and green parts.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Cook noodles",
+      "instruction": "Add the mie noodles to the boiling salted water and cook until just tender, 3–5 minutes. Meanwhile, rinse the thawed shrimp cold and pat dry with paper towels. Drain the noodles in a strainer and rinse with cold water.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Stir-fry vegetables and shrimp",
+      "instruction": "Heat 2 tablespoons of vegetable oil in a wok or large pan over medium heat. Add the bell pepper, mushrooms, onions, garlic, grated carrots, and white parts of the green onions. Stir-fry for 5–6 minutes. Add the shrimp and cook for about 2 more minutes until they turn pink.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 5,
+      "title": "Make and combine sauce",
+      "instruction": "In a small bowl, stir 2 tablespoons of vinegar with ½ tablespoon of sugar. Mix this with the soy sauce and 2 teaspoons of honey. For a cold dish: remove the pan from heat and fold in the cooked noodles and sauce, then let cool. For a warm dish: add the noodles and sauce to the pan and stir-fry for 1–2 minutes more over medium heat.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and garnish",
+      "instruction": "Divide the noodle mixture into deep bowls or plates. Drizzle with the roasted sesame oil. Top with the reserved green parts of the green onions and the Hawaiian spice mix, then serve.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 726,
+    "protein_g": 35.9,
+    "carbs_g": 115.4,
+    "fat_g": 14,
+    "fiber_g": 8.4,
+    "salt_g": 4.5
+  },
+  "tips": [
+    "This dish can be served warm or chilled—both are delicious.",
+    "Separate green onion parts before cooking: white parts go in the stir-fry, green parts reserved for garnish.",
+    "Rinse cooked noodles under cold water to stop them cooking and prevent sticking."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

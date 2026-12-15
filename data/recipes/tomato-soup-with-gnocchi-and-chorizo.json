@@ -1,0 +1,239 @@
+{
+  "id": "tomato-soup-with-gnocchi-and-chorizo",
+  "slug": "tomato-soup-with-gnocchi-and-chorizo",
+  "title": "Tomato Soup with Gnocchi and Chorizo",
+  "original_title": "Tomatensuppe mit Gnocchi und Chorizo",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091239_008.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A hearty German tomato soup enriched with soft gnocchi and spicy chorizo. This one-pot meal features sautéed peppers, onions, and garlic combined with crushed tomatoes and finished with cherry tomatoes, basil, and cheese.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 15,
+  "total_time_min": 30,
+  "difficulty": "easy",
+  "category": "soup",
+  "cuisine": "German",
+  "tags": [
+    "tomato",
+    "soup",
+    "chorizo",
+    "gnocchi",
+    "one-pot",
+    "quick"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "dairy",
+    "sulfites"
+  ],
+  "image": {
+    "url": "images/recipes/tomato-soup-with-gnocchi-and-chorizo.webp",
+    "thumb_url": "images/recipes/thumbs/tomato-soup-with-gnocchi-and-chorizo.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot",
+    "Measuring cup",
+    "Kitchen grater"
+  ],
+  "ingredients": [
+    {
+      "name": "bell peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered and roughly diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "peeled, halved and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 3.0,
+      "unit": "clove",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chorizo",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "cubed",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "crushed tomatoes",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable bouillon seasoning",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cherry tomatoes",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "halved",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hard cheese",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "finely grated",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "basil",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "leaves picked and finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "gnocchi",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 1,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "balsamic vinegar",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "water",
+      "quantity": 400.0,
+      "unit": "ml",
+      "preparation": "warm",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Chop the ingredients",
+      "instruction": "Quarter the bell peppers, remove the seeds and chop into rough pieces. Peel the onion and garlic, halve and finely chop them.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Sauté vegetables and chorizo",
+      "instruction": "In a large pot with 1 tablespoon olive oil, fry the bell peppers, onions, garlic and chorizo at medium heat for 2-3 minutes until the vegetables are soft.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 3,
+      "title": "Build the soup base",
+      "instruction": "Deglaze the vegetables with the crushed tomatoes and 400 ml warm water. Stir in the vegetable bouillon seasoning and bring to a boil.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Cook the soup",
+      "instruction": "Halve the cherry tomatoes and add to the pot with 2 tablespoons balsamic vinegar. Cook at medium to high heat for 6-8 minutes, stirring occasionally.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare the garnish",
+      "instruction": "Finely grate the cheese. Pick the basil leaves from the stems and chop finely.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Cook gnocchi and serve",
+      "instruction": "Stir the gnocchi into the soup and simmer for 2-3 minutes until the gnocchi are cooked and float to the surface. Season with salt, pepper and a pinch of sugar. Divide into deep bowls and garnish with grated cheese and fresh basil.",
+      "timer_min": 3
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 800,
+    "protein_g": 34,
+    "carbs_g": 112,
+    "fat_g": 21,
+    "fiber_g": 8,
+    "salt_g": 0.9
+  },
+  "tips": [
+    "Wash vegetables and fruits thoroughly, especially leafy greens.",
+    "The soup is ready to serve when the gnocchi float to the surface."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

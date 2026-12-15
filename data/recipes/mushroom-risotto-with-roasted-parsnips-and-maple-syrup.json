@@ -1,0 +1,221 @@
+{
+  "id": "mushroom-risotto-with-roasted-parsnips-and-maple-syrup",
+  "slug": "mushroom-risotto-with-roasted-parsnips-and-maple-syrup",
+  "title": "Mushroom Risotto with Roasted Parsnips and Maple Syrup",
+  "original_title": "Champignonrisotto mit Pastinake verfeinert mit Ahornsirup und Petersilie",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091632_003.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A creamy mushroom risotto enhanced with garlic, topped with roasted parsnips glazed in maple syrup and smoked paprika, finished with fresh parsley and bright lemon juice.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 40,
+  "total_time_min": 55,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "vegetarian",
+    "risotto",
+    "mushrooms",
+    "parsnips",
+    "maple"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/mushroom-risotto-with-roasted-parsnips-and-maple-syrup.webp",
+    "thumb_url": "images/recipes/thumbs/mushroom-risotto-with-roasted-parsnips-and-maple-syrup.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pan",
+    "Baking sheet",
+    "Parchment paper",
+    "Peeler",
+    "Measuring cup"
+  ],
+  "ingredients": [
+    {
+      "name": "brown mushrooms",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "cleaned and quartered",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic clove",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsnip",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "peeled and cut into 7cm sticks",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "maple syrup",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "smoked paprika powder",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth seasoning",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "dissolved in 1.7L hot water",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "risotto rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "parsley",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "finely chopped with stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "untreated, cut into wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "nutritional yeast flakes",
+      "quantity": 3.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 7.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "light or white vinegar",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and prep vegetables",
+      "instruction": "Preheat oven to 230°C (210°C convection). Clean mushrooms if needed and quarter them. Peel onion and garlic, finely dice. Peel parsnips and cut into approximately 7cm sticks.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 2,
+      "title": "Season and roast parsnips",
+      "instruction": "Mix maple syrup with 1 tablespoon paprika powder, 2 tablespoons olive oil, and 1/2 teaspoon salt. Toss parsnips in this mixture and set aside. Distribute parsnips on a baking sheet lined with parchment paper and roast in oven for 15-20 minutes until golden brown.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 3,
+      "title": "Fry mushrooms",
+      "instruction": "Dissolve broth seasoning in 1.7 liters hot water. Fry mushrooms and onions in a large pan with 4 tablespoons olive oil and a pinch of salt over medium-high heat for 3-5 minutes until golden brown. Deglaze with 1 tablespoon light vinegar. Remove 3/4 of the mushrooms and set aside, leaving 1/4 in the pan.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Cook risotto",
+      "instruction": "Add rice and garlic to the pan with remaining mushrooms and toast for 1-2 minutes. Add broth gradually while stirring constantly (about 22 minutes total) until broth is used and rice is al dente. Add more water if needed.",
+      "timer_min": 22
+    },
+    {
+      "step_number": 5,
+      "title": "Finish and serve",
+      "instruction": "Finely chop parsley with stems. Cut lemon into wedges. Stir nutritional yeast flakes into risotto, then fold in reserved mushrooms and parsley. Season to taste with lemon juice from 1-2 wedges, salt, and pepper. Distribute risotto on plates, arrange roasted parsnips on top, and serve with remaining lemon wedges.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 782,
+    "protein_g": 17.2,
+    "carbs_g": 108.8,
+    "fat_g": 31.8,
+    "fiber_g": 9.6,
+    "salt_g": 2.5
+  },
+  "tips": [
+    "Stir the risotto constantly to prevent sticking and ensure a creamy texture.",
+    "Use untreated lemon if eating the skin; wash thoroughly if using peel.",
+    "Nutritional yeast adds a savory, umami flavor similar to cheese."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

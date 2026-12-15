@@ -1,0 +1,207 @@
+{
+  "id": "vegetable-gratin-with-shrimp-and-crispy-crouton-topping",
+  "slug": "vegetable-gratin-with-shrimp-and-crispy-crouton-topping",
+  "title": "Vegetable Gratin with Shrimp and Crispy Crouton Topping",
+  "original_title": "Gemüsegratin mit Garnelen und knuspriger Croütonhaube",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094435.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A light and elegant one-pan oven-baked gratin featuring fresh shrimp, colorful vegetables, and creamy crème fraîche topped with crispy mustard-coated breadcrumb croutons. Ready in about 35 minutes with minimal active cooking time.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 15,
+  "total_time_min": 35,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "European",
+  "tags": [
+    "shrimp",
+    "vegetables",
+    "one-pan",
+    "oven-baked",
+    "quick",
+    "seafood",
+    "dinner"
+  ],
+  "allergens": [
+    "gluten",
+    "shellfish",
+    "dairy",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/vegetable-gratin-with-shrimp-and-crispy-crouton-topping.webp",
+    "thumb_url": "images/recipes/thumbs/vegetable-gratin-with-shrimp-and-crispy-crouton-topping.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Large oven-safe pan",
+    "Sieve",
+    "Knife",
+    "Cutting board"
+  ],
+  "ingredients": [
+    {
+      "name": "baguette rolls",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered and sliced into 0.5cm thick pieces",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 3.0,
+      "unit": "clove",
+      "preparation": "sliced finely",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "halved and cut into thin wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bell peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered, deseeded and cut into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "shrimp",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "thawed, rinsed and patted dry",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "crème fraîche",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mustard",
+      "quantity": 3.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare baguette croutons",
+      "instruction": "Preheat oven to 240°C (220°C convection). Quarter the baguette rolls lengthwise and cut into approximately 0.5cm thick slices.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Slice onions and garlic",
+      "instruction": "Peel the onions, halve them and cut into thin strips. Peel the garlic and slice into fine slivers.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Cut vegetables",
+      "instruction": "Halve the tomatoes and cut into thin wedges. Quarter the bell peppers, remove seeds, and cut into thin strips.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare crouton topping",
+      "instruction": "Mix the onions and bread cubes with 2 tablespoons olive oil and 3 tablespoons mustard. Season generously with 3 pinches each of salt and pepper.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Sear shrimp and vegetables",
+      "instruction": "Rinse the shrimp in a sieve with cold water and pat dry. Heat 2 tablespoons olive oil in a large oven-safe pan over high heat and sear the shrimp with the bell pepper for 2-3 minutes. Add the tomatoes, garlic, and spinach, stirring until the spinach wilts. Season with salt and pepper to taste.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 6,
+      "title": "Bake the gratin",
+      "instruction": "Stir the crème fraîche into the vegetable and shrimp mixture. Cover completely with the bread-onion topping and bake in the preheated oven for 10-15 minutes until the crouton topping is golden brown and crispy. Serve immediately on individual plates.",
+      "timer_min": 12
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 638,
+    "protein_g": 26,
+    "carbs_g": 50,
+    "fat_g": 27,
+    "fiber_g": 7,
+    "salt_g": 3.8
+  },
+  "tips": [
+    "If you don't have an oven-safe pan, transfer the mixture to a baking dish after searing the shrimp.",
+    "Make sure to thaw and pat dry the shrimp to ensure they sear properly and develop a golden crust.",
+    "For extra crispiness, assemble the gratin just before baking so the bread topping doesn't soften from the heat of the vegetables."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

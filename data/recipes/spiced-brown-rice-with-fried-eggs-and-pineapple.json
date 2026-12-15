@@ -1,0 +1,186 @@
+{
+  "id": "spiced-brown-rice-with-fried-eggs-and-pineapple",
+  "slug": "spiced-brown-rice-with-fried-eggs-and-pineapple",
+  "title": "Spiced Brown Rice with Fried Eggs and Pineapple",
+  "original_title": "Vollkorn-Bratreis mit Spiegelei pikant mit roter Currypaste und Ananas",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091239_011.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Spicy fried brown rice topped with sunny-side-up eggs, blending the heat of red curry paste with the sweetness of fresh pineapple. This vibrant, quick meal delivers a satisfying balance of flavors and textures in about 30 minutes.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 20,
+  "total_time_min": 30,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Asian",
+  "tags": [
+    "rice",
+    "eggs",
+    "curry",
+    "pineapple",
+    "quick",
+    "asian"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "soy"
+  ],
+  "image": {
+    "url": "images/recipes/spiced-brown-rice-with-fried-eggs-and-pineapple.webp",
+    "thumb_url": "images/recipes/thumbs/spiced-brown-rice-with-fried-eggs-and-pineapple.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large pan",
+    "Medium pan",
+    "Strainer/sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "brown rice",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bell peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered, seeded, thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pineapple",
+      "quantity": 2.0,
+      "unit": "cans",
+      "preparation": "drained, juice reserved",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "leeks",
+      "quantity": 2.0,
+      "unit": "stalks",
+      "preparation": "thinly sliced into rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red curry paste",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggs",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coriander",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "roughly chopped with stems",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 60.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare ingredients",
+      "instruction": "In a medium pot, bring 600 ml lightly salted water to a boil for the rice. Quarter the bell peppers, remove seeds, and cut into thin strips. Drain the pineapple into a strainer, reserving the juice.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cook rice",
+      "instruction": "Add rice to the boiling water and cook covered on the lowest heat for 8-10 minutes until the water is absorbed and the rice is tender. Let it rest for about 5 minutes without heat.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 3,
+      "title": "Fry vegetables",
+      "instruction": "Cut leeks into thin rings. Fry leeks and bell peppers in a large pan with 2 tablespoons vegetable oil on medium heat for 4-5 minutes. Season with 2 pinches of salt. Add about two-thirds of the curry paste (or more to taste) and the drained pineapple, and fry together for about 1 minute. Remove from heat.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 4,
+      "title": "Fry eggs",
+      "instruction": "In a second pan, fry the eggs with 2 tablespoons vegetable oil on medium heat for 3-4 minutes. For firm yolks, cover the pan and fry for 5-6 minutes.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Chop coriander",
+      "instruction": "Roughly chop the coriander with stems.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Add the cooked rice to the vegetable pan along with the soy sauce and 2-3 tablespoons pineapple juice. Heat on medium-high heat for 1-2 minutes. Season with salt to taste. Distribute the rice mixture with vegetables and pineapple on plates, top with the fried eggs, garnish with coriander, and serve.",
+      "timer_min": 2
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 590,
+    "protein_g": 10,
+    "carbs_g": 75.6,
+    "fat_g": 22.9,
+    "fiber_g": 8.3,
+    "salt_g": 1.0
+  },
+  "tips": [
+    "For firmer egg yolks, cover the pan while frying.",
+    "Adjust the amount of curry paste to your heat preference.",
+    "Reserve the pineapple juice for added flavor and moisture in the final rice mixture."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

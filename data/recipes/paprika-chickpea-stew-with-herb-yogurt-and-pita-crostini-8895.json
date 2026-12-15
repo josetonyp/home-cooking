@@ -1,0 +1,230 @@
+{
+  "id": "paprika-chickpea-stew-with-herb-yogurt-and-pita-crostini-8895",
+  "slug": "paprika-chickpea-stew-with-herb-yogurt-and-pita-crostini-8895",
+  "title": "Paprika Chickpea Stew with Herb Yogurt and Pita Crostini",
+  "original_title": "Paprika-Kichererbsen-Eintopf mit Kräuterjoghurt und Pita-Crostini",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091540_003.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A hearty vegetarian stew combining diced bell peppers, tender chickpeas, and aromatic tomatoes in a paprika-spiced broth. Topped with cool herb yogurt and served with crispy pita crostini, this comforting one-pot meal is both satisfying and warming.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 15,
+  "total_time_min": 35,
+  "difficulty": "easy",
+  "category": "soup",
+  "cuisine": "Mediterranean",
+  "tags": [
+    "chickpea",
+    "stew",
+    "paprika",
+    "vegetarian",
+    "one-pot"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/paprika-chickpea-stew-with-herb-yogurt-and-pita-crostini-8895.webp",
+    "thumb_url": "images/recipes/thumbs/paprika-chickpea-stew-with-herb-yogurt-and-pita-crostini-8895.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven with grill function",
+    "Baking sheet",
+    "Medium-large pot",
+    "Garlic press",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "bell peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved, seeded, cut into ~1cm pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "leek",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "halved lengthwise, cut into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "dried tomatoes",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "cut into thin strips",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "peeled, half finely diced, half reserved for pita oil",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chickpeas",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "canned, drained",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "canned, chopped",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth seasoning",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "packet",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "köfte spice mix",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "packet",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pita bread",
+      "quantity": null,
+      "unit": "pcs",
+      "preparation": "whole grain, 1 package",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "dill",
+      "quantity": 5.0,
+      "unit": "g",
+      "preparation": "fresh, finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsley",
+      "quantity": 5.0,
+      "unit": "g",
+      "preparation": "fresh, finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yogurt",
+      "quantity": 1.0,
+      "unit": "cup",
+      "preparation": "plain",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 60.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables",
+      "instruction": "Halve peppers, remove seeds, and cut into ~1cm pieces. Halve leek lengthwise and cut into thin crosswise strips. Cut dried tomatoes into thin strips. Peel garlic; finely dice half and set aside the rest.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Sauté vegetables",
+      "instruction": "Sauté diced garlic in a large pot with 2 tbsp olive oil over medium-low heat until translucent, 1-2 minutes. Add peppers and dried tomatoes; sauté 2-3 minutes at medium heat. Preheat oven broiler to 230°C.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Make stew",
+      "instruction": "Drain chickpeas in a sieve and add to pot with leek and chopped tomatoes. Add 400-450ml water and vegetable broth seasoning. Bring to boil and season with salt, pepper, and köfte spice mix. Simmer gently.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 4,
+      "title": "Toast pita crostini",
+      "instruction": "Cut pita bread into 1-2cm strips and arrange on a baking sheet. Press remaining garlic through a garlic press or mince finely; mix with 2 tbsp olive oil. Drizzle garlic oil over pita strips and toast in preheated oven.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare herb yogurt",
+      "instruction": "Finely chop dill and parsley; stir into plain yogurt until combined.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Serve",
+      "instruction": "Plate the paprika chickpea stew and top with herb yogurt. Serve hot with crispy pita crostini on the side.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 671,
+    "protein_g": 21.1,
+    "carbs_g": 87.2,
+    "fat_g": 22.6,
+    "fiber_g": 19.6,
+    "salt_g": 3.6
+  },
+  "tips": [
+    "Freeze leftover pita bread for later use.",
+    "The stew can be made ahead and reheated gently before serving."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

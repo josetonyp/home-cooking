@@ -1,0 +1,213 @@
+{
+  "id": "greek-pork-steak-with-olive-sauce-and-eggplant-gratin-1082",
+  "slug": "greek-pork-steak-with-olive-sauce-and-eggplant-gratin-1082",
+  "title": "Greek Pork Steak with Olive Sauce and Eggplant Gratin",
+  "original_title": "Griechisches Schweinesteak mit Olivensauce und Auberginengratin",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094715_002.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Pan-seared pork loin steaks finished in a rich olive and tomato sauce, served alongside baked eggplant slices topped with crumbled feta cheese and crispy panko breadcrumbs. This Mediterranean-inspired main course combines tender meat with layers of flavor from olives, tomatoes, and oregano.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 35,
+  "total_time_min": 55,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Greek",
+  "tags": [
+    "pork",
+    "eggplant",
+    "olives",
+    "feta",
+    "greek",
+    "mediterranean",
+    "main course"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/greek-pork-steak-with-olive-sauce-and-eggplant-gratin-1082.webp",
+    "thumb_url": "images/recipes/thumbs/greek-pork-steak-with-olive-sauce-and-eggplant-gratin-1082.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pan",
+    "Oven",
+    "Baking sheet",
+    "Parchment paper"
+  ],
+  "ingredients": [
+    {
+      "name": "onion",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 3.0,
+      "unit": "clove",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bell pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered, seeded, and diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "green olives",
+      "quantity": null,
+      "unit": "package",
+      "preparation": "sliced into thin rings",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggplant",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced lengthwise into 0.5cm slices",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "feta cheese",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "crumbled",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "dried oregano",
+      "quantity": null,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "panko breadcrumbs",
+      "quantity": 25.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pork loin steak",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "patted dry",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "canned chopped tomatoes",
+      "quantity": 2.0,
+      "unit": "can",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and prepare vegetables",
+      "instruction": "Preheat oven to 240°C (220°C convection). Peel and dice onions into small cubes. Peel garlic and finely dice. Quarter bell peppers, remove seeds, and dice. Slice olives into thin rings.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Fry eggplants",
+      "instruction": "Slice eggplants lengthwise into approximately 0.5cm thin slices. In a large pan, fry eggplant slices in 2 tbsp olive oil over medium heat for 1-2 minutes per side until golden brown. Remove and season with salt and pepper. Keep pan.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Assemble eggplant base",
+      "instruction": "Crumble feta with fingers or a fork. Place eggplant slices on a parchment-lined baking sheet. Distribute half of the bell pepper cubes and all crumbled feta on the eggplant slices.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Bake eggplants",
+      "instruction": "Season eggplant slices with one quarter of the oregano or more to taste. Distribute panko breadcrumbs on top. Bake in preheated oven for 15-20 minutes until golden brown.",
+      "timer_min": 18
+    },
+    {
+      "step_number": 5,
+      "title": "Sear pork steaks",
+      "instruction": "Pat pork steaks dry. In the same pan with 2 tbsp olive oil over high heat, sear steaks for approximately 1 minute per side. Meat should not be fully cooked. Remove from pan, season with salt and pepper, and set aside. Do not wipe the pan.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 6,
+      "title": "Prepare sauce and finish cooking",
+      "instruction": "In the same pan, cook diced onions and garlic over medium heat for 1-2 minutes until translucent. Add canned tomatoes, sliced olives, and remaining bell pepper. Simmer gently for 2-3 minutes. Season with salt, pepper, and remaining oregano. Return pork to sauce and simmer 4-5 minutes to finish cooking. Serve with baked eggplants.",
+      "timer_min": 7
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 537,
+    "protein_g": 37.2,
+    "carbs_g": 29.2,
+    "fat_g": 30.9,
+    "fiber_g": 8.7,
+    "salt_g": 1.5
+  },
+  "tips": [
+    "Use the same pan throughout to build and retain flavors from meat drippings.",
+    "Do not overcook pork during initial searing; it will finish cooking in the sauce.",
+    "Adjust oregano to your taste preference."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

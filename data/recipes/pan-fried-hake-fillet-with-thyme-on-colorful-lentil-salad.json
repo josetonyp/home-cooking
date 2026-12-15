@@ -1,0 +1,233 @@
+{
+  "id": "pan-fried-hake-fillet-with-thyme-on-colorful-lentil-salad",
+  "slug": "pan-fried-hake-fillet-with-thyme-on-colorful-lentil-salad",
+  "title": "Pan-Fried Hake Fillet with Thyme on Colorful Lentil Salad",
+  "original_title": "Gebratenes Seehechtfilet mit Thymian auf buntem Linsensalat",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094435_009.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A low-carb main course featuring pan-fried hake fillets served over a warm lentil salad with fresh herbs, tomatoes, and a bright lemon-mustard dressing. Quick and ready in about 35 minutes.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 15,
+  "total_time_min": 35,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "fish",
+    "hake",
+    "lentils",
+    "salad",
+    "quick",
+    "low-carb",
+    "healthy"
+  ],
+  "allergens": [
+    "gluten",
+    "fish",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/pan-fried-hake-fillet-with-thyme-on-colorful-lentil-salad.webp",
+    "thumb_url": "images/recipes/thumbs/pan-fried-hake-fillet-with-thyme-on-colorful-lentil-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot",
+    "Medium pan",
+    "Measuring cup",
+    "Grater or microplane",
+    "Citrus press",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "canned lentils",
+      "quantity": 2.0,
+      "unit": "cans",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hake fillet",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "small dice",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "spring onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "finely sliced into rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsley",
+      "quantity": 7.0,
+      "unit": "g",
+      "preparation": "finely chopped with stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "thyme",
+      "quantity": 3.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "untreated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "field salad",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "for coating",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "mustard",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 5.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 1.0,
+      "unit": "L",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare lentils",
+      "instruction": "Rinse the lentils in a sieve under running water. Add to a medium pot with 1 liter of water, bring to a boil once, then let simmer in the hot water for 3-5 minutes. Pour into a sieve, drain well, season with salt and pepper, and keep warm.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare fish",
+      "instruction": "Rinse the fish with cold water and pat dry. Remove any remaining bones with tweezers. Season both sides with salt and pepper.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Cut tomatoes",
+      "instruction": "Cut tomatoes into small dice, removing the core.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare dressing",
+      "instruction": "Slice the spring onions into fine rings. Finely chop the parsley including stems. Zest the lemon, then halve it and squeeze the juice. Mix 2-3 tablespoons lemon juice, 3 tablespoons olive oil, 2 tablespoons water, 1 teaspoon mustard, half a teaspoon sugar, and some lemon zest into a dressing. Season with salt and pepper to taste.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Finish salad",
+      "instruction": "Combine the tomatoes, spring onions, parsley, and dressing with the warm lentils. Season with remaining lemon zest, salt, and pepper to taste.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Pan-fry fish",
+      "instruction": "Coat the fish in flour on all sides. Heat 2 tablespoons olive oil in a medium pan over medium heat. Fry the fish with thyme for 2-3 minutes on each side until golden. Plate the fish with the lentil salad and garnish with fresh field salad.",
+      "timer_min": 7
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 447,
+    "protein_g": 32.3,
+    "carbs_g": 27.1,
+    "fat_g": 22.4,
+    "fiber_g": 6.7,
+    "salt_g": 1.9
+  },
+  "tips": [
+    "Use untreated lemons for zesting to avoid pesticide residue.",
+    "Thoroughly wash vegetables, especially leafy greens, before use."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

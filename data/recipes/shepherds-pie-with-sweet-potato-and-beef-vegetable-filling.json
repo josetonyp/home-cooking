@@ -1,0 +1,226 @@
+{
+  "id": "shepherds-pie-with-sweet-potato-and-beef-vegetable-filling",
+  "slug": "shepherds-pie-with-sweet-potato-and-beef-vegetable-filling",
+  "title": "Shepherd's Pie with Sweet Potato and Beef-Vegetable Filling",
+  "original_title": "Special Low Carb: Shepherd's Pie mit Süßkartoffel & Hackfleisch-Gemüse-Füllung",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094715.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A hearty, low-carb shepherd's pie featuring creamy sweet potato topping over seasoned ground beef and vegetable filling. Topped with melted Italian cheese and baked until golden brown.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 35,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "European",
+  "tags": [
+    "beef",
+    "comfort food",
+    "low carb",
+    "baked",
+    "cheese"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy",
+    "celery"
+  ],
+  "image": {
+    "url": "images/recipes/shepherds-pie-with-sweet-potato-and-beef-vegetable-filling.webp",
+    "thumb_url": "images/recipes/thumbs/shepherds-pie-with-sweet-potato-and-beef-vegetable-filling.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking dish (30x20cm)",
+    "Large pot",
+    "Large skillet",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Potato masher",
+    "Box grater",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "sweet potatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "leeks",
+      "quantity": 2.0,
+      "unit": "stalks",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "celery",
+      "quantity": 2.0,
+      "unit": "stalks",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ground beef",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit": "cloves",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "organic tomato paste",
+      "quantity": 2.0,
+      "unit": "cans",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "goulash seasoning",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "beef broth seasoning",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "italian hard cheese",
+      "quantity": 2.0,
+      "unit": "pieces",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 5.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and boil sweet potatoes",
+      "instruction": "Preheat oven to 220°C (200°C convection). Bring a large pot of salted water to a boil. Peel sweet potatoes and cut into 3-4cm pieces. Add to boiling water and cook 10-12 minutes until soft. Using a measuring cup, scoop out 400ml cooking water and set aside.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 2,
+      "title": "Sauté vegetables and beef",
+      "instruction": "Halve leeks lengthwise and cut crosswise into thin strips. Peel carrots if desired and coarsely grate. Halve celery lengthwise and cut into small cubes. Heat 2 tablespoons olive oil in a large skillet over medium-high heat. Sauté vegetables 2-3 minutes. Add ground beef and cook another 2-3 minutes.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 3,
+      "title": "Build the filling",
+      "instruction": "Peel garlic and mince finely or press through garlic press. Add to skillet with tomato paste, goulash seasoning, beef broth seasoning, and a pinch of salt. Stir in 1 tablespoon flour, then gradually add reserved cooking water while stirring constantly to prevent lumps. Simmer gently over medium heat 3-5 minutes.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 4,
+      "title": "Mash the sweet potatoes",
+      "instruction": "Drain sweet potatoes in a sieve and let drip dry. Return to pot and mash with 4 tablespoons butter and 1 teaspoon salt until as smooth as possible.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 5,
+      "title": "Assemble the pie",
+      "instruction": "Butter a baking dish approximately 30x20cm. Pour beef-vegetable filling into prepared dish. Spread sweet potato mash evenly over filling. Finely grate cheese and sprinkle over potatoes.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 6,
+      "title": "Bake until golden",
+      "instruction": "Bake on top rack 5-7 minutes until cheese is melted and golden brown. Tip: Use broil function if available for extra crispiness. Let cool slightly before serving.",
+      "timer_min": 7
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 784,
+    "protein_g": 34.8,
+    "carbs_g": 49.1,
+    "fat_g": 48.0,
+    "fiber_g": 11.9,
+    "salt_g": 4.8
+  },
+  "tips": [
+    "Use the broil function in the final step for extra golden, crispy cheese.",
+    "Stir constantly when adding flour and cooking water to prevent lumps from forming.",
+    "Prepare up to step 5 ahead of time, then bake just before serving for best results."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

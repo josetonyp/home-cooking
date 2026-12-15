@@ -1,0 +1,215 @@
+{
+  "id": "spatzle-with-mushrooms-and-hazelnut-crumbles-with-romaine-salad",
+  "slug": "spatzle-with-mushrooms-and-hazelnut-crumbles-with-romaine-salad",
+  "title": "Spätzle with Mushrooms and Hazelnut Crumbles with Romaine Salad",
+  "original_title": "Spätzle mit Pilzen und Nussbröseln dazu Romanasalat",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091632_005.pdf",
+  "source_type": "pdf_recipe",
+  "description": "This classic German dish features fresh spätzle noodles combined with sautéed mushrooms in a cream sauce and topped with a crunchy hazelnut-panko crumble, served alongside fresh romaine salad with a simple vinaigrette. The earthy mushrooms and nutty hazelnuts create a rich, satisfying main course that balances comfort with elegance. This is a perfect representation of Southern German home cooking.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 15,
+  "total_time_min": 30,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "spätzle",
+    "mushrooms",
+    "nuts",
+    "vegetarian",
+    "german",
+    "noodles"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy",
+    "eggs",
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/spatzle-with-mushrooms-and-hazelnut-crumbles-with-romaine-salad.webp",
+    "thumb_url": "images/recipes/thumbs/spatzle-with-mushrooms-and-hazelnut-crumbles-with-romaine-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large skillet",
+    "Small skillet",
+    "Chopping board",
+    "Sharp knife",
+    "Wooden spoon"
+  ],
+  "ingredients": [
+    {
+      "name": "brown mushrooms",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "quartered",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "sliced into fine strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsley",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "roughly chopped with stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "romaine lettuce",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "cut into bite-sized strips, core removed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hazelnuts, blanched",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "roughly chopped",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh spätzle",
+      "quantity": 800.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "crème fraîche",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "panko breadcrumb",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sugar",
+      "quantity": null,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables",
+      "instruction": "Clean the mushrooms if needed and quarter them. Peel the onion, halve it, and slice into fine strips. Roughly chop the parsley with stems.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 2,
+      "title": "Sauté mushrooms",
+      "instruction": "Heat 2 tbsp vegetable oil in a large skillet over medium heat. Sauté the mushrooms until golden brown, about 5 minutes. Add the onion slices and sauté together for 2-3 minutes.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare salad",
+      "instruction": "Cut the romaine lettuce into bite-sized strips, removing the core. Roughly chop the hazelnuts.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Fry spätzle",
+      "instruction": "Once the mushrooms are well browned, add the spätzle to the pan and fry for 3-4 minutes until golden brown. Stir in the crème fraîche and 3/4 of the parsley, then season with salt and pepper.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 5,
+      "title": "Make vinaigrette",
+      "instruction": "Whisk together 1 tbsp vegetable oil, 1 tbsp vinegar, and a pinch each of salt, pepper, and sugar to make the dressing. Toss the romaine salad with the vinaigrette just before serving.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Toast nuts and finish",
+      "instruction": "Heat 2 tbsp vegetable oil in a small skillet over medium heat. Toast the panko breadcrumb and chopped hazelnuts for 2-3 minutes until golden brown. Top the mushroom spätzle with the nut-panko crumble and remaining parsley, then serve with the dressed salad.",
+      "timer_min": 3
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 860,
+    "protein_g": 21.8,
+    "carbs_g": 73.5,
+    "fat_g": 53.3,
+    "fiber_g": 6.8,
+    "salt_g": 2.0
+  },
+  "tips": [
+    "Ensure the mushrooms are well browned before adding the spätzle for best flavor.",
+    "The hazelnut-panko crumble can be toasted ahead and reheated just before serving.",
+    "Any neutral oil works well for this recipe."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

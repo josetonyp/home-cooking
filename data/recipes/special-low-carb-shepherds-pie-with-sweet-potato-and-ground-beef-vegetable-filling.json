@@ -1,0 +1,226 @@
+{
+  "id": "special-low-carb-shepherds-pie-with-sweet-potato-and-ground-beef-vegetable-filling",
+  "slug": "special-low-carb-shepherds-pie-with-sweet-potato-and-ground-beef-vegetable-filling",
+  "title": "Special Low Carb Shepherd's Pie with Sweet Potato and Ground Beef Vegetable Filling",
+  "original_title": "Special Low Carb: Shepherd's Pie mit Süßkartoffel & Hackfleisch-Gemüse-Füllung",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094543.pdf",
+  "source_type": "pdf_recipe",
+  "description": "This low-carb shepherd's pie features a savory ground beef and vegetable filling topped with creamy mashed sweet potatoes and melted cheese, then baked until golden. A healthier twist on the classic British comfort food that is both satisfying and nourishing.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 30,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "European",
+  "tags": [
+    "low-carb",
+    "shepherd's-pie",
+    "sweet-potato",
+    "ground-beef",
+    "baked",
+    "comfort-food"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy",
+    "celery"
+  ],
+  "image": {
+    "url": "images/recipes/special-low-carb-shepherds-pie-with-sweet-potato-and-ground-beef-vegetable-filling.webp",
+    "thumb_url": "images/recipes/thumbs/special-low-carb-shepherds-pie-with-sweet-potato-and-ground-beef-vegetable-filling.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven and baking dish (approx. 30x20cm)",
+    "Large pot",
+    "Large pan",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Potato masher",
+    "Box grater",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "sweet potato",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "peeled, cut into 3-4cm pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "leek",
+      "quantity": 2.0,
+      "unit": "stalks",
+      "preparation": "halved lengthwise, sliced thinly",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrot",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled, grated coarsely",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "celery",
+      "quantity": 2.0,
+      "unit": "stalks",
+      "preparation": "halved lengthwise, diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ground beef",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "cloves",
+      "preparation": "minced finely",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomato paste",
+      "quantity": 2.0,
+      "unit": "cans",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "goulash seasoning",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "beef broth seasoning",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "italian hard cheese",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "finely grated",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 5.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook sweet potatoes",
+      "instruction": "Preheat oven to 220°C (200°C convection). In a large pot, bring enough salted water to a boil for the sweet potatoes. Peel the sweet potatoes and cut into 3-4cm pieces. Add to the boiling water and cook for 10-12 minutes until the pieces are soft. Using a measuring cup, scoop out 400ml of cooking water and set aside.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 2,
+      "title": "Fry vegetables and meat",
+      "instruction": "Halve the leek lengthwise and cut crosswise into thin strips. Peel the carrots if needed and grate coarsely. Halve the celery lengthwise and cut into small cubes. In a large pan with 2 tablespoons olive oil over medium-high heat, fry the vegetables for 2-3 minutes. Add the ground beef and fry for another 2-3 minutes.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 3,
+      "title": "Finish filling",
+      "instruction": "Peel the garlic and mince very finely or press through a garlic press. Add to the pan with the tomato paste, goulash seasoning, broth seasoning, and 1 strong pinch of salt. Add 1 tablespoon flour, then gradually stir in the reserved cooking water. Stir constantly to avoid lumps. Simmer on medium heat for 3-5 minutes.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Mash sweet potatoes",
+      "instruction": "Drain the sweet potatoes through a sieve and let them drip, then return to the pot and mash with 4 tablespoons butter and 1 teaspoon salt into as smooth a puree as possible.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Fill baking dish",
+      "instruction": "Grease a baking dish approximately 30x20cm with 1 tablespoon butter and pour in the ground beef-vegetable filling. Cover evenly with the sweet potato puree. Finely grate the cheese and sprinkle on top.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Bake pie",
+      "instruction": "Bake the pie on the top rack of the oven for 5-7 minutes until the cheese is golden brown and melted. Tip: If available, turn on the grill function. Let the pie cool slightly and serve.",
+      "timer_min": 7
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 794,
+    "protein_g": 34.8,
+    "carbs_g": 49.1,
+    "fat_g": 48.0,
+    "fiber_g": 11.9,
+    "salt_g": 4.8
+  },
+  "tips": [
+    "For a smoother puree, pass the mashed sweet potatoes through a sieve if desired.",
+    "The grill function helps brown the cheese more evenly if available.",
+    "This dish can be assembled ahead of time and baked just before serving."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

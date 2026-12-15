@@ -1,0 +1,248 @@
+{
+  "id": "butternut-squash-lasagna-with-creamy-sage-sauce-tomato-and-basil-cream",
+  "slug": "butternut-squash-lasagna-with-creamy-sage-sauce-tomato-and-basil-cream",
+  "title": "Butternut Squash Lasagna with Creamy Sage Sauce, Tomato and Basil Cream",
+  "original_title": "Kürbislasagne mit cremiger Salbeisauce verfeinert mit Tomaten und Basilikumcreme",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091423_008.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A layered butternut squash lasagna featuring a silky sage béchamel sauce enriched with tomato and basil cream. This comforting vegetarian pasta bake combines roasted squash, tomatoes, and young Gouda cheese for a hearty, warming dinner.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 36,
+  "total_time_min": 56,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "butternut squash",
+    "lasagna",
+    "vegetarian",
+    "comfort food",
+    "baked",
+    "creamy"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/butternut-squash-lasagna-with-creamy-sage-sauce-tomato-and-basil-cream.webp",
+    "thumb_url": "images/recipes/thumbs/butternut-squash-lasagna-with-creamy-sage-sauce-tomato-and-basil-cream.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Large baking dish",
+    "Medium pot",
+    "Measuring cup",
+    "Sieve or strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "small butternut squash",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "halved, seeds removed, cut into 2-3cm cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "peeled, finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic clove",
+      "quantity": 4.0,
+      "unit": "clove",
+      "preparation": "peeled, finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sage",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable stock powder",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "Italian spice mix",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "crème fraîche",
+      "quantity": 600.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomato",
+      "quantity": 6.0,
+      "unit": "pcs",
+      "preparation": "roughly diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lasagna sheet",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "young Gouda cheese",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "grated",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "basil cream",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 10.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "milk",
+      "quantity": 500.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "water",
+      "quantity": 800.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Precook the squash",
+      "instruction": "Preheat oven to 220°C (200°C convection). In a medium pot, bring enough water to a boil to cover the squashes. Halve the squashes, scoop out the seeds with a spoon, and cut into 2-3cm cubes. Add a pinch of salt to the pot and cook over medium heat for about 6 minutes until soft. Drain in a sieve and set aside.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 2,
+      "title": "Start the sauce",
+      "instruction": "Meanwhile, peel the onions, halve them, and finely dice. Peel the garlic and finely dice as well. In the same pot, sauté the onions and half of the sage in 3 tbsp butter over medium heat for 3-4 minutes. Add the garlic and cook for about 30 seconds. Dust with 5 tbsp flour and mix until combined.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 3,
+      "title": "Finish the sauce",
+      "instruction": "Slowly pour in 250ml milk and 400ml water while stirring constantly. Stir in the vegetable stock powder and Italian spice mix. Bring the sauce to a boil and simmer over medium heat for 2-3 minutes. Remove from heat and stir in the crème fraîche. Season with salt and pepper, then remove the sage leaves from the pot.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare the tomatoes",
+      "instruction": "Roughly dice the tomatoes. Cover the bottom of a large baking dish with one-quarter of the sauce.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Layer the lasagna",
+      "instruction": "Arrange 3-4 lasagna sheets on the sauce, breaking them into pieces to fit as needed. Distribute some of the squash, diced tomatoes, grated cheese, and sauce over the sheets. Repeat this layering process two more times until the baking dish is full. Reserve any remaining lasagna sheets for another recipe. Cover the lasagna with the remaining sauce and set aside some of the remaining cheese for topping.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Bake the lasagna",
+      "instruction": "Distribute the remaining cheese, basil cream, and remaining sage leaves over the lasagna. Bake on the middle rack for about 30 minutes until the cheese is golden brown. If the lasagna appears dry before the cooking time is complete, cover it with aluminum foil to prevent over-browning. Cut into portions and serve.",
+      "timer_min": 30
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 941,
+    "protein_g": 27.9,
+    "carbs_g": 90.4,
+    "fat_g": 51.2,
+    "fiber_g": 8.7,
+    "salt_g": 4.5
+  },
+  "tips": [
+    "If the lasagna looks dry before cooking is finished, cover with aluminum foil to prevent the top from browning too quickly.",
+    "You can prepare the unbaked lasagna up to 24 hours in advance and refrigerate before baking."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

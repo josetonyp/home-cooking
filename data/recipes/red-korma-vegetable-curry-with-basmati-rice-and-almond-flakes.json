@@ -1,0 +1,200 @@
+{
+  "id": "red-korma-vegetable-curry-with-basmati-rice-and-almond-flakes",
+  "slug": "red-korma-vegetable-curry-with-basmati-rice-and-almond-flakes",
+  "title": "Red Korma Vegetable Curry with Basmati Rice and Almond Flakes",
+  "original_title": "Rotes Korma-Gemüse-Curry mit Basmatireis und Mandelblättchen",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091632_009.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A vibrant and aromatic vegetable curry with bell peppers, carrots, and mushrooms in a creamy korma sauce. Served over fluffy basmati rice and garnished with toasted almond flakes and fresh cilantro.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 20,
+  "total_time_min": 30,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Indian",
+  "tags": [
+    "curry",
+    "vegetable",
+    "vegetarian",
+    "rice",
+    "korma"
+  ],
+  "allergens": [
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/red-korma-vegetable-curry-with-basmati-rice-and-almond-flakes.webp",
+    "thumb_url": "images/recipes/thumbs/red-korma-vegetable-curry-with-basmati-rice-and-almond-flakes.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large pan",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "basmati rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "bell pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut into 2cm chunks",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrot",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced thin",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mushroom",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "halved or quartered",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "almond flakes",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "toasted",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cumin-coriander spice mix",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "korma curry paste",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut milk",
+      "quantity": 400.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cilantro",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook the rice",
+      "instruction": "Bring 800ml lightly salted water to a boil in a medium pot with lid. Rinse the rice in a sieve with cold water until the water runs clear. Once the water is boiling, add the rice, cover, and cook on the lowest heat for 10-12 minutes until the water is absorbed and the rice is tender. Let rest off heat for about 5 minutes.",
+      "timer_min": 17
+    },
+    {
+      "step_number": 2,
+      "title": "Cut the vegetables",
+      "instruction": "Halve the bell peppers, remove seeds, and cut into approximately 2cm chunks. Peel the carrots if needed, halve lengthwise, and slice thinly. Clean the mushrooms if needed and halve or quarter depending on size.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Toast the almonds",
+      "instruction": "Toast the almond flakes in a large pan over medium heat for 2-3 minutes until golden brown. Be careful not to burn them. Transfer to a plate to cool.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 4,
+      "title": "Fry the vegetables",
+      "instruction": "In the same pan, fry the bell peppers, carrots, and mushrooms with 1 tablespoon of vegetable oil over medium-high heat for 3-5 minutes. Season with half of the cumin-coriander spice mix and a pinch of salt.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare the curry",
+      "instruction": "Add the korma curry paste and sauté for about 1 minute, then deglaze with the coconut milk. Simmer the curry on low heat for about 4 minutes. Add a little water if the curry becomes too thick.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Finely chop the cilantro with the stems. Season the curry with additional spice mix and salt if needed. Serve the curry over the rice and garnish with toasted almonds and fresh cilantro.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 748,
+    "protein_g": 16.6,
+    "carbs_g": 97.9,
+    "fat_g": 30.9,
+    "fiber_g": 10.6,
+    "salt_g": 0.8
+  },
+  "tips": [
+    "Be careful when toasting the almonds—they can burn quickly.",
+    "If the curry becomes too thick, add water gradually until you reach the desired consistency."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

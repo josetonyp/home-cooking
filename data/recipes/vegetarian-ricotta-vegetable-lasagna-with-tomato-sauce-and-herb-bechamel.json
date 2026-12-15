@@ -1,0 +1,260 @@
+{
+  "id": "vegetarian-ricotta-vegetable-lasagna-with-tomato-sauce-and-herb-bechamel",
+  "slug": "vegetarian-ricotta-vegetable-lasagna-with-tomato-sauce-and-herb-bechamel",
+  "title": "Vegetarian Ricotta Vegetable Lasagna with Tomato Sauce and Herb Béchamel",
+  "original_title": "Vegetarische Ricotta-Gemüse-Lasagne mit Tomatensauce und Kräuterbechamel",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094543_003.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Vegetarian lasagna layered with sautéed vegetables, creamy ricotta, and herbed béchamel sauce, topped with melted hard cheese. A classic Italian dish combining fresh produce with rich dairy elements for an impressive homemade meal.",
+  "servings": 4,
+  "prep_time_min": 25,
+  "cook_time_min": 35,
+  "total_time_min": 60,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Italian",
+  "tags": [
+    "vegetarian",
+    "lasagna",
+    "cheese",
+    "béchamel",
+    "tomato",
+    "italian",
+    "vegetables"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "milk"
+  ],
+  "image": {
+    "url": "images/recipes/vegetarian-ricotta-vegetable-lasagna-with-tomato-sauce-and-herb-bechamel.webp",
+    "thumb_url": "images/recipes/thumbs/vegetarian-ricotta-vegetable-lasagna-with-tomato-sauce-and-herb-bechamel.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven and baking dish",
+    "Large pot",
+    "Medium pot",
+    "Measuring cup",
+    "Box grater",
+    "Citrus press"
+  ],
+  "ingredients": [
+    {
+      "name": "red onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced thinly",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "zucchini",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced thinly",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggplant",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced thinly",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "Italian spice mix",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "crushed tomatoes",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon, untreated",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ricotta",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic-herb spice mix",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lasagna sheets, organic",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hard cheese",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "grated finely",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "milk",
+      "quantity": 600.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 5.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": 2,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 3.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "water",
+      "quantity": 300.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and prepare vegetables",
+      "instruction": "Preheat oven to 230°C (210°C fan). Peel onions, halve them, and slice into thin strips. Slice zucchini into thin rounds. Halve eggplants lengthwise and slice thinly.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cook vegetable sauce",
+      "instruction": "Heat olive oil in a large pot over medium heat. Add vegetables and salt, fry for about 5 minutes. Reduce heat slightly, add Italian spice mix, and cook for 1 minute. Add vinegar, then crushed tomatoes and water. Season with salt and pepper, then simmer on low heat for 5 minutes.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare ricotta mixture",
+      "instruction": "Zest the lemon, then halve and squeeze it. Mix ricotta smoothly with lemon zest, lemon juice, and salt until well combined.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Make herb béchamel",
+      "instruction": "Melt butter in a medium pot over medium heat. Sprinkle flour over and stir constantly for about 1 minute. Carefully add milk and water, stirring constantly, and bring to a boil. Reduce heat, add garlic-herb spice mix, salt, and pepper. Stir constantly until thickened, about 2 minutes. Reserve 240ml of béchamel.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 5,
+      "title": "Layer lasagna",
+      "instruction": "Spread a thin layer of béchamel on the bottom of a baking dish. Arrange a layer of lasagna sheets, breaking and fitting as needed. Add a layer of vegetable sauce and dollops of ricotta. Drizzle with béchamel and cover with lasagna sheets. Continue alternating layers of vegetables, ricotta, béchamel, and lasagna sheets, finishing with the reserved béchamel on top.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Bake and finish",
+      "instruction": "Grate cheese finely and sprinkle evenly over the lasagna. Bake for 22-28 minutes until the top is golden brown and the pasta is tender. If the top browns too quickly, cover with aluminum foil. Remove from oven, let rest for a few minutes, then portion and serve.",
+      "timer_min": 25
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 1188,
+    "protein_g": 41.1,
+    "carbs_g": 147.5,
+    "fat_g": 46.8,
+    "fiber_g": 15.9,
+    "salt_g": 2.0
+  },
+  "tips": [
+    "Cover with aluminum foil if the top begins to brown too quickly during baking.",
+    "Let the lasagna rest for a few minutes before cutting to make portioning easier and help it set."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

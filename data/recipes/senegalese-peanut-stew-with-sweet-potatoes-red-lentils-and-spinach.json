@@ -1,0 +1,234 @@
+{
+  "id": "senegalese-peanut-stew-with-sweet-potatoes-red-lentils-and-spinach",
+  "slug": "senegalese-peanut-stew-with-sweet-potatoes-red-lentils-and-spinach",
+  "title": "Senegalese Peanut Stew with Sweet Potatoes, Red Lentils and Spinach",
+  "original_title": "Senegalesischer Erdnusseintopf mit Süßkartoffeln, roten Linsen und Spinat",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091239_009.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A warming West African stew combining tender sweet potatoes, red lentils, and fresh spinach in a savory peanut butter sauce spiced with Madras curry and lime. Rich in plant-based protein and fiber, this one-pot meal is both comforting and nutritious.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 20,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Senegalese",
+  "tags": [
+    "peanut",
+    "lentils",
+    "sweet potato",
+    "spinach",
+    "vegan",
+    "one-pot",
+    "stew",
+    "curry",
+    "african"
+  ],
+  "allergens": [
+    "peanuts",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/senegalese-peanut-stew-with-sweet-potatoes-red-lentils-and-spinach.webp",
+    "thumb_url": "images/recipes/thumbs/senegalese-peanut-stew-with-sweet-potatoes-red-lentils-and-spinach.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot with lid",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Box grater",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "red onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": 1.0,
+      "unit": "piece",
+      "preparation": "peeled and finely grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "diced into small cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sweet potatoes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and cubed, ~1cm",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red lentils",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "rinsed",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth powder",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "canned tomatoes, chopped",
+      "quantity": 2.0,
+      "unit": "can",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "madras curry powder",
+      "quantity": 2,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "limes, untreated",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "peanut butter",
+      "quantity": 2,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "peanuts, roasted and salted",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare onions and ginger",
+      "instruction": "Peel the onions and finely dice them. Peel the ginger and grate finely.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cut vegetables",
+      "instruction": "Peel the carrots if needed and dice into small cubes. Peel the sweet potatoes and cut into approximately 1cm cubes.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Sauté onions and ginger",
+      "instruction": "Heat 1 tablespoon of vegetable oil in a large pot over medium heat. Sauté the onions and ginger for 3-4 minutes until the onions are golden brown. Season with a pinch of salt and pepper.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare broth and lentils",
+      "instruction": "Rinse the lentils in a sieve with lukewarm water. Dissolve the vegetable broth powder in 1.5 liters of hot water.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Simmer the stew",
+      "instruction": "Add the lentils to the onions and toast briefly. Deglaze with the broth and chopped tomatoes. Add the sweet potatoes and carrots, then season to taste with curry powder. Cover and simmer on low heat for 15-20 minutes until the lentils and vegetables are tender. Add water if needed.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 6,
+      "title": "Finish with lime and serve",
+      "instruction": "Zest the limes finely, then halve and cut into wedges. Stir the lime zest, peanut butter, and half of the spinach into the stew. Season with salt to taste. Serve topped with the remaining spinach, lime wedges, and roasted peanuts.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 802,
+    "protein_g": 37.4,
+    "carbs_g": 95.3,
+    "fat_g": 33.6,
+    "fiber_g": 31.2,
+    "salt_g": 5.4
+  },
+  "tips": [
+    "Adjust the amount of curry powder to your heat preference.",
+    "Fresh or frozen spinach both work well.",
+    "Leftovers keep well in the refrigerator for 3-4 days."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

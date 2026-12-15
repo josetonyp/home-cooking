@@ -1,0 +1,239 @@
+{
+  "id": "indonesian-style-ground-beef-soup-with-glass-noodles-and-soft-boiled-eggs",
+  "slug": "indonesian-style-ground-beef-soup-with-glass-noodles-and-soft-boiled-eggs",
+  "title": "Indonesian-Style Ground Beef Soup with Glass Noodles and Soft-Boiled Eggs",
+  "original_title": "Bio-Hackfleisch-Suppe indonesische Art mit Glasnudeln und wachsweichem Ei",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091423_006.pdf",
+  "source_type": "pdf_recipe",
+  "description": "An aromatic Indonesian soup featuring tender ground beef, soft-boiled eggs, glass noodles, and pak choi in a lemongrass and ginger broth. The dish is enhanced with a balanced sauce of kecap manis and sambal oelek for sweet, tangy, and spicy notes. Quick to prepare and deeply satisfying.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 20,
+  "total_time_min": 35,
+  "difficulty": "medium",
+  "category": "soup",
+  "cuisine": "Indonesian",
+  "tags": [
+    "ground beef",
+    "eggs",
+    "asian",
+    "indonesian",
+    "soup",
+    "noodles",
+    "quick"
+  ],
+  "allergens": [
+    "eggs",
+    "soy"
+  ],
+  "image": {
+    "url": "images/recipes/indonesian-style-ground-beef-soup-with-glass-noodles-and-soft-boiled-eggs.webp",
+    "thumb_url": "images/recipes/thumbs/indonesian-style-ground-beef-soup-with-glass-noodles-and-soft-boiled-eggs.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Small pot",
+    "Large pot with lid",
+    "Immersion blender",
+    "Measuring spoons"
+  ],
+  "ingredients": [
+    {
+      "name": "eggs, organic",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "leeks",
+      "quantity": 2.0,
+      "unit": "stalks",
+      "preparation": "thinly sliced crosswise",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ground beef, organic",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemongrass stalks",
+      "quantity": 2.0,
+      "unit": "stalks",
+      "preparation": "roughly chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 3.0,
+      "unit": "clove",
+      "preparation": "roughly diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": 1.0,
+      "unit": "piece",
+      "preparation": "roughly diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "Indonesian spice mix",
+      "quantity": 2,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "beef broth seasoning",
+      "quantity": 2,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby pak choi",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved lengthwise, hard core removed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "glass noodles, vermicelli",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "kecap manis",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sambal oelek",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 5.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Brown ground beef with leeks",
+      "instruction": "Heat water for the eggs in a small pot. Halve leeks lengthwise and slice crosswise into thin strips. Brown the leek strips and ground beef in a large pot with 2 tablespoons of vegetable oil, salt, and pepper over medium-high heat for 4-5 minutes, stirring occasionally, until the beef is crumbly and nearly cooked through.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 2,
+      "title": "Soft-boil the eggs",
+      "instruction": "Carefully add the eggs to the boiling water and cook over medium heat for approximately 6 minutes to achieve soft-boiled yolks. For harder-boiled eggs, cook for 8 minutes instead. Drain and shock immediately in cold water. Peel once cool enough to handle.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare the spice paste",
+      "instruction": "Soften the lemongrass stalks by tapping them gently with a flat pan bottom to release the oils, then roughly chop. Peel the garlic cloves and ginger piece, then roughly dice them. In a tall container, combine the lemongrass, garlic, ginger, Indonesian spice mix, 3 tablespoons of vegetable oil, salt, and pepper. Using an immersion blender, puree until roughly combined—some texture is acceptable.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 4,
+      "title": "Cook the soup base",
+      "instruction": "Add the spice paste to the pot with the browned beef and leeks. Cook over high heat for 2-3 minutes, stirring occasionally to combine and char slightly. Deglaze the pot with 1.2 liters of hot water, stirring in the beef broth seasoning. Bring to a boil, then reduce heat to low and simmer for approximately 3 minutes.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Cook pak choi and noodles",
+      "instruction": "Halve the baby pak choi lengthwise and remove any hard core. Add the pak choi and glass noodles to the simmering soup. Cover and continue cooking over low heat for 2-3 minutes until the noodles are tender and the pak choi is wilted.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "In a small bowl, stir together the kecap manis and sambal oelek to make a balanced sweet and spicy sauce. Peel and halve the soft-boiled eggs. Taste the soup and adjust seasoning with salt, pepper, and vinegar. Distribute the soup into deep bowls, arrange the egg halves on top, drizzle generously with the sauce, and serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 789,
+    "protein_g": 34.2,
+    "carbs_g": 60.4,
+    "fat_g": 44.7,
+    "fiber_g": 4.8,
+    "salt_g": 5.5
+  },
+  "tips": [
+    "For harder-boiled eggs, cook for 8 minutes instead of 6 minutes.",
+    "Fish sauce can be substituted for vinegar in the final seasoning for additional umami depth."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,203 @@
+{
+  "id": "potatoes-and-eggplant-with-kimchi-and-avocado-carrot-salad",
+  "slug": "potatoes-and-eggplant-with-kimchi-and-avocado-carrot-salad",
+  "title": "Potatoes and Eggplant with Kimchi and Avocado-Carrot Salad",
+  "original_title": "Kartoffeln und Aubergine mit Kimchi dazu Avocado-Karotten-Salat",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094543_006.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Roasted potatoes and eggplant glazed with tangy kimchi liquid and soy-sesame dressing, served alongside a fresh salad of grated carrots and diced avocado tossed with lime juice and toasted sesame oil.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 35,
+  "total_time_min": 50,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Korean-inspired",
+  "tags": [
+    "vegetarian",
+    "roasted",
+    "asian"
+  ],
+  "allergens": [
+    "gluten",
+    "soy",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/potatoes-and-eggplant-with-kimchi-and-avocado-carrot-salad.webp",
+    "thumb_url": "images/recipes/thumbs/potatoes-and-eggplant-with-kimchi-and-avocado-carrot-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet and parchment paper",
+    "Box grater",
+    "Citrus press",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "kimchi",
+      "quantity": 800.0,
+      "unit": "g",
+      "preparation": "drained and roughly chopped",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "waxy potatoes",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "diced with skin",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggplant",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "diced into 2cm pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy-sesame dressing",
+      "quantity": 100.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lime",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "halved",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrot",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "avocado",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "pitted and diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sesame seeds",
+      "quantity": 8.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "toasted sesame oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 120.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat and prepare kimchi",
+      "instruction": "Preheat oven to 220°C (200°C convection). Drain kimchi in a sieve, reserving the liquid. Roughly chop the kimchi.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cut vegetables",
+      "instruction": "Cut potatoes into rough chunks, leaving the skin on. Cut eggplant into 2cm cubes. Distribute eggplant, potatoes, and kimchi on a parchment-lined baking sheet.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Roast vegetables",
+      "instruction": "Mix the reserved kimchi liquid, half of the soy-sesame dressing, 2 tablespoons vegetable oil, half a teaspoon of salt, and a pinch of pepper. Toss vegetables with the dressing mixture. Roast for 30-35 minutes until golden and tender, stirring halfway through.",
+      "timer_min": 35
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare lime",
+      "instruction": "Halve the lime. Squeeze juice from one half and cut the other half into wedges.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare salad",
+      "instruction": "Grate the carrot. Cut avocado in half lengthwise around the pit, remove the pit, and score the flesh crosswise in a grid pattern. Scoop out the diced pieces with a spoon.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Finish salad and serve",
+      "instruction": "Gently combine grated carrot and avocado with 1 teaspoon lime juice, sesame seeds, toasted sesame oil, and a pinch of salt. Adjust seasoning with more lime juice and salt if needed. Plate roasted vegetables and top with avocado-carrot salad. Serve with lime wedges.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 619,
+    "protein_g": null,
+    "carbs_g": 63.6,
+    "fat_g": 35.9,
+    "fiber_g": 2.2,
+    "salt_g": 1.6
+  },
+  "tips": [
+    "Wash all vegetables thoroughly before cooking.",
+    "Save the kimchi liquid—it adds essential umami and tang to the roasting glaze.",
+    "Stir vegetables halfway through roasting for even browning.",
+    "Dice the avocado just before serving to prevent browning."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

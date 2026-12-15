@@ -1,0 +1,227 @@
+{
+  "id": "korean-style-chicken-wings-with-sesame-spinach-and-sushi-rice",
+  "slug": "korean-style-chicken-wings-with-sesame-spinach-and-sushi-rice",
+  "title": "Korean-Style Chicken Wings with Sesame Spinach and Sushi Rice",
+  "original_title": "Chicken Wings koreanische Art mit Sesam-Spinat und Sushireis",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091632_001.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Korean-style baked chicken wings served over sushi rice with sesame spinach and pickled carrots, finished with a savory-spicy gochujang sauce. This Marley Spoon kit combines crispy baked wings with blanched spinach and tangy marinated vegetables for a balanced, flavorful main course.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 40,
+  "total_time_min": 55,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Korean",
+  "tags": [
+    "chicken",
+    "korean",
+    "asian",
+    "rice",
+    "spinach",
+    "sesame",
+    "spicy"
+  ],
+  "allergens": [
+    "gluten",
+    "soy",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/korean-style-chicken-wings-with-sesame-spinach-and-sushi-rice.webp",
+    "thumb_url": "images/recipes/thumbs/korean-style-chicken-wings-with-sesame-spinach-and-sushi-rice.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet with parchment paper",
+    "Medium pot with lid",
+    "Medium pot",
+    "Box grater",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "sushi rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chicken wings, skin-on",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "packages as provided",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "coarsely grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "scallions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "white parts thinly sliced, green parts cut diagonally",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "minced or grated finely",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sesame oil, roasted",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "packets",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "korean chili paste",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hawaiian spice mix",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "packet",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 3.0,
+      "unit": "tbsp",
+      "preparation": "brown sugar preferred",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and cook sushi rice",
+      "instruction": "Preheat oven to 230°C (210°C with convection). Bring 800ml lightly salted water to a boil in a medium pot. Rinse sushi rice in a sieve with cold water until water runs clear. Once water boils, add rice, cover, and cook on lowest heat for 18-20 minutes until water is absorbed and rice is tender. Let rest 5 minutes without heat.",
+      "timer_min": 25
+    },
+    {
+      "step_number": 2,
+      "title": "Bake chicken wings",
+      "instruction": "Pat chicken wings dry with paper towels. Season generously all over with salt and pepper. Arrange on a parchment-lined baking sheet and bake in preheated oven for 25-35 minutes until golden brown and cooked through.",
+      "timer_min": 30
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare ingredients",
+      "instruction": "Bring salted water to a boil in a second medium pot for spinach. Peel carrots if needed, coarsely grate them, and toss with 2 tbsp vinegar, 1 tsp sugar, and 1/2 tsp salt; set aside to marinate. Slice white scallion parts thin crosswise; cut green parts diagonally into thin rings. Peel and mince or grate garlic very finely.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 4,
+      "title": "Blanch and season spinach",
+      "instruction": "Add spinach in portions to boiling salted water, blanching about 30 seconds per batch. Transfer to sieve, rinse with cold water, and drain thoroughly. Squeeze out excess water by hand. Toss blanched spinach with white scallion pieces, mix in 2/3 of the sesame oil, and season with salt and pepper to taste.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare sauce",
+      "instruction": "Wipe pot clean. Add minced garlic, soy sauce, korean chili paste, remaining 1/3 sesame oil, 3 tbsp water, 2 tbsp vinegar, and 2 tbsp brown sugar; stir until combined. Heat over medium heat, stirring constantly, until sauce comes to a gentle boil. Let simmer and thicken slightly for 3-5 minutes, stirring occasionally, then remove from heat.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Toss hot cooked chicken wings with sauce and fold in green scallion pieces. Remove chicken from sauce and set aside. Thin sauce with about 1 tbsp water if too thick. Divide rice among plates, arrange sesame spinach and pickled carrots alongside, top with chicken wings, drizzle with sauce, and garnish with hawaiian spice mix.",
+      "timer_min": 5
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 656,
+    "protein_g": 37.1,
+    "carbs_g": 103.4,
+    "fat_g": 8.6,
+    "fiber_g": 5.9,
+    "salt_g": 3.5
+  },
+  "tips": [
+    "Rinse sushi rice thoroughly until water runs completely clear to remove excess starch for fluffy, separate grains",
+    "Pat chicken wings very dry before seasoning for maximum browning and crispiness",
+    "Don't skip spinach blanching—it removes bitterness and ensures proper texture",
+    "Watch the sauce carefully in step 5 to prevent over-reduction"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

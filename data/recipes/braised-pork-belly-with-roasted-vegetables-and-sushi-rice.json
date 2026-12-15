@@ -1,0 +1,206 @@
+{
+  "id": "braised-pork-belly-with-roasted-vegetables-and-sushi-rice",
+  "slug": "braised-pork-belly-with-roasted-vegetables-and-sushi-rice",
+  "title": "Braised Pork Belly with Roasted Vegetables and Sushi Rice",
+  "original_title": "Geschmorter Schweinebauch mit gebratenem Gemüse und Sushireis",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091540_001.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Tender braised pork belly with sautéed peppers and bok choy, served over sushi rice. The pork is finished in a savory-sweet soy sauce reduction with ginger and garnished with sesame seeds.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 35,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Asian",
+  "tags": [
+    "pork",
+    "soy",
+    "ginger",
+    "sesame",
+    "rice",
+    "braised"
+  ],
+  "allergens": [
+    "gluten",
+    "soy",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/braised-pork-belly-with-roasted-vegetables-and-sushi-rice.webp",
+    "thumb_url": "images/recipes/thumbs/braised-pork-belly-with-roasted-vegetables-and-sushi-rice.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large pan with lid",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "sushi rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bell peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered, seeded",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bok choy",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "quartered lengthwise",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": 40.0,
+      "unit": "g",
+      "preparation": "peeled, finely sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "spring onions",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "sliced diagonally",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pork belly",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "patted dry, cut into 2-3cm pieces",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 100.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sesame seeds",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sugar",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 75.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "white vinegar",
+      "quantity": 30.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook rice",
+      "instruction": "Bring 800ml lightly salted water to boil in a medium pot with lid. Rinse rice in a sieve with cold water until the water runs clear. Add rice to boiling water and cover. Cook on the lowest heat for 18-20 minutes until all water is absorbed and rice is cooked through. Let rest for 5 minutes without heat.",
+      "timer_min": 25
+    },
+    {
+      "step_number": 2,
+      "title": "Sauté vegetables",
+      "instruction": "Quarter the peppers, remove seeds, and slice into thin strips. Quarter the bok choy lengthwise and cut into approximately 2cm-wide strips. In a large pan with lid, heat 2 tablespoons of vegetable oil over medium-high heat. Sauté the peppers and bok choy for 2-3 minutes until tender. Remove from pan and set aside.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare ingredients",
+      "instruction": "Peel the ginger and finely slice it. Slice the spring onion diagonally into thin rings, reserving the green parts for garnish. Pat the pork belly dry with paper towels and cut into 2-3cm pieces.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 4,
+      "title": "Brown pork",
+      "instruction": "In the same pan, heat 3 tablespoons of vegetable oil over medium-high heat. Fry the ginger and white spring onion rings for approximately 1 minute. Add the pork belly pieces and brown on all sides for 3-4 minutes.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Simmer sauce",
+      "instruction": "Stir the soy sauce, white vinegar, sugar, and water into the pan and bring to a boil. Reduce heat to medium-low, cover, and simmer for 10-12 minutes until the pork is tender and cooked through.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Remove the lid and simmer over medium-high heat for 3-4 minutes until the sauce has reduced to a syrupy consistency. Add the reserved sautéed vegetables to the pan and gently toss to coat in the sauce. Divide the cooked rice among serving plates. Top with the pork, vegetables, and sauce. Garnish with reserved green spring onion rings and sesame seeds.",
+      "timer_min": 4
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 906,
+    "protein_g": 28,
+    "carbs_g": 104,
+    "fat_g": 41.5,
+    "fiber_g": 3.7,
+    "salt_g": 1.6
+  },
+  "tips": [
+    "Rinse sushi rice thoroughly until the water runs clear to remove excess starch and prevent mushiness.",
+    "Reduce the sauce to a syrupy consistency to caramelize and concentrate the flavors.",
+    "Reserve the green parts of the spring onions for garnish to add a fresh, crisp element.",
+    "Don't overcrowd the pan when browning the pork to ensure good caramelization.",
+    "Pork belly is best when cooked until very tender; the extended simmering achieves this."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

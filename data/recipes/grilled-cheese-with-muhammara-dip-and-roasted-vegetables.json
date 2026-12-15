@@ -1,0 +1,222 @@
+{
+  "id": "grilled-cheese-with-muhammara-dip-and-roasted-vegetables",
+  "slug": "grilled-cheese-with-muhammara-dip-and-roasted-vegetables",
+  "title": "Grilled Cheese with Muhammara Dip and Roasted Vegetables",
+  "original_title": "Grillkäse mit Muhammara-Dip und Ofengemüse",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094435_006.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A delicious German-inspired main course featuring pan-fried grilling cheese served alongside crispy roasted potatoes and peppers, with a creamy muhammara dip made from roasted peppers, walnuts, and pomegranate molasses.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 35,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "cheese",
+    "roasted",
+    "vegetarian",
+    "dip"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy",
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/grilled-cheese-with-muhammara-dip-and-roasted-vegetables.webp",
+    "thumb_url": "images/recipes/thumbs/grilled-cheese-with-muhammara-dip-and-roasted-vegetables.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven and baking dish",
+    "Baking sheet and parchment paper",
+    "Medium pan",
+    "Immersion blender with tall container",
+    "Citrus juicer"
+  ],
+  "ingredients": [
+    {
+      "name": "potatoes, waxy",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrot",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced into thin sticks",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bell pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "walnut kernels",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic clove",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "crushed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "lemon, untreated",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "breadcrumbs",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pomegranate molasses",
+      "quantity": 40.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "paprika powder, smoked",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "grilling cheese",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "sliced",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 120.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": null,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and prepare vegetables",
+      "instruction": "Heat oven to 220°C (200°C convection). Cut potatoes into bite-sized pieces with skin. Peel carrot if desired, halve lengthwise, and slice into approximately 0.5cm thin sticks.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Roast potatoes and carrots",
+      "instruction": "Mix potatoes and carrots with 1 tablespoon olive oil, salt, and pepper. Spread evenly on a parchment-lined baking sheet and roast in the oven until potatoes are golden and cooked through.",
+      "timer_min": 23
+    },
+    {
+      "step_number": 3,
+      "title": "Cook peppers",
+      "instruction": "Quarter bell pepper, remove seeds, and cut into rough chunks. Fry in a medium pan with 1 tablespoon olive oil over medium heat until nicely browned and roasted on both sides. Transfer to a bowl and let steam for approximately 2 minutes. Wipe out the pan with kitchen paper.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Toast walnuts and prepare aromatics",
+      "instruction": "Toast walnuts in a small baking dish in the oven alongside the potatoes for 5-10 minutes. Peel garlic clove and crush flat with the blade of a large knife. Halve lemon and squeeze for juice.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 5,
+      "title": "Blend muhammara dip",
+      "instruction": "Blend roasted peppers, walnuts, garlic, breadcrumbs, pomegranate molasses, and 1 tablespoon olive oil in a tall container with an immersion blender until creamy. Season with lemon juice, smoked paprika, a pinch of sugar, salt, and pepper to taste.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Fry cheese and serve",
+      "instruction": "Just before potatoes finish cooking, slice grilling cheese into slices. Fry in the same pan with 1 tablespoon olive oil over medium heat until golden brown on all sides. Serve with roasted vegetables and muhammara dip.",
+      "timer_min": 3
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 999,
+    "protein_g": 34.9,
+    "carbs_g": 69.7,
+    "fat_g": 64.3,
+    "fiber_g": 8.8,
+    "salt_g": 3.0
+  },
+  "tips": [
+    "Toast walnuts in the oven alongside potatoes to roast while other components cook",
+    "Muhammara dip can be made ahead and stored in the refrigerator",
+    "Grilling cheese works best when sliced thick enough not to fall apart",
+    "Use untreated lemon to avoid pesticide residue when juicing"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

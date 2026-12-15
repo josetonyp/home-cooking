@@ -1,0 +1,196 @@
+{
+  "id": "asian-kale-shiitake-curry-with-yellow-curry-paste-and-cashews",
+  "slug": "asian-kale-shiitake-curry-with-yellow-curry-paste-and-cashews",
+  "title": "Asian Kale Shiitake Curry with Yellow Curry Paste and Cashews",
+  "original_title": "Asiatisches Grünkohl-Shiitake-Curry mit gelber Currypaste und Cashews",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091423_004.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A vibrant Asian-inspired curry featuring tender kale, shiitake mushrooms, and waxy potatoes in a creamy yellow curry sauce enriched with coconut milk. Fresh lime zest and juice brighten the dish, while roasted cashews add a satisfying crunch. This vegetarian main is both comforting and flavorful.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Asian",
+  "tags": [
+    "kale",
+    "shiitake",
+    "curry",
+    "coconut",
+    "asian",
+    "vegetarian"
+  ],
+  "allergens": [
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/asian-kale-shiitake-curry-with-yellow-curry-paste-and-cashews.webp",
+    "thumb_url": "images/recipes/thumbs/asian-kale-shiitake-curry-with-yellow-curry-paste-and-cashews.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot",
+    "Wok or large frying pan",
+    "Measuring cup",
+    "Microplane or zester",
+    "Citrus press",
+    "Sieve or strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "potatoes (waxy)",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "diced into 2cm cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled, sliced diagonally into ~0.5cm thin slices",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "shiitake mushrooms",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "stems removed, sliced into fine strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "kale",
+      "quantity": 2.0,
+      "unit": "bunch",
+      "preparation": "tough stems removed, coarsely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut milk",
+      "quantity": 400.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yellow curry paste",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable stock seasoning",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lime (untreated)",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "zested and halved, one half juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cashews (roasted & salted)",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook potatoes",
+      "instruction": "Bring salted water to boil in a large pot. Dice potatoes into approximately 2cm cubes and add to the boiling water. Cook for 10-15 minutes until tender. Drain in a sieve and let dry.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare vegetables",
+      "instruction": "Peel carrots if desired and slice diagonally into approximately 0.5cm thin slices. Remove stems from shiitake mushrooms and slice into fine strips. Remove tough stems from kale leaves and coarsely chop.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Fry vegetables",
+      "instruction": "Heat vegetable oil in a wok or large frying pan over medium-high heat. Add mushrooms and carrots, fry for 3-4 minutes. Add kale and continue cooking for 5-6 minutes until soft.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 4,
+      "title": "Make curry sauce",
+      "instruction": "Deglaze the pan with coconut milk and 150ml water. Stir in yellow curry paste to taste and the vegetable stock seasoning. Bring to a boil, then simmer on low heat for 5-6 minutes.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare lime",
+      "instruction": "Zest the lime and juice one half. Cut the other half into wedges.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Season curry with lime juice, lime zest, and salt to taste. Distribute to serving plates with the cooked potatoes. Garnish with roasted cashews and serve with lime wedges.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 594,
+    "protein_g": 13.3,
+    "carbs_g": 56.8,
+    "fat_g": 33.0,
+    "fiber_g": 11.9,
+    "salt_g": 3.3
+  },
+  "tips": [
+    "Wash vegetables thoroughly, especially leafy greens.",
+    "Use waxy potatoes (festkochende) so they hold their shape during cooking.",
+    "Adjust curry paste amount to your taste preference.",
+    "Lime zest and juice are essential for balancing the richness of the coconut milk."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}
