@@ -9,10 +9,17 @@ Thumbs.db
 .idea/
 .vscode/
 
-# Secrets
+# Secrets — never let these land in a commit, including files not in use yet
 .env
 .env.*
 !.env.example
+.archon/config.yaml
+config/secrets.yml
+service-account.json
+credentials.*
+secrets.*
+*.key
+*.pem
 
 # Python
 __pycache__/
