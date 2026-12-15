@@ -25,17 +25,28 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
   const cuisineRow = el("div", { class: "chip-row", dataset: { testid: "cuisine-chips" } });
   const resultsSummary = el("p", { class: "muted results-summary", dataset: { testid: "results-summary" } }, "");
 
+  // Top-right cart icon: carries the current count of recipes in the
+  // Supermarket list AND doubles as the Select-mode toggle. Tapping it enters
+  // multi-select mode; a second tap (now the icon is in its 'active' state)
+  // cancels and clears the current selection without adding anything.
+  const cartIcon = el("span", { class: "cart-icon", "aria-hidden": "true" }, "🛒");
+  const cartCount = el("span", {
+    class: "cart-count",
+    dataset: { testid: "cart-count" },
+  }, String(supermarket.size()));
   const selectToggle = el("button", {
     type: "button",
-    class: "ghost",
+    class: "cart-toggle",
     id: "select-toggle",
     dataset: { testid: "select-toggle" },
+    "aria-label": "Select recipes to add to Supermarket",
+    "aria-pressed": "false",
     onClick: () => {
       selectMode = !selectMode;
       selected.clear();
       refresh();
     },
-  }, "Select");
+  }, [cartIcon, cartCount]);
 
   const addBatchBtn = el("button", {
     type: "button",
@@ -217,7 +228,16 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
     renderDietChips(byDiet);
     renderCuisineChips(byCuisine);
     renderList(results);
-    selectToggle.textContent = selectMode ? "Cancel" : "Select";
+    // Cart icon reflects BOTH roles: shows the running recipe count AND the
+    // select-mode state (accent-coloured when selecting; neutral otherwise).
+    cartCount.textContent = String(supermarket.size());
+    selectToggle.setAttribute("aria-pressed", selectMode ? "true" : "false");
+    selectToggle.classList.toggle("cart-toggle-active", selectMode);
+    cartIcon.textContent = selectMode ? "✕" : "🛒";
+    selectToggle.setAttribute(
+      "aria-label",
+      selectMode ? "Cancel multi-select" : "Select recipes to add to Supermarket",
+    );
     updateBatchBtn();
     addBatchBtn.hidden = !selectMode;
     resultsSummary.textContent = `${results.length} recipe${results.length === 1 ? "" : "s"}`;
