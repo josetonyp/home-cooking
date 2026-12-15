@@ -1,0 +1,225 @@
+{
+  "id": "tender-salmon-fillet-with-sesame-potatoes-oyster-mushrooms-and-pak-choi-from-the-oven",
+  "slug": "tender-salmon-fillet-with-sesame-potatoes-oyster-mushrooms-and-pak-choi-from-the-oven",
+  "title": "Tender salmon fillet with sesame potatoes, oyster mushrooms, and pak choi from the oven",
+  "original_title": "Zartes Lachsfilet an Sesamkartoffeln dazu Austernpilze und Pak Choi aus dem Ofen",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_152433.pdf",
+  "source_type": "meal_kit_card",
+  "description": "Luxurious yet simple dinner featuring tender salmon fillet skin-roasted to perfection, served with crispy sesame potatoes. Oyster mushrooms and baby pak choi are roasted on the same sheet for effortless preparation, while a creamy miso-sesame dressing brings everything together with maximum flavor.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 35,
+  "total_time_min": 50,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "European",
+  "tags": [
+    "salmon",
+    "roasted",
+    "sesame",
+    "sheet pan",
+    "miso",
+    "quick"
+  ],
+  "allergens": [
+    "gluten",
+    "fish",
+    "soy",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/tender-salmon-fillet-with-sesame-potatoes-oyster-mushrooms-and-pak-choi-from-the-oven.webp",
+    "thumb_url": "images/recipes/thumbs/tender-salmon-fillet-with-sesame-potatoes-oyster-mushrooms-and-pak-choi-from-the-oven.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet and parchment paper",
+    "Immersion blender with tall vessel",
+    "Large pan",
+    "Measuring cup"
+  ],
+  "ingredients": [
+    {
+      "name": "baby potatoes",
+      "quantity": 2.0,
+      "unit": "packages",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "unpeeled",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "oyster mushrooms",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby pak choi",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "black sesame seeds",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "miso paste",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salmon fillets, fresh",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "thawed",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "honey",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "water",
+      "quantity": 120.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Roast potatoes",
+      "instruction": "Preheat oven to 240°C (220°C fan oven). Cut potatoes in half or quarters depending on size. Toss on parchment-lined baking sheet with 2 tablespoons olive oil and 1/2 teaspoon salt. Add unpeeled garlic cloves to sheet. Roast for approximately 12 minutes.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare vegetables",
+      "instruction": "Tear oyster mushrooms into rough strips and mix with half the soy sauce and 2 teaspoons olive oil. Halve pak choi lengthwise and massage with 2 teaspoons olive oil and 1/2 teaspoon salt.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Roast vegetables with potatoes",
+      "instruction": "Remove baking sheet from oven. Set aside garlic cloves and 4 small potato halves. Mix remaining potatoes with black sesame seeds. Add mushrooms and pak choi to sheet and roast with potatoes for 12-14 minutes until nicely browned. Use second sheet if needed depending on sheet size.",
+      "timer_min": 13
+    },
+    {
+      "step_number": 4,
+      "title": "Puree dressing",
+      "instruction": "Squeeze garlic out of its skin. In tall vessel with immersion blender, puree garlic with reserved 4 potato halves, miso paste, remaining soy sauce, 2 teaspoons honey, 1 teaspoon vinegar, and 120 ml water until creamy. For thicker consistency, add another potato half. If too thick, adjust with water by the spoonful.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Fry salmon",
+      "instruction": "Rinse salmon fillets with cold water, pat dry, and remove any bones or scales. In large pan with 2 tablespoons olive oil over medium heat, fry skin-side down for 3-4 minutes. Season with strong pinch of salt, flip, and cook 1-2 minutes more until cooked through.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Season dressing with salt, pepper, and additional honey if desired. Distribute sesame potatoes, oyster mushrooms, and pak choi on plates, arrange with salmon fillets. Drizzle with dressing and serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 748,
+    "protein_g": 36.6,
+    "carbs_g": 47.1,
+    "fat_g": 44.5,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "For creamier dressing, add an additional potato half to the puree.",
+    "If dressing is too thick, adjust consistency with water by the spoonful.",
+    "Use two sheets if needed depending on baking sheet size.",
+    "Ensure salmon is completely thawed before cooking for even results."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

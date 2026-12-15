@@ -1,0 +1,269 @@
+{
+  "id": "baos-with-red-cabbage-and-pork-belly-with-carrot-cucumber-salad",
+  "slug": "baos-with-red-cabbage-and-pork-belly-with-carrot-cucumber-salad",
+  "title": "Baos with Red Cabbage and Pork Belly with Carrot-Cucumber Salad",
+  "original_title": "Baos mit Rotkohl und Schweinebauch dazu Karotten-Gurken-Salat",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_095028_004.pdf",
+  "source_type": "pdf_recipe",
+  "description": "These German-made Asian baos feature crispy pan-seared pork belly glazed with a savory BBQ-honey sauce and topped with quick-pickled red cabbage. The baos are served with fresh carrot-cucumber ribbon salad dressed in a garlic-mayonnaise blend.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 25,
+  "total_time_min": 45,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Asian",
+  "tags": [
+    "pork",
+    "buns",
+    "asian",
+    "cabbage",
+    "quick"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "soy",
+    "celery",
+    "mustard",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/baos-with-red-cabbage-and-pork-belly-with-carrot-cucumber-salad.webp",
+    "thumb_url": "images/recipes/thumbs/baos-with-red-cabbage-and-pork-belly-with-carrot-cucumber-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot with steamer insert and lid",
+    "Large frying pan",
+    "Parchment paper",
+    "Vegetable peeler"
+  ],
+  "ingredients": [
+    {
+      "name": "red onion",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red cabbage",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "head",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pork belly",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "packet",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bbq sauce",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "packet",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 100.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "asian bao",
+      "quantity": 16.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sesame seed",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "packet",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrot",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cucumber",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "large",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mayonnaise",
+      "quantity": 8.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "honey",
+      "quantity": 4.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 4.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "plus more to taste",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "plus more to taste",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 8.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Season the red cabbage",
+      "instruction": "Fill a large pot with water up to just below the steamer insert and bring to a boil. Tip: a colander can be used instead of the steamer insert. Peel the onions, halve them, and cut into thin strips. Cut the red cabbage finely and knead it with 1/2 tsp each salt and sugar, the onion strips, and 4 tbsp vinegar. Season to taste with salt and pepper.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 2,
+      "title": "Pan-fry the pork belly",
+      "instruction": "Pat the pork belly dry. In a large frying pan with 1 tbsp vegetable oil over medium-high heat, fry for about 10 minutes, turning regularly. Then increase heat to high and fry for another 2-4 minutes until the meat is nicely browned and crispy, turning occasionally.",
+      "timer_min": 14
+    },
+    {
+      "step_number": 3,
+      "title": "Make the glaze and dressing",
+      "instruction": "Mix the BBQ sauce with half of the soy sauce, 2 tsp honey, 2 tsp wheat flour, 2 tbsp water, and a pinch of pepper to make the glaze. Peel the garlic, finely dice it, and mix with the remaining soy sauce, 2 tbsp mayonnaise, and a pinch of pepper to make the dressing.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Steam the baos",
+      "instruction": "Crumple a piece of parchment paper, unfold it, and place it in the steamer insert. Put the baos in and steam covered for about 7 minutes until heated through and soft. Caution: hot steam! Tip: cover the baos with a clean kitchen towel to keep them warm and moist.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 5,
+      "title": "Glaze the pork belly",
+      "instruction": "Remove the cooked pork belly from the pan and drain on paper towels. Wipe out the pan. Slice the meat into about 1cm thick slices and return to the pan. Pour the glaze over the meat and cook over medium heat for 30 seconds to 1 minute until the sauce thickens, then sprinkle with sesame seeds.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Assemble and serve",
+      "instruction": "Peel the carrots and cucumber if needed. Use a vegetable peeler to cut them into broad strips all around and mix with the dressing. Carefully open the baos, spread 1 tsp mayonnaise on each one, and fill with glazed pork belly and red cabbage. Distribute the baos on plates and serve with any remaining red cabbage and the carrot-cucumber salad.",
+      "timer_min": 10
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 890,
+    "protein_g": 28.4,
+    "carbs_g": 79.6,
+    "fat_g": 48.5,
+    "fiber_g": 8.8,
+    "salt_g": 3.5
+  },
+  "tips": [
+    "A colander can be used as an alternative to a steamer insert if you don't have one",
+    "Cover the steamed baos with a clean kitchen towel to keep them warm and moist before serving",
+    "The pork belly should be well browned and crispy for best texture and flavor"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

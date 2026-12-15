@@ -1,0 +1,228 @@
+{
+  "id": "savory-meatballs-with-orange-couscous-and-paprika-sauce",
+  "slug": "savory-meatballs-with-orange-couscous-and-paprika-sauce",
+  "title": "Savory Meatballs with Orange Couscous and Paprika Sauce",
+  "original_title": "Herzhafte Hackbällchen mit Orangen-Couscous und Paprikasugo",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_152433_002.pdf",
+  "source_type": "meal_kit_card",
+  "description": "Juicy pork meatballs seasoned with parsley and an oriental spice blend, served with fluffy couscous infused with fresh orange juice and a delicate paprika-tomato sauce. Pure aromatic cuisine.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 15,
+  "total_time_min": 35,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Mediterranean",
+  "tags": [
+    "pork",
+    "meatballs",
+    "couscous",
+    "orange",
+    "paprika",
+    "quick"
+  ],
+  "allergens": [
+    "gluten"
+  ],
+  "image": {
+    "url": "images/recipes/savory-meatballs-with-orange-couscous-and-paprika-sauce.webp",
+    "thumb_url": "images/recipes/thumbs/savory-meatballs-with-orange-couscous-and-paprika-sauce.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pan with lid",
+    "Measuring cup",
+    "Microplane or grater",
+    "Citrus press"
+  ],
+  "ingredients": [
+    {
+      "name": "vegetable stock powder",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "untreated orange",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "whole grain couscous",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red bell pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "canned chopped tomatoes",
+      "quantity": 2.0,
+      "unit": "cans",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsley",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mint",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ground pork",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tajine spice mix",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 1,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare couscous",
+      "instruction": "Dissolve vegetable stock powder in 600ml hot water. Zest about 2 teaspoons of orange peel, then halve the orange and squeeze the juice. Mix couscous in a bowl with orange juice and 500ml broth, cover and let sit for about 10 minutes, then fluff with a fork.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 2,
+      "title": "Cut vegetables",
+      "instruction": "Quarter the peppers, remove seeds and cut into 1-2cm wide strips. Peel the onion, halve it and cut into fine dice. Peel the garlic and cut into fine dice.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Make paprika sauce",
+      "instruction": "Sauté half of the diced onions in a large pan with 2 tablespoons olive oil over medium heat for 1-2 minutes. Add the peppers and fry for 2-3 minutes. Deglaze with remaining broth and canned tomatoes, season with salt, pepper and 1 pinch of sugar. Let the sauce simmer gently for 5-7 minutes.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare meatballs",
+      "instruction": "Finely chop the parsley with stems. Mix half of the chopped parsley with ground pork, remaining diced onions, minced garlic, about 5 heaping tablespoons couscous, spice mix, and 2 generous pinches each of salt and pepper. Form about 18 meatballs from the mixture.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Cook meatballs",
+      "instruction": "Add the meatballs to the paprika sauce, cover and cook for 10-15 minutes, turning occasionally. Taste and adjust seasoning with salt and pepper if needed.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Remove mint leaves from stems and cut into thin strips. Mix the mint, remaining parsley, and 2 tablespoons olive oil into the couscous and season with orange zest. Distribute meatballs with paprika sauce and orange couscous onto plates and garnish with remaining mint.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 663,
+    "protein_g": 38.9,
+    "carbs_g": 71.1,
+    "fat_g": 23.9,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wash vegetables thoroughly before preparation, especially leafy greens and salads.",
+    "Use an untreated orange for zesting to avoid pesticide residues."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

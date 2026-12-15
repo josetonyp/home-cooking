@@ -1,0 +1,166 @@
+{
+  "id": "homemade-kombucha",
+  "slug": "homemade-kombucha",
+  "title": "Homemade Kombucha",
+  "original_title": "KOMBUCHA",
+  "source_language": "en",
+  "source_file": "Kombucha_recipe.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A fermented sweet tea beverage originating in China over 2000 years ago. Using a SCOBY starter culture, beneficial bacteria and yeast ferment the sweetened tea to produce a probiotic-rich drink full of amino acids, vitamins, minerals, and beneficial bacteria. The fermentation takes 7-14 days depending on desired acidity and ambient temperature.",
+  "servings": 4,
+  "prep_time_min": 30,
+  "cook_time_min": 10080,
+  "total_time_min": 20160,
+  "difficulty": "medium",
+  "category": "ferments",
+  "cuisine": "Asian",
+  "tags": [
+    "fermented",
+    "probiotic",
+    "tea",
+    "beverage",
+    "vegan"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/homemade-kombucha.webp",
+    "thumb_url": "images/recipes/thumbs/homemade-kombucha.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Glass jar (1 liter or larger with wide opening)",
+    "Large pot",
+    "Cloth or paper towel",
+    "Elastic band",
+    "Bottles with rubber stoppers or strong seals",
+    "Straw for tasting",
+    "Strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "water",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "preparation": "de-chlorinated or boiled",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black tea",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "loose leaf or tea bags",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sugar",
+      "quantity": 60.0,
+      "unit": "g",
+      "preparation": "palm sugar, cane sugar, panela, or jaggery preferred",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "SCOBY",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "with starter liquid (symbiotic colony of bacteria and yeast)",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "starter tea",
+      "quantity": 125.0,
+      "unit": "ml",
+      "preparation": "fermented kombucha from previous batch",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Gather equipment and SCOBY",
+      "instruction": "Get a clean glass jar (1 liter or larger) with a wide opening and a healthy SCOBY that comes with starter liquid.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "De-chlorinate water",
+      "instruction": "Fill a large pot with water and place on the counter for 24 hours to allow chlorine to evaporate, or boil for 3 minutes to quickly evaporate the chlorine. Bottled spring water is also a safe option.",
+      "timer_min": 1440
+    },
+    {
+      "step_number": 3,
+      "title": "Brew the tea",
+      "instruction": "Bring the de-chlorinated water to a boil. Add an unflavored black tea (green or hibiscus are alternatives). Steep for at least 30 minutes, then strain.",
+      "timer_min": 45
+    },
+    {
+      "step_number": 4,
+      "title": "Add sugar to hot tea",
+      "instruction": "While the tea is still warm, add sugar at a ratio of 1/4 cup per 1 liter of tea. Use mineral-filled sugars like palm sugar, cane sugar, panela, or jaggery. Avoid honey or agave as they have antibacterial properties.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Cool to room temperature",
+      "instruction": "Allow the sweetened tea to come to room temperature. This is important as adding the SCOBY to hot liquid can damage it.",
+      "timer_min": 60
+    },
+    {
+      "step_number": 6,
+      "title": "Add SCOBY and starter liquid",
+      "instruction": "With clean hands, gently place the SCOBY into the jar of sweet tea. Pour the starter liquid (already-fermented kombucha from a previous batch) into the jar. The SCOBY may sink or float—either is normal.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 7,
+      "title": "Begin primary fermentation",
+      "instruction": "Cover the jar with cloth or paper towel and secure with an elastic band to protect against dust and fruit flies. The SCOBY needs to breathe. Place in a location with good air flow and medium light, away from direct sunlight and enclosed spaces.",
+      "timer_min": null
+    },
+    {
+      "step_number": 8,
+      "title": "Monitor fermentation for 7-14 days",
+      "instruction": "After 7 days, use a straw to slip under the SCOBY and taste the tea. Continue tasting every few days. You will notice a new SCOBY layer forming on top. When the flavor reaches your preference for acidity and sweetness, proceed to bottling.",
+      "timer_min": 10080
+    },
+    {
+      "step_number": 9,
+      "title": "Bottle for secondary fermentation",
+      "instruction": "Decant the fermented kombucha into bottles with rubber stoppers or very strong seals. This allows carbonation to build. Leave the bottles at room temperature for 3-7 days to develop fizz.",
+      "timer_min": 240
+    },
+    {
+      "step_number": 10,
+      "title": "Refrigerate and serve",
+      "instruction": "After secondary fermentation, refrigerate the bottles. Serve kombucha poured over ice, or mix with wine for a sangria variation, or add fruit syrups for new flavors.",
+      "timer_min": null
+    },
+    {
+      "step_number": 11,
+      "title": "Prepare for next batch",
+      "instruction": "Save the SCOBY and at least 1/2 cup of the fermented tea to use as starter culture for your next kombucha batch.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Black tea makes the final product more flavorful than green tea.",
+    "Avoid teas with oils like Earl Grey, as the oil floats on top and can suffocate the SCOBY.",
+    "Do not use Chai or teas with cinnamon and other antibacterials, as they will kill the SCOBY.",
+    "Fermentation rate depends on ambient temperature—warmer homes ferment faster than cool ones.",
+    "For more acidity, ferment longer. For a sweeter drink, bottle earlier in the fermentation process.",
+    "If a batch becomes too acidic to drink, dilute with water and use as an all-purpose cleaner, or use in the shower for shiny hair.",
+    "The finished kombucha is rich in amino acids, vitamins B and C, minerals, and probiotics that support immunity, digestion, and overall wellbeing."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

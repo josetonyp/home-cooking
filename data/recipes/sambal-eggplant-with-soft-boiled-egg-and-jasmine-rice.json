@@ -1,0 +1,247 @@
+{
+  "id": "sambal-eggplant-with-soft-boiled-egg-and-jasmine-rice",
+  "slug": "sambal-eggplant-with-soft-boiled-egg-and-jasmine-rice",
+  "title": "Sambal Eggplant with Soft-Boiled Egg and Jasmine Rice",
+  "original_title": "Sambal-Auberginen mit Paprika und Ei dazu duftiger Jasminreis",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_160108.pdf",
+  "source_type": "meal_kit_card",
+  "description": "Fragrant jasmine rice topped with sautéed eggplant, shiitake mushrooms, and red peppers in a vibrant sauce of ginger, garlic, sambal, and pear. A soft-boiled egg adds richness and depth to this balanced Southeast Asian main course. Quick to prepare and deeply satisfying.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 20,
+  "total_time_min": 35,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Southeast Asian",
+  "tags": [
+    "egg",
+    "rice",
+    "eggplant",
+    "pepper",
+    "asian",
+    "sambal",
+    "sesame",
+    "quick"
+  ],
+  "allergens": [
+    "eggs",
+    "soy",
+    "sesame",
+    "gluten"
+  ],
+  "image": {
+    "url": "images/recipes/sambal-eggplant-with-soft-boiled-egg-and-jasmine-rice.webp",
+    "thumb_url": "images/recipes/thumbs/sambal-eggplant-with-soft-boiled-egg-and-jasmine-rice.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Small pot",
+    "Large skillet",
+    "Measuring cup",
+    "Box grater or microplane",
+    "Sieve/strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "dried shiitake mushrooms",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "jasmine rice",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggs",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "soft-boiled",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggplants",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "cut into 1cm cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered, seeded, sliced thinly",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pears",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "finely grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "peeled, finely grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "ginger",
+      "quantity": 1.0,
+      "unit": "piece",
+      "preparation": "peeled, finely grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "scallions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "white and green parts separated, sliced into thin rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "roasted sesame oil",
+      "quantity": 2.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sambal oelek",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "honey",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "plant oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "for frying",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Soak mushrooms and prepare rice",
+      "instruction": "Soak dried shiitake mushrooms in hot water for 15-20 minutes, placing a small plate on top to keep them submerged. Meanwhile, bring 600ml lightly salted water to a boil in a medium pot. Rinse jasmine rice in a sieve until water runs clear.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 2,
+      "title": "Cook rice",
+      "instruction": "Add rinsed rice to boiling water, cover, and simmer on lowest heat for 10-12 minutes until water is fully absorbed. Keep rice warm and covered. Boil water for eggs in a small pot.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 3,
+      "title": "Fry eggplant and boil eggs",
+      "instruction": "Cut eggplants into approximately 1cm cubes. Heat 4 tablespoons plant oil in a large skillet over medium-high heat, add eggplant cubes with salt and pepper, and fry for 5-7 minutes until soft, stirring occasionally. Simultaneously, gently add eggs to boiling water and soft-boil for 6 minutes (8 minutes for harder eggs). Drain eggs and cool in ice water.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare vegetables and eggs",
+      "instruction": "Quarter red peppers, remove seeds, and slice thinly. Add peppers to the eggplant pan and cook over medium heat for 5 minutes. Meanwhile, finely grate pears, garlic, and ginger. Slice scallions (white and green parts separated) into thin rings. Drain mushrooms in a sieve and quarter them. Peel cooled eggs.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare sauce",
+      "instruction": "In a small bowl, mix together soy sauce, roasted sesame oil, grated garlic, grated ginger, grated pear, half of the sambal oelek (or more to taste), white scallion rings, and 2 tablespoons honey.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Pour sauce into the skillet with vegetables and toss gently. Add peeled eggs and mushroom quarters, gently tossing to coat in sauce. Season with pepper to taste and reduce over heat for 2 minutes. Halve eggs and divide rice, vegetable mixture with sauce, and eggs among plates. Garnish with green scallion rings and serve immediately.",
+      "timer_min": 2
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 638,
+    "protein_g": 15.7,
+    "carbs_g": 92.3,
+    "fat_g": 23.0,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Place a small plate on mushrooms while soaking to keep them submerged.",
+    "Cook eggs for 8 minutes total if you prefer harder yolks.",
+    "Adjust sambal oelek to your heat preference—start with half the amount and add more if needed.",
+    "Wash vegetables thoroughly before preparation.",
+    "Rice, eggplant, and eggs can be cooked in parallel to save time."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

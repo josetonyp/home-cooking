@@ -1,0 +1,234 @@
+{
+  "id": "crispy-tempeh-with-ketjap-manis-on-potato-pak-choi-mash-with-curry",
+  "slug": "crispy-tempeh-with-ketjap-manis-on-potato-pak-choi-mash-with-curry",
+  "title": "Crispy Tempeh with Ketjap Manis on Potato-Pak Choi Mash with Curry",
+  "original_title": "Knuspriger Tempeh mit Ketjap Manis auf Kartoffel-Pak-Choi-Stampf mit Curry",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_160414_002.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A delicious vegetarian main dish featuring crispy-fried tempeh on a creamy potato and pak choi mash, topped with a savory-sweet ketjap manis and curry sauce. Fresh coriander and roasted peanuts add aromatic and textural finishing touches to this German-Asian fusion plate.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 20,
+  "total_time_min": 30,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Asian",
+  "tags": [
+    "tempeh",
+    "vegetarian",
+    "curry",
+    "potato",
+    "pak-choi",
+    "peanuts",
+    "quick"
+  ],
+  "allergens": [
+    "peanuts",
+    "soy",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/crispy-tempeh-with-ketjap-manis-on-potato-pak-choi-mash-with-curry.webp",
+    "thumb_url": "images/recipes/thumbs/crispy-tempeh-with-ketjap-manis-on-potato-pak-choi-mash-with-curry.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot",
+    "2 large skillets or pans",
+    "Potato masher",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Sieve or strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "potatoes",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "peeled and halved or quartered",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pak-choi",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "peeled and minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "peeled and minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "leek",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut flakes",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "madras curry powder",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "tempeh",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cubed",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh coriander",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "roughly chopped with stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ketjap manis",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "peanuts, roasted and salted",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomato ketchup",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook potatoes",
+      "instruction": "Peel potatoes and halve or quarter them depending on size. Place in a large pot, cover with plenty of salted water, and bring to a boil. Cook for 12-15 minutes until tender. Scoop out about one cup of cooking water and reserve it. Drain potatoes into a sieve and return to the pot.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare vegetables",
+      "instruction": "Cut the white parts of pak choi into fine strips and the green parts into somewhat broader strips. Peel the ginger and mince or grate it finely. Peel the garlic cloves and mince or grate them finely.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Fry vegetables",
+      "instruction": "Heat 1-2 tablespoons vegetable oil in a large pan over high heat with a pinch of salt. Fry the leek, ginger, and half of the minced garlic for 3-4 minutes until the leek is soft. Add the white pak choi strips, coconut flakes, and half of the curry powder, and fry for about 3 minutes more. Add the green pak choi strips and fry for 1-2 minutes. Remove the pan from heat.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 4,
+      "title": "Brown tempeh",
+      "instruction": "Heat 2 tablespoons vegetable oil in a second large pan over medium heat. Fry the tempeh cubes for 4-5 minutes until golden brown and crispy. Remove the tempeh from the pan. Roughly chop the fresh coriander, including the stems.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Make sauce",
+      "instruction": "In the same pan used for tempeh, fry the remaining minced garlic for about 30 seconds. Add the ketjap manis, 2 tablespoons ketchup, and 100 ml water. Simmer for 2-3 minutes until the sauce thickens to a syrupy consistency.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 6,
+      "title": "Mash and serve",
+      "instruction": "Mash the potatoes and fold in the fried vegetables, adding reserved cooking water as needed to reach desired consistency. Season the mash with the remaining curry powder, salt, and pepper to taste. Distribute to serving plates and arrange the fried tempeh cubes on top. Pour the sauce over the tempeh, then garnish with roasted peanuts and fresh coriander. Serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 661,
+    "protein_g": 35.4,
+    "carbs_g": 64.8,
+    "fat_g": 28.4,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wash all vegetables thoroughly before preparing, especially leafy greens like pak choi.",
+    "Prep vegetables while potatoes boil to streamline the cooking process.",
+    "Ketjap manis is Indonesian sweet soy sauce; it adds distinctive sweet-savory depth."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

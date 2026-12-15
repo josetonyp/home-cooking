@@ -1,0 +1,216 @@
+{
+  "id": "beef-sausage-with-brussels-sprouts-and-truffle-potato-parsnip-puree",
+  "slug": "beef-sausage-with-brussels-sprouts-and-truffle-potato-parsnip-puree",
+  "title": "Beef sausage with Brussels sprouts and truffle potato-parsnip puree",
+  "original_title": "Rindswurst mit Rosenkohl und getrüffeltem Kartoffel-Pastinaken-Püree",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_152433_003.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A hearty German dinner featuring spiced beef sausages braised in rich onion sauce, served over creamy truffle-infused potato and parsnip puree, alongside roasted Brussels sprouts with hazelnuts.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 30,
+  "total_time_min": 45,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "sausage",
+    "Brussels sprouts",
+    "potato",
+    "parsnip",
+    "truffle",
+    "hearty",
+    "comfort food"
+  ],
+  "allergens": [
+    "gluten",
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/beef-sausage-with-brussels-sprouts-and-truffle-potato-parsnip-puree.webp",
+    "thumb_url": "images/recipes/thumbs/beef-sausage-with-brussels-sprouts-and-truffle-potato-parsnip-puree.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet with parchment paper",
+    "Medium pot with lid",
+    "2 large pans",
+    "Vegetable peeler",
+    "Potato masher",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "parsnips",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and cubed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "potatoes, floury",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "peeled and cubed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "Brussels sprouts",
+      "quantity": 800.0,
+      "unit": "g",
+      "preparation": "halved",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hazelnuts, blanched",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onions",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "sliced thinly",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "beef sausages",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "truffle oil",
+      "quantity": 20.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 75.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 500.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook vegetables",
+      "instruction": "Peel and cube the parsnips and potatoes. Place them in a medium pot, cover with water, add 1 teaspoon salt, and bring to a boil with the lid on. Simmer over medium heat for 12-13 minutes until tender. Drain in a sieve and return to the pot, keeping covered and warm.",
+      "timer_min": 13
+    },
+    {
+      "step_number": 2,
+      "title": "Roast Brussels sprouts",
+      "instruction": "Preheat the oven to 230°C (210°C fan). Halve the Brussels sprouts and toss with 2 tablespoons olive oil, half a teaspoon salt, and a pinch of pepper. Spread on a baking sheet lined with parchment and roast for 10-12 minutes. Stir in the blanched hazelnuts and roast for 5 more minutes until golden.",
+      "timer_min": 17
+    },
+    {
+      "step_number": 3,
+      "title": "Slice onions",
+      "instruction": "Peel the red onions, halve them, and slice thinly into strips.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 4,
+      "title": "Make onion sauce",
+      "instruction": "Heat 2 tablespoons olive oil in a large pan until very hot. Add the sliced onions with 2 teaspoons sugar and 1 teaspoon salt, and brown for 5-6 minutes. Stir in 2 teaspoons flour, then add 500ml water and simmer over medium heat for 3-4 minutes until slightly reduced. Tip: for more flavor, use 200ml red wine and 300ml water instead.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 5,
+      "title": "Pan-fry sausages",
+      "instruction": "Heat 1 tablespoon olive oil in a second large pan over high heat. Fry the beef sausages for about 1 minute per side until they develop a crispy crust. Reduce heat and continue frying for 4-5 minutes per side until cooked through.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Mash the cooked potatoes and parsnips with half of the truffle oil to a creamy consistency. Season with salt, pepper, and additional truffle oil to taste. Season the Brussels sprout and hazelnut mixture with salt to taste. Plate the puree as a base, top with the sausages, Brussels sprouts, and onion sauce, then serve immediately.",
+      "timer_min": 5
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 1012,
+    "protein_g": 40.2,
+    "carbs_g": 73.6,
+    "fat_g": 50.0,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "If desired, you can refine the puree with a bit of milk for extra creaminess.",
+    "For a richer sauce with more depth of flavor, replace 500ml water with 200ml red wine and 300ml water."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

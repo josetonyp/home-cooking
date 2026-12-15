@@ -1,0 +1,135 @@
+{
+  "id": "sweet-tart-dough",
+  "slug": "sweet-tart-dough",
+  "title": "Sweet Tart Dough",
+  "original_title": "Sweet dough (Lemon tart, fruits tarts)",
+  "source_language": "en",
+  "source_file": "EN_OCR_1_N2023-02-27_231946.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A classic sweet pastry dough for making tart shells. This buttery, tender dough works perfectly for lemon tarts, fruit tarts, or any sweet tart application. The dough can be made ahead and refrigerated for up to three days.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 25,
+  "total_time_min": 35,
+  "difficulty": "easy",
+  "category": "dessert",
+  "cuisine": "French",
+  "tags": [
+    "tart",
+    "pastry",
+    "dough",
+    "sweet",
+    "vegetarian"
+  ],
+  "allergens": [
+    "eggs",
+    "dairy",
+    "gluten"
+  ],
+  "image": {
+    "url": "images/recipes/sweet-tart-dough.webp",
+    "thumb_url": "images/recipes/thumbs/sweet-tart-dough.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Mixing bowl",
+    "Mixing tools",
+    "Rolling pin",
+    "Tart molds",
+    "Oven",
+    "Fork"
+  ],
+  "ingredients": [
+    {
+      "name": "all-purpose flour",
+      "quantity": 162.5,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "powdered sugar",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "butter",
+      "quantity": 75.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "egg",
+      "quantity": 0.5,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "water",
+      "quantity": null,
+      "unit": "tbsp",
+      "preparation": "if needed",
+      "aisle": "pantry",
+      "optional": true,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Mix ingredients",
+      "instruction": "Put all the ingredients in a mixing bowl. Add 1–2 tablespoons of water if necessary to bring the dough together.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 2,
+      "title": "Chill the dough",
+      "instruction": "Refrigerate the dough. It can be kept in the refrigerator for up to 3 days.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Roll out the dough",
+      "instruction": "Roll the dough to a thickness of 3 millimeters.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Line the tart molds",
+      "instruction": "Place the rolled dough into greased tart molds (greased with butter and flour).",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Pierce the base",
+      "instruction": "Make small holes in the base of each tart using a fork (this prevents puffing).",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Bake the tart shells",
+      "instruction": "Bake at 210°C. For fruit tarts, bake until golden (about 25–30 minutes). For lemon tarts, bake for 10–15 minutes initially (the tart will bake another 15 minutes with the lemon curd filling).",
+      "timer_min": 27
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Keep the dough cool to prevent it from becoming tough.",
+    "Prick the base with a fork to prevent the dough from puffing up excessively.",
+    "The dough can be prepared ahead and refrigerated for convenience."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

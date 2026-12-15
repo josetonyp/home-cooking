@@ -1,0 +1,197 @@
+{
+  "id": "indian-restaurant-curry-base",
+  "slug": "indian-restaurant-curry-base",
+  "title": "Indian Restaurant Curry Base",
+  "original_title": "indian restaurant curry base",
+  "source_language": "en",
+  "source_file": "English_OCR_1_12023-02-27_232319.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A foundational curry base used in Indian restaurants to create authentic, restaurant-style curries. This versatile aromatic base combines caramelized onions, spices, and tomatoes into a rich, flavorful foundation that can be frozen and used to quickly prepare multiple curry dishes.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 120,
+  "total_time_min": 135,
+  "difficulty": "medium",
+  "category": "side",
+  "cuisine": "Indian",
+  "tags": [
+    "curry base",
+    "vegetarian",
+    "freezer-friendly",
+    "restaurant-style",
+    "spices",
+    "aromatic"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/indian-restaurant-curry-base.webp",
+    "thumb_url": "images/recipes/thumbs/indian-restaurant-curry-base.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Large pot with lid",
+    "Blender or immersion blender",
+    "Kettle"
+  ],
+  "ingredients": [
+    {
+      "name": "onions",
+      "quantity": 2.67,
+      "unit": "pcs",
+      "preparation": "quartered and separated into petals",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.33,
+      "unit": "clove",
+      "preparation": "peeled",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": 0.5,
+      "unit": "tbsp",
+      "preparation": "coarsely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cumin powder",
+      "quantity": 0.5,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "coriander powder",
+      "quantity": 0.5,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "turmeric",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cilantro",
+      "quantity": 4.33,
+      "unit": "pcs",
+      "preparation": "stalks with leaves, roots removed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 0.33,
+      "unit": "cup",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 4.0,
+      "unit": "cup",
+      "preparation": "boiling",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "diced tomatoes",
+      "quantity": 5.0,
+      "unit": "oz",
+      "preparation": "canned",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Boil water",
+      "instruction": "Bring 12 cups of water to a boil (a kettle works well for this).",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare onions",
+      "instruction": "Quarter the onions and then break them apart into petals (roughly two or three petals per quarter).",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Simmer curry base",
+      "instruction": "Combine all ingredients except tomatoes in a large pot, bring to a gentle boil and simmer, loosely covered, for one hour.",
+      "timer_min": 60
+    },
+    {
+      "step_number": 4,
+      "title": "Add tomatoes",
+      "instruction": "Add diced tomatoes, stir and simmer an additional 20 minutes.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 5,
+      "title": "Blend curry base",
+      "instruction": "Let cool slightly. Blend to smooth consistency using a blender or immersion blender. If using a traditional blender, remove the centre cap from the blender lid and cover the hole with a cloth to prevent splashing.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Separate oil",
+      "instruction": "Wipe out the pot and return pureed curry base. Simmer until the oil separates out (this can take an hour or more). Stir the oil back into the base.",
+      "timer_min": 60
+    },
+    {
+      "step_number": 7,
+      "title": "Cool and store",
+      "instruction": "At this point you can portion out the base into 2 cup portions and freeze if desired. Use within a week or freeze in 2 cup portions (one curry's worth).",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 70,
+    "protein_g": null,
+    "carbs_g": null,
+    "fat_g": null,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "If you don't want to wait an hour or more during the oil separation step, you can safely stop after 30 minutes.",
+    "Don't worry if you get a bit of scum on the surface. Just mix it back in.",
+    "This recipe makes enough for 10-12 curries (restaurant size portions).",
+    "Use an immersion blender as an alternative to avoid the mess of using a traditional blender."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

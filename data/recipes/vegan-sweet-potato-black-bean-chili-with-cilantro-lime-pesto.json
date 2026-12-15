@@ -1,0 +1,213 @@
+{
+  "id": "vegan-sweet-potato-black-bean-chili-with-cilantro-lime-pesto",
+  "slug": "vegan-sweet-potato-black-bean-chili-with-cilantro-lime-pesto",
+  "title": "Vegan Sweet Potato Black Bean Chili with Cilantro-Lime Pesto",
+  "original_title": "Veganes Süßkartoffel-Bohnen-Chili dazu Koriander-Limetten-Pesto",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_160108_004.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A fragrant and hearty vegan Mexican chili loaded with sweet potatoes, black beans, and a colorful mix of vegetables, topped with a fresh cilantro-lime pesto made with sunflower seeds. This meal kit-friendly recipe comes with pre-chopped vegetables, making it quick and easy to prepare.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 20,
+  "total_time_min": 35,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Mexican",
+  "tags": [
+    "vegan",
+    "chili",
+    "quick",
+    "one-pot",
+    "black beans",
+    "sweet potato"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/vegan-sweet-potato-black-bean-chili-with-cilantro-lime-pesto.webp",
+    "thumb_url": "images/recipes/thumbs/vegan-sweet-potato-black-bean-chili-with-cilantro-lime-pesto.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot with lid",
+    "Immersion blender",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "sweet potatoes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and cut into ~1cm pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved and roughly diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mexican vegetable mix",
+      "quantity": 800.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mexican spice mix",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "canned diced tomatoes",
+      "quantity": 2.0,
+      "unit": "cans",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cilantro",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "with stems, roughly chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "peeled and quartered",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "limes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "untreated, zested and juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sunflower seeds",
+      "quantity": 25.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "black beans (canned)",
+      "quantity": 2.0,
+      "unit": "cans",
+      "preparation": "drained",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cut vegetables",
+      "instruction": "Peel the sweet potatoes and cut into approximately 1cm pieces. Peel the onions, halve them, and roughly dice.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Start the chili",
+      "instruction": "In a large pot with 2 tablespoons vegetable oil and 1 pinch of salt over medium-high heat, sauté the sweet potatoes and onions for approximately 3 minutes. Add the vegetable mix and sauté for approximately 3 minutes. Stir in 2 tablespoons of the spice mix and heat for approximately 1 minute.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Simmer the chili",
+      "instruction": "Add the diced tomatoes and 600ml water. Season with 1-2 teaspoons salt, 1 teaspoon sugar, and 1 strong pinch of pepper. Bring to a boil and simmer covered over medium heat for approximately 10 minutes.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare the pesto",
+      "instruction": "Roughly chop the cilantro with stems. Peel the garlic and quarter it. Zest the limes, then halve them and squeeze out the juice.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Puree the pesto",
+      "instruction": "In a tall container, roughly puree 2 tablespoons sunflower seeds, the cilantro, garlic, 1 tablespoon lime zest, and 2 tablespoons lime juice with an immersion blender. Add 2 tablespoons vegetable oil and 1/2 teaspoon salt and blend to a thick pesto consistency.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Finish the chili",
+      "instruction": "Once the sweet potatoes are tender, drain the black beans and add with 1 teaspoon lime juice into the pot and warm for 2-3 minutes. Season the chili with salt and pepper to taste. Divide onto plates and drizzle with the pesto. Garnish with the remaining lime zest and serve.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 606,
+    "protein_g": 21.7,
+    "carbs_g": 71.5,
+    "fat_g": 22.0,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [],
+  "needs_review": false,
+  "review_notes": ""
+}

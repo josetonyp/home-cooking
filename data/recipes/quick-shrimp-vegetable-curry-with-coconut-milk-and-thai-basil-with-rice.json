@@ -1,0 +1,211 @@
+{
+  "id": "quick-shrimp-vegetable-curry-with-coconut-milk-and-thai-basil-with-rice",
+  "slug": "quick-shrimp-vegetable-curry-with-coconut-milk-and-thai-basil-with-rice",
+  "title": "Quick Shrimp Vegetable Curry with Coconut Milk and Thai Basil, with Rice",
+  "original_title": "Schnelles Garnelen-Gemüse-Curry mit Kokosmilch und Thai-Basilikum, dazu Reis",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_160249.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A quick and aromatic Thai-inspired curry featuring tender leek, fresh tomatoes, zesty ginger, and fragrant Thai basil. Succulent shrimp adds extra protein, while red curry paste and coconut milk create a creamy, warming sauce. This family-friendly dish comes together in about 25 minutes.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 15,
+  "total_time_min": 25,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Asian",
+  "tags": [
+    "shrimp",
+    "curry",
+    "rice",
+    "coconut",
+    "thai basil",
+    "asian"
+  ],
+  "allergens": [
+    "shellfish"
+  ],
+  "image": {
+    "url": "images/recipes/quick-shrimp-vegetable-curry-with-coconut-milk-and-thai-basil-with-rice.webp",
+    "thumb_url": "images/recipes/thumbs/quick-shrimp-vegetable-curry-with-coconut-milk-and-thai-basil-with-rice.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large pan",
+    "Measuring cup",
+    "Grater",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "leek",
+      "quantity": 2.0,
+      "unit": "stalks",
+      "preparation": "halved lengthwise and cut into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "peeled and finely minced or grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": 1.0,
+      "unit": "piece",
+      "preparation": "peeled and finely minced or grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sushi rice",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "rinsed until water runs clear",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "thai basil",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "leaves stripped from stems and roughly chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red curry paste",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut milk",
+      "quantity": 400.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "shrimp",
+      "quantity": 2.0,
+      "unit": "package",
+      "preparation": "rinsed and drained",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare ingredients and boil water",
+      "instruction": "Bring 600 ml of lightly salted water to a boil in a medium pot with a lid. Halve the leek lengthwise and cut into thin strips. Peel the garlic and ginger and finely mince or grate them.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cook rice",
+      "instruction": "Rinse the rice in a sieve with cold water until the water runs clear. When the water comes to a boil, add the rice, cover, and cook at the lowest heat for 10-12 minutes until the water is absorbed and the rice is tender. Let it rest off heat for about 5 minutes.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 3,
+      "title": "Sauté leek and aromatics",
+      "instruction": "In a large pan, heat 1 tablespoon of vegetable oil and sauté the leek, garlic, and ginger with a pinch of salt for 3-4 minutes, stirring occasionally. Strip the Thai basil leaves from the stems and roughly chop them. Dice the tomatoes.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 4,
+      "title": "Build the curry",
+      "instruction": "Stir one-third of the curry paste into the leek mixture and fry for about 1 minute. Tip: If you prefer a spicier curry, use more paste. Add the coconut milk, diced tomatoes, and 1 teaspoon sugar. Bring to a boil and simmer for about 1 minute.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 5,
+      "title": "Add shrimp and finish cooking",
+      "instruction": "Rinse the shrimp in a sieve with cold water, drain briefly, then add to the pan. Cook for 3-4 minutes until the shrimp turn pink.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Plate the shrimp vegetable curry with rice and garnish with the chopped Thai basil before serving.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 574,
+    "protein_g": 22.8,
+    "carbs_g": 72.8,
+    "fat_g": 20.9,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "If you prefer a spicier curry, use more red curry paste.",
+    "Ensure all vegetables are thoroughly washed before preparation, especially leafy greens."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

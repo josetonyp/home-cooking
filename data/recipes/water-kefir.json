@@ -1,0 +1,148 @@
+{
+  "id": "water-kefir",
+  "slug": "water-kefir",
+  "title": "Water Kefir",
+  "original_title": "Wasserkefir Anleitung",
+  "source_language": "de",
+  "source_file": "German_ocr_2023-02-27_232133.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Water kefir is a fermented probiotic beverage made by culturing water kefir grains in sugar water with dried fruits and lemon. The fermentation process takes 1-3 days, converting sugar into beneficial compounds and creating a naturally carbonated drink with a taste that evolves from bitter-lemon to wine-like to sour depending on fermentation duration.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 0,
+  "total_time_min": 1440,
+  "difficulty": "easy",
+  "category": "ferments",
+  "cuisine": "European",
+  "tags": [
+    "fermented",
+    "beverage",
+    "probiotic",
+    "vegan",
+    "vegetarian",
+    "dairy-free",
+    "carbonated"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/water-kefir.webp",
+    "thumb_url": "images/recipes/thumbs/water-kefir.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Fermentation vessel with at least 1 liter capacity",
+    "Glass or plastic bottle",
+    "Plastic sieve",
+    "Plastic funnel",
+    "Plastic spoon"
+  ],
+  "ingredients": [
+    {
+      "name": "water",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "preparation": "room temperature",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water kefir culture",
+      "quantity": 30.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sugar",
+      "quantity": 80.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "dried fruits",
+      "quantity": 30.0,
+      "unit": "g",
+      "preparation": "unsulfured such as raisins, goji berries, or dates",
+      "aisle": "pantry",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced, organic untreated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare sugar water",
+      "instruction": "Fill your fermentation vessel with 1 liter of room-temperature water (tap, still, or mineral water). Stir in 80g sugar. Use cane sugar, whole cane sugar with molasses, or white sugar; molasses promotes culture growth. Do not use honey.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Add kefir culture",
+      "instruction": "Add 30g (approximately 2-3 tablespoons) of water kefir culture to the sugar water without the protective transport liquid. This amount is sufficient to ferment 1 liter.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Add dried fruits and lemon",
+      "instruction": "Add the dried fruits and lemon slices. Dried fruits provide nitrogen needed for fermentation and add flavor. Use only unsulfured dried fruits.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Close vessel for fermentation",
+      "instruction": "Close the vessel allowing carbonation to escape. For screw-top jars, tighten the lid only loosely. For other jars, secure plastic wrap with a rubber band. This prevents contamination.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Ferment at warm temperature",
+      "instruction": "Place at a warm location, ideally around 24°C. Fermentation begins immediately as the mixture reaches room temperature. The crystals will rise and fall from carbonation. Sunlight accelerates fermentation.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Strain and bottle",
+      "instruction": "After 1-3 days, the drink is ready. Fermentation duration affects taste: day 1 resembles bitter lemon, day 2 resembles new wine, longer fermentation produces bitter-sour flavor. Strain through a sieve into a glass or bottle, removing fruits and lemon slices.",
+      "timer_min": 1440
+    },
+    {
+      "step_number": 7,
+      "title": "Rinse the crystals",
+      "instruction": "Rinse the water kefir crystals remaining in the sieve with cool to lukewarm water. Rinse after each batch. Crystals multiply over time; excess can be composted or shared.",
+      "timer_min": null
+    },
+    {
+      "step_number": 8,
+      "title": "Clean the vessel",
+      "instruction": "Thoroughly clean the fermentation vessel with dish soap and rinse well with hot water. Ensure no chemical residues remain. You can now begin another batch.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Cleanliness and hygiene are essential for successful fermentation.",
+    "Never allow culture contact with metal; use only plastic sieves and spoons.",
+    "Avoid storing near mold sources like potted plants with damp soil.",
+    "If the ferment smells musty or moldy, discard and start fresh.",
+    "For travel, store crystals in a refrigerator or cold cellar. After return, discard the liquid and start a new batch; crystals may need 2-3 batches to resume normal function.",
+    "Optionally squeeze fresh lemon into the finished drink before serving.",
+    "When storing in a sealed bottle, allow carbonation to escape."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

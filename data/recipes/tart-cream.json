@@ -1,0 +1,124 @@
+{
+  "id": "tart-cream",
+  "slug": "tart-cream",
+  "title": "Tart Cream",
+  "original_title": "Tarts Cream",
+  "source_language": "en",
+  "source_file": "EN_OCR_1_N2023-02-27_231946.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A rich pastry cream filling for tart shells. This smooth, custard-like cream is thickened with flour and flavored subtly to let fresh fruits shine. Perfect for assembling elegant fruit tarts that can be refrigerated for up to two days.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 10,
+  "total_time_min": 80,
+  "difficulty": "medium",
+  "category": "sauce",
+  "cuisine": "French",
+  "tags": [
+    "pastry cream",
+    "filling",
+    "tart",
+    "custard",
+    "vegetarian"
+  ],
+  "allergens": [
+    "eggs",
+    "dairy",
+    "gluten"
+  ],
+  "image": {
+    "url": "images/recipes/tart-cream.webp",
+    "thumb_url": "images/recipes/thumbs/tart-cream.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Saucepan",
+    "Bowl",
+    "Whisk",
+    "Mixing spoon"
+  ],
+  "ingredients": [
+    {
+      "name": "milk",
+      "quantity": 330.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "egg yolks",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sugar",
+      "quantity": 60.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "all-purpose flour",
+      "quantity": 33.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Whisk egg yolks and sugar",
+      "instruction": "In a bowl, mix the egg yolks and sugar together, whisking continuously until the mixture turns white and pale.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 2,
+      "title": "Add flour",
+      "instruction": "Add the flour to the egg and sugar mixture and mix until well combined.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Temper the mixture",
+      "instruction": "Slowly add the milk to the egg mixture while stirring continuously to prevent flour lumps from forming.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Cook the cream",
+      "instruction": "Pour the mixture into a saucepan and warm over medium heat until it reaches a boil, stirring continuously.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 5,
+      "title": "Cool and chill",
+      "instruction": "Remove from heat and cool completely. Refrigerate for at least 1 hour before using. The cream can be kept refrigerated for up to 2 days.",
+      "timer_min": 60
+    },
+    {
+      "step_number": 6,
+      "title": "Fill and assemble tarts",
+      "instruction": "Fill the cooled tart shells with the cream and top with nicely sliced fresh fruits (strawberries, raspberries, mangoes, black currants, fresh or roasted pineapple).",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Stir constantly while cooking to ensure a smooth texture and prevent lumps.",
+    "The cream must be completely cool before filling the tarts to prevent sogginess.",
+    "Fresh, colorful fruits provide both flavor and visual appeal."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,255 @@
+{
+  "id": "vegan-tofu-quinoa-bowl-with-fruity-red-cabbage-pineapple-salad",
+  "slug": "vegan-tofu-quinoa-bowl-with-fruity-red-cabbage-pineapple-salad",
+  "title": "Vegan Tofu-Quinoa Bowl with Fruity Red Cabbage-Pineapple Salad",
+  "original_title": "Vegane Tofu-Quinoa-Bowl mit fruchtigem Rotkohl-Ananas-Salat",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_153249.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A colorful and varied bowl packed with healthy vegetables, nutritious tofu, and nutty quinoa. This power dinner bursts with Asian-inspired flavors from fruity pineapple, crisp red cabbage, carrots, sriracha, soy sauce, roasted sesame oil, and fresh cilantro.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 15,
+  "total_time_min": 30,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Asian",
+  "tags": [
+    "vegan",
+    "tofu",
+    "quinoa",
+    "bowl",
+    "pineapple",
+    "red cabbage",
+    "quick",
+    "colorful"
+  ],
+  "allergens": [
+    "gluten",
+    "soy",
+    "mustard",
+    "sesame",
+    "sulfites"
+  ],
+  "image": {
+    "url": "images/recipes/vegan-tofu-quinoa-bowl-with-fruity-red-cabbage-pineapple-salad.webp",
+    "thumb_url": "images/recipes/thumbs/vegan-tofu-quinoa-bowl-with-fruity-red-cabbage-pineapple-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large skillet",
+    "Measuring cup",
+    "Box grater",
+    "Lemon juicer",
+    "Sieve or strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "quinoa",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red cabbage",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "pre-cut",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "coarsely grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "spring onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cilantro",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon, untreated",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "zested and juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pineapple, canned",
+      "quantity": 1.0,
+      "unit": "can",
+      "preparation": "drained, juice reserved",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegan mayonnaise",
+      "quantity": 40.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sriracha sauce",
+      "quantity": 20.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tofu",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "cut into bite-sized cubes",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sesame seeds",
+      "quantity": 8.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sesame oil, roasted",
+      "quantity": 15.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook quinoa",
+      "instruction": "Bring 650ml lightly salted water to a boil in a medium pot. Rinse quinoa in a fine-mesh sieve with warm water, then add to boiling water. Cook covered at low to medium heat for 10–12 minutes. Remove from heat, stir in a pinch of pepper, and keep covered until serving.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare red cabbage",
+      "instruction": "Mix red cabbage in a bowl with 2–3 pinches of salt. Knead well by hand with kitchen gloves, as the cabbage will stain.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare ingredients",
+      "instruction": "Peel and coarsely grate carrots. Slice spring onions into thin rings. Finely chop cilantro with stems. Zest the lemon, then halve and juice it. Drain pineapple in a sieve, reserving the juice. Cut pineapple into small pieces if needed.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Make salad",
+      "instruction": "Mix carrots, half of the spring onions, half of the cilantro, and pineapple in a bowl. Carefully fold in mayo, half of the sriracha sauce (or more to taste), 2–3 teaspoons lemon juice, and 1 teaspoon lemon zest. Season with salt and pepper. Tip: add pineapple juice for a sweeter salad if desired.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Fry tofu",
+      "instruction": "Cut tofu into bite-sized cubes. Heat 2 tablespoons vegetable oil in a large skillet over medium heat. Pan-fry tofu on all sides for about 5 minutes until crispy. Mix soy sauce, 2 teaspoons sugar, and sesame seeds together. Remove pan from heat, deglaze tofu with the sauce mixture, and stir well.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Season red cabbage to taste with remaining lemon zest, lemon juice, salt, and pepper. Fluff quinoa with a fork and divide among bowls. Top with red cabbage, salad, and tofu. Garnish with remaining cilantro, remaining spring onions, any remaining sriracha sauce, and roasted sesame oil. Serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 726,
+    "protein_g": 27.9,
+    "carbs_g": 73.3,
+    "fat_g": 32.8,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wear kitchen gloves when handling red cabbage to avoid staining hands",
+    "Add pineapple juice to the salad for a sweeter version",
+    "All components can be prepared ahead; assemble just before serving for maximum freshness"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

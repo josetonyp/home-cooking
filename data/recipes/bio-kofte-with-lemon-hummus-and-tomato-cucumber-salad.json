@@ -1,0 +1,222 @@
+{
+  "id": "bio-kofte-with-lemon-hummus-and-tomato-cucumber-salad",
+  "slug": "bio-kofte-with-lemon-hummus-and-tomato-cucumber-salad",
+  "title": "Bio Köfte with Lemon Hummus and Tomato-Cucumber Salad",
+  "original_title": "Bio-Köfte mit Zitronen-Hummus und Tomaten-Gurken-Salat mit Petersilie",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094945_001.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Juicy organic beef köfte meatballs paired with creamy lemon hummus made from chickpeas and tahini. Fresh tomato-cucumber salad with parsley provides a bright, cooling contrast. A low-carb, Mediterranean-inspired meal featuring North African spices.",
+  "servings": 4,
+  "prep_time_min": 25,
+  "cook_time_min": 10,
+  "total_time_min": 35,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Turkish",
+  "tags": [
+    "beef",
+    "meatballs",
+    "hummus",
+    "low-carb",
+    "quick",
+    "mediterranean"
+  ],
+  "allergens": [
+    "eggs",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/bio-kofte-with-lemon-hummus-and-tomato-cucumber-salad.webp",
+    "thumb_url": "images/recipes/thumbs/bio-kofte-with-lemon-hummus-and-tomato-cucumber-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large frying pan",
+    "Immersion blender with tall container",
+    "Sieve",
+    "Microplane or grater",
+    "Citrus press"
+  ],
+  "ingredients": [
+    {
+      "name": "chickpeas, canned organic",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "drained",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon, untreated",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tahini",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "north african spice mix",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "parsley",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ground beef, organic",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cucumbers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggs",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 90.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Drain chickpeas and prepare lemon",
+      "instruction": "Drain the canned chickpeas through a sieve, reserving the liquid. Zest the lemon, then halve and juice it.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare hummus",
+      "instruction": "Place the drained chickpeas in a tall container with the tahini, 120 ml reserved chickpea water, and 2 tablespoons olive oil. Blend with an immersion blender until smooth. Season with half the lemon juice, 1 teaspoon lemon zest, 1-2 teaspoons of the spice mix, and salt and pepper to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare vegetables",
+      "instruction": "Peel the red onion, halve it, and finely dice one half; finely slice the other half. Peel the garlic and mince finely (or press through a garlic press). Finely chop the parsley including stems.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Form köfte meatballs",
+      "instruction": "Mix the ground beef with the diced onion, minced garlic, remaining spice mix to taste, and 1 egg. Season with salt and pepper to taste. Form the mixture into about 16 equal-sized balls, flatten slightly, and shape into oval meatballs.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Fry the köfte",
+      "instruction": "Heat 2 tablespoons olive oil in a large pan over medium heat. Fry the köfte for 2-3 minutes on each side until golden brown and cooked through.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 6,
+      "title": "Prepare salad and serve",
+      "instruction": "Dice the tomatoes and cucumbers. Combine with the parsley, sliced onion, and 2 tablespoons olive oil. Season with the remaining lemon zest, remaining lemon juice, salt, and pepper to taste. Plate the köfte with hummus and salad.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 843,
+    "protein_g": 38,
+    "carbs_g": 49,
+    "fat_g": 54.9,
+    "fiber_g": 13.5,
+    "salt_g": 1.5
+  },
+  "tips": [
+    "Wash produce thoroughly before use, especially the lemon for zesting",
+    "Meatballs can be formed ahead and refrigerated until ready to cook",
+    "Ensure köfte are roughly the same size for even cooking"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

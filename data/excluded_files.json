@@ -10,6 +10,31 @@
       "source_file": "GreeSeeds_Manual_de_germinados.pdf",
       "reason": "non_food",
       "notes": "Sprouting / germination manual, not a recipe set."
+    },
+    {
+      "source_file": "EN_OCR_1_N2023-02-27_232512.pdf",
+      "reason": "unreadable",
+      "notes": "OCR corruption: source text is severely degraded and contains no legible recipe content, ingredients, or instructions. No coherent language structure detected."
+    },
+    {
+      "source_file": "EN_OCR_1_N2023-02-27_232541.pdf",
+      "reason": "unreadable",
+      "notes": "Source text is severely corrupted or degraded OCR output. No coherent recipe content, ingredients, or instructions are legible."
+    },
+    {
+      "source_file": "EN_OCR_1_N2023-02-27_232620.pdf",
+      "reason": "unreadable",
+      "notes": "OCR corruption or severe image degradation — text is garbled beyond recovery, no discernible recipe content present"
+    },
+    {
+      "source_file": "EN_OCR_1_N2023-02-27_232707.pdf",
+      "reason": "unreadable",
+      "notes": "OCR failure: source text is severely corrupted with incomprehensible character sequences, garbled formatting, and no discernible recipe content. Document appears to be a heavily damaged scan or image with failed optical character recognition."
+    },
+    {
+      "source_file": "English_OCR_1_12023-02-27_232727.pdf",
+      "reason": "unreadable",
+      "notes": "OCR failed: source text is severely corrupted with unintelligible character sequences, no legible recipe content detected"
     }
   ]
 }

@@ -1,0 +1,216 @@
+{
+  "id": "rice-bowl-with-apple-and-egg-with-sea-lettuce-and-guacamole",
+  "slug": "rice-bowl-with-apple-and-egg-with-sea-lettuce-and-guacamole",
+  "title": "Rice Bowl with Apple and Egg with Sea Lettuce and Guacamole",
+  "original_title": "Reis-Bowl mit Apfel und Ei mit Queller und Guacamole",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_095028_003.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A light, nutrient-balanced rice bowl from Marley Spoon featuring express natural rice topped with soft or hard-boiled eggs, fresh vegetables including thinly peeled cucumber and sliced radishes, diced apple, creamy guacamole, and sea lettuce dressed with roasted sesame oil. This fresh Asian-inspired dish comes together quickly with simple assembly and can be customized to your preference for egg doneness.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 15,
+  "total_time_min": 30,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Asian",
+  "tags": [
+    "rice",
+    "egg",
+    "quick",
+    "healthy",
+    "vegetarian",
+    "cucumber",
+    "apple",
+    "sesame"
+  ],
+  "allergens": [
+    "eggs",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/rice-bowl-with-apple-and-egg-with-sea-lettuce-and-guacamole.webp",
+    "thumb_url": "images/recipes/thumbs/rice-bowl-with-apple-and-egg-with-sea-lettuce-and-guacamole.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Small pot",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Citrus press",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "express natural rice",
+      "quantity": 600.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cucumber",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut into thin strips with vegetable peeler, core removed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "egg",
+      "quantity": 8.0,
+      "unit": "pcs",
+      "preparation": "soft or hard boiled",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "radish",
+      "quantity": 2.0,
+      "unit": "bunch",
+      "preparation": "sliced thinly",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "scallion",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "cut into rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "apple",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "halved, cored, diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lime",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved and squeezed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sea lettuce",
+      "quantity": 120.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sesame oil, roasted",
+      "quantity": null,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "guacamole",
+      "quantity": 4.0,
+      "unit": "cup",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sesame seed",
+      "quantity": 4.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare cucumber",
+      "instruction": "In a medium pot, bring 600ml lightly salted water to a boil. Using a vegetable peeler, cut the cucumber into long thin strips, avoiding the core. Toss the cucumber strips with 1/2 tsp salt and set aside.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 2,
+      "title": "Cook rice",
+      "instruction": "Add the rice to the boiling water, cover, and cook on the lowest heat for 8-10 minutes until the water is absorbed and rice is tender. Let it rest for about 5 minutes off the heat.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 3,
+      "title": "Cook eggs",
+      "instruction": "In a separate small pot, bring water to a boil. Carefully add the eggs and cook on medium heat for 4-5 minutes for runny yolks or 7-8 minutes for firm yolks. Transfer to an ice bath to cool.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare other ingredients",
+      "instruction": "Slice the radishes thinly. Cut the scallions into fine rings. Halve the apples, remove the cores, and dice into small pieces. Halve the lime and squeeze the juice. Using a sieve, drain as much liquid as possible from the cucumber, then toss with 1 tablespoon of lime juice. Mix the sea lettuce with the sesame oil.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 5,
+      "title": "Season guacamole",
+      "instruction": "Season the guacamole to taste with the remaining lime juice, salt, and pepper.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Assemble and serve",
+      "instruction": "Peel and halve the cooled eggs. Distribute the rice onto deep bowls or plates. Arrange the radishes, guacamole, cucumber, apple pieces, sea lettuce, and eggs on top. Garnish with the scallions and sesame seeds, then serve.",
+      "timer_min": 5
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 567,
+    "protein_g": 16.6,
+    "carbs_g": 76.0,
+    "fat_g": 22.6,
+    "fiber_g": 8.0,
+    "salt_g": 1.5
+  },
+  "tips": [
+    "You can prepare your ingredients while the rice and eggs are cooking to save time.",
+    "Choose soft eggs (4-5 minutes) for a runny yolk or firm eggs (7-8 minutes) for a solid yolk based on your preference.",
+    "Drain the cucumber well using the sieve before serving to avoid excess liquid in the bowl."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

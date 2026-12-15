@@ -1,0 +1,125 @@
+{
+  "id": "floating-island",
+  "slug": "floating-island",
+  "title": "Floating Island",
+  "original_title": "Floating island",
+  "source_language": "en",
+  "source_file": "EN_OCR_1_N2023-02-27_231946.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A classic French dessert featuring a delicate meringue floating on top of a silky custard cream. The meringue is drizzled with hot caramel for a beautiful contrast of flavors and textures. This elegant dish is perfect for special occasions and can be prepared ahead.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 20,
+  "total_time_min": 100,
+  "difficulty": "medium",
+  "category": "dessert",
+  "cuisine": "French",
+  "tags": [
+    "floating island",
+    "meringue",
+    "custard",
+    "caramel",
+    "elegant",
+    "vegetarian"
+  ],
+  "allergens": [
+    "eggs",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/floating-island.webp",
+    "thumb_url": "images/recipes/thumbs/floating-island.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Saucepan",
+    "Bowl",
+    "Whisk",
+    "Mixing spoon"
+  ],
+  "ingredients": [
+    {
+      "name": "milk",
+      "quantity": 660.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "egg yolks",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sugar",
+      "quantity": 160.0,
+      "unit": "g",
+      "preparation": "40g for custard, 40g for caramel",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "egg whites",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare custard cream base",
+      "instruction": "In a bowl, mix the egg yolks with 40 grams of sugar. Warm the milk to approximately 80°C. Add the warm milk to the egg mixture and stir well.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 2,
+      "title": "Cook the custard",
+      "instruction": "Warm the mixture in a saucepan (without boiling) until it reaches approximately 80°C and becomes creamy. Stir continuously.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare the meringue",
+      "instruction": "In a clean bowl, beat the egg whites until stiff peaks form (the mixture should be firm and glossy).",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Assemble the dessert",
+      "instruction": "Pour the warm custard cream into serving bowls. Carefully place a dollop of meringue on top of the warm cream (the cream will gently cook the meringue).",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare caramel",
+      "instruction": "Heat the remaining 40 grams of sugar in a saucepan until it turns golden and becomes liquid caramel. Drizzle the hot caramel over the meringue.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Chill and serve",
+      "instruction": "Serve the floating island very cold. It can be prepared ahead and kept refrigerated for up to 2 days.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Heat the milk to around 80°C before adding to the eggs to avoid scrambling.",
+    "Do not let the custard cream boil; keep it gentle for a silky texture.",
+    "Make sure the meringue is very stiff before placing it on the warm cream.",
+    "The warm custard will gently cook the meringue, giving it a slight firmness."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,217 @@
+{
+  "id": "spicy-kimchi-fried-rice-with-egg",
+  "slug": "spicy-kimchi-fried-rice-with-egg",
+  "title": "Spicy Kimchi Fried Rice with Egg",
+  "original_title": "Würzige Reispfanne mit Kimchi und Ei",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_160249_001.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A quick Korean-style rice bowl featuring fermented kimchi and a sunny-side-up egg. Shredded carrots and zucchini are sautéed in a savory teriyaki-soy base, served over basmati rice and finished with roasted peanuts and fresh scallions.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 20,
+  "total_time_min": 30,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Korean",
+  "tags": [
+    "kimchi",
+    "rice",
+    "egg",
+    "quick",
+    "asian",
+    "korean",
+    "spicy",
+    "teriyaki"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "nuts",
+    "soy"
+  ],
+  "image": {
+    "url": "images/recipes/spicy-kimchi-fried-rice-with-egg.webp",
+    "thumb_url": "images/recipes/thumbs/spicy-kimchi-fried-rice-with-egg.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "2 large frying pans",
+    "Measuring cup",
+    "Box grater",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "basmati rice",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "kimchi",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "coarsely chopped",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "scallions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "diagonally sliced into thin rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 3.0,
+      "unit": "clove",
+      "preparation": "thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "carrot",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "finely shredded",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "zucchini",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "finely shredded",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "egg",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "fried",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "teriyaki sauce",
+      "quantity": 100.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "peanuts, roasted and salted",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook rice",
+      "instruction": "Bring 600ml lightly salted water to boil in a medium pot. Rinse rice in a sieve with cold water until the water runs clear. Add the rice once the water is boiling, cover, and cook on the lowest heat for 10-12 minutes until the water is absorbed and the rice is cooked. Let rest for about 5 minutes without applying heat.",
+      "timer_min": 17
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare kimchi",
+      "instruction": "Roughly chop the kimchi. Diagonally slice the scallions into thin rings. Peel the garlic and slice it thinly.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Grate vegetables",
+      "instruction": "Peel the carrots if needed and finely shred them with a box grater. Finely shred the zucchini as well.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Fry eggs",
+      "instruction": "Heat 2 tablespoons of vegetable oil in a large pan over medium heat. Slide the eggs into the hot oil and fry for 4-5 minutes until the yolks are set but still slightly liquid. Season with a pinch of pepper to taste.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Fry vegetables",
+      "instruction": "Heat 4 tablespoons of vegetable oil in a second large pan over high heat. Fry the shredded carrots and zucchini for about 2 minutes. Stir in the sliced garlic and teriyaki sauce, bring everything to a boil once, then remove the pan from the heat.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 6,
+      "title": "Assemble and serve",
+      "instruction": "Add the cooked rice and chopped kimchi to the pan with the vegetables. Mix everything well. Season to taste with soy sauce, salt, and pepper. Distribute the rice mixture onto plates and top each with 1 fried egg. Garnish with the sliced scallions and roasted peanuts as desired and serve.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 740,
+    "protein_g": 21.9,
+    "carbs_g": 84.4,
+    "fat_g": 33.5,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wash all vegetables thoroughly before preparing, especially leafy greens.",
+    "The average Korean consumes about 25 kg of kimchi per year.",
+    "For runnier yolks, reduce the frying time of the eggs."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

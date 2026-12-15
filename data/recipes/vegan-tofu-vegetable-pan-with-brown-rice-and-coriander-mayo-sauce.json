@@ -1,0 +1,244 @@
+{
+  "id": "vegan-tofu-vegetable-pan-with-brown-rice-and-coriander-mayo-sauce",
+  "slug": "vegan-tofu-vegetable-pan-with-brown-rice-and-coriander-mayo-sauce",
+  "title": "Vegan Tofu-Vegetable Pan with Brown Rice and Coriander-Mayo Sauce",
+  "original_title": "Vegane Tofu-Gemüse-Pfanne mit Naturreis und Koriander-Mayo-Sauce",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_160249_004.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A vibrant vegan stir-fry of crispy tofu and colorful vegetables like peppers, mushrooms, and tomatoes in a savory cumin-soy sauce. Served with fluffy brown rice and finished with a fresh coriander and chili-infused vegan mayonnaise.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 20,
+  "total_time_min": 35,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "vegan",
+    "tofu",
+    "stir-fry",
+    "rice",
+    "vegetables",
+    "quick",
+    "coriander",
+    "chili"
+  ],
+  "allergens": [
+    "soy",
+    "gluten",
+    "mustard",
+    "sulfites"
+  ],
+  "image": {
+    "url": "images/recipes/vegan-tofu-vegetable-pan-with-brown-rice-and-coriander-mayo-sauce.webp",
+    "thumb_url": "images/recipes/thumbs/vegan-tofu-vegetable-pan-with-brown-rice-and-coriander-mayo-sauce.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "2 large pans",
+    "Immersion blender with tall container",
+    "Measuring cup",
+    "Strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "peeled, halved, and thinly sliced into strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yellow bell peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered, seeded, and cut into 2cm pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "brown mushrooms",
+      "quantity": 250.0,
+      "unit": "g",
+      "preparation": "quartered",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "brown rice (express)",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tofu cubes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "each cut into 6 wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coriander",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "leaves and stems separated, coarsely chopped",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "green chili pepper",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "thinly sliced into rings, optionally seeded for less heat",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ground cumin",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegan mayonnaise",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "plant oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables",
+      "instruction": "Peel garlic and finely dice. Peel onion, halve, and slice thinly into strips. Quarter bell peppers, remove seeds, and cut into 2cm pieces. Quarter the mushrooms.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cook rice",
+      "instruction": "In a medium pot, bring lightly salted water to a boil. Add rice and cook over medium heat for 8-10 minutes until tender. Drain in a strainer and let drip dry.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Fry vegetables and tofu",
+      "instruction": "Heat 1 tablespoon plant oil in each of two large pans over high heat. Add onions, peppers, and mushrooms to both pans and fry for 4-6 minutes until lightly browned. Add tofu to each pan, season with a pinch of salt, and fry together over medium heat for 4-5 minutes.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare tomatoes and herbs",
+      "instruction": "Cut each tomato into 6 wedges. Chop coriander leaves and stems separately and coarsely. Slice green chili pepper thinly into rings. Tip: Remove seeds for less heat by cutting the ends and rubbing between hands until seeds fall out.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Simmer",
+      "instruction": "Set aside 3 tomato wedges. Add remaining tomato wedges to the pans and cook for about 3 minutes. Add half of the cumin and garlic, and fry for 30 seconds to 1 minute. Stir in soy sauce and 60ml water, then simmer over low heat for about 5 minutes.",
+      "timer_min": 9
+    },
+    {
+      "step_number": 6,
+      "title": "Make sauce and serve",
+      "instruction": "Blend half of the chili pepper (or more to taste) with vegan mayonnaise, coriander stems, half of the coriander leaves, the 3 reserved tomato wedges, 1/2 teaspoon each of salt and pepper, and a pinch of sugar until smooth. Arrange the tofu-vegetable pan over rice, drizzle with sauce, and garnish with remaining coriander.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 623,
+    "protein_g": 20.2,
+    "carbs_g": 87.0,
+    "fat_g": 20.9,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Remove chili pepper seeds for a milder flavor.",
+    "Wash vegetables thoroughly before preparation.",
+    "Express rice cooks faster than regular brown rice."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

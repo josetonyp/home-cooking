@@ -1,0 +1,242 @@
+{
+  "id": "iranian-lentil-spinach-stew-with-fresh-herbs-and-basmati-rice",
+  "slug": "iranian-lentil-spinach-stew-with-fresh-herbs-and-basmati-rice",
+  "title": "Iranian Lentil-Spinach Stew with Fresh Herbs and Basmati Rice",
+  "original_title": "Iranischer Linsen-Spinat-Eintopf mit frischen Kräutern und Basmatireis",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_160249_003.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A dish for explorers featuring green lentils and spinach simmered with aromatic spices and fresh herbs, served over fluffy basmati rice. Topped with a mint and spring onion garnish and finished with sweet onion marmalade, this Iranian-inspired stew brings vibrant flavors and a beautiful balance of textures.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 30,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "soup",
+  "cuisine": "Iranian",
+  "tags": [
+    "lentils",
+    "spinach",
+    "rice",
+    "vegetarian",
+    "fresh herbs",
+    "stew",
+    "quick"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/iranian-lentil-spinach-stew-with-fresh-herbs-and-basmati-rice.webp",
+    "thumb_url": "images/recipes/thumbs/iranian-lentil-spinach-stew-with-fresh-herbs-and-basmati-rice.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot with lid",
+    "Medium pot with lid",
+    "Small pan",
+    "Immersion blender",
+    "Kettle",
+    "Measuring cup",
+    "Citrus press",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "1 halved for juice, 1 cut into wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "leek",
+      "quantity": 2.0,
+      "unit": "stalk",
+      "preparation": "quartered lengthwise and sliced into 1cm strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "basmati rice",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "rinsed",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "turmeric",
+      "quantity": null,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "green lentils",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth seasoning",
+      "quantity": 2,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coriander",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "roughly chopped with stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "dill",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "roughly chopped with stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mint",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "leaves picked from stems and roughly chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "spinach",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "leaf spinach",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "spring onion",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced into thin rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion marmalade",
+      "quantity": 2,
+      "unit": "packet",
+      "preparation": "diluted with water",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 7.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Bring 1.5L water to boil in a kettle. Peel and finely dice the garlic. Halve one lemon and juice it, then cut the other lemon into wedges. Cut the leeks in half lengthwise and slice them into approximately 1cm wide strips.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Start the stew",
+      "instruction": "Sauté the leek in a large pot with 1 tbsp olive oil and 2 pinches of salt over medium heat for 2-3 minutes. Add the garlic and turmeric and cook for about 1 minute. Stir in the lentils, broth seasoning, and 1.5L of boiling water. Cover and simmer for approximately 15 minutes. Meanwhile, boil 600ml of water in the kettle.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 3,
+      "title": "Cook the rice",
+      "instruction": "Rinse the basmati rice in a sieve under cold running water until the water runs clear. Transfer to a medium pot with the 600ml of boiling water and stir in 1 generous pinch of salt. Cover and cook over the lowest heat for 10-12 minutes until the water is absorbed and rice is tender. Let rest off heat for about 5 minutes without removing the lid.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 4,
+      "title": "Finish the stew",
+      "instruction": "Roughly chop the coriander and dill with their stems. After approximately 15 minutes of cooking, stir the spinach into the stew. Cover and cook for 5-7 minutes more until the lentils are soft. Stir in the coriander and dill, then partially blend the stew with an immersion blender (do not purée completely). Season with 3-4 tbsp lemon juice and adjust salt and pepper to taste.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare the garnish",
+      "instruction": "Pick the mint leaves from their stems and roughly chop them. Slice the spring onions into thin rings. Fry the mint and spring onions in a small pan with 6 tbsp olive oil and 1-2 pinches of salt over low heat for 4-5 minutes until the spring onions are soft.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Thin the onion marmalade with 3-4 tbsp water. Divide the stew and rice between deep bowls. Garnish as desired with the spring onion-mint mixture and serve with the diluted onion marmalade and lemon wedges on the side.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 913,
+    "protein_g": 35.7,
+    "carbs_g": 141.6,
+    "fat_g": 19.9,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Be sure to thoroughly wash vegetables, especially leafy greens, before preparation.",
+    "The partial blending of the stew creates a creamy texture while maintaining some texture from the lentils.",
+    "The sweet onion marmalade provides a delightful contrast to the savory, herbal stew.",
+    "Fresh herbs are essential to the authentic flavor—do not omit them."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

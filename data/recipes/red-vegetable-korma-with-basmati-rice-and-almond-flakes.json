@@ -1,0 +1,213 @@
+{
+  "id": "red-vegetable-korma-with-basmati-rice-and-almond-flakes",
+  "slug": "red-vegetable-korma-with-basmati-rice-and-almond-flakes",
+  "title": "Red vegetable korma with basmati rice and almond flakes",
+  "original_title": "Rød grøntsagskorma med basmatiris og mandelflager",
+  "source_language": "da",
+  "source_file": "MarleySpon_Recipe_2023-02-05_152836_006.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A creamy vegetable curry with roots in Indian and Pakistani cooking, made vegetarian with roasted bell peppers, carrots, and mushrooms simmered in a spiced coconut sauce. Served with fluffy basmati rice, toasted almond flakes, and fresh coriander.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 20,
+  "total_time_min": 30,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Indian",
+  "tags": [
+    "vegetarian",
+    "curry",
+    "coconut",
+    "rice",
+    "almonds",
+    "quick",
+    "bell pepper",
+    "mushroom"
+  ],
+  "allergens": [
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/red-vegetable-korma-with-basmati-rice-and-almond-flakes.webp",
+    "thumb_url": "images/recipes/thumbs/red-vegetable-korma-with-basmati-rice-and-almond-flakes.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large frying pan",
+    "Measuring cups",
+    "Sieve or colander"
+  ],
+  "ingredients": [
+    {
+      "name": "basmati rice",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red bell pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "seeded and cut into 2cm pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrot",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mushroom",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "halved or quartered",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "almond flakes",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ground cumin",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ground coriander",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "korma curry paste",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut milk",
+      "quantity": 400.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh coriander",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook the rice",
+      "instruction": "Bring 600 ml lightly salted water to a boil in a medium pot with lid. Rinse rice in a sieve under running water until the water runs clear. Add rice to boiling water, cover, reduce heat to low, and cook for 10-12 minutes until all water is absorbed. Remove from heat and let rest covered for 5 minutes.",
+      "timer_min": 17
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare the vegetables",
+      "instruction": "Halve the bell peppers and remove the seeds, then cut into approximately 2cm pieces. Peel carrots if desired, cut lengthwise, and slice thinly. Clean mushrooms if necessary and cut into halves or quarters depending on their size.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Toast the almonds",
+      "instruction": "Heat a large frying pan over medium heat. Add almond flakes and toast for 2-3 minutes, stirring occasionally, until golden brown. Transfer to a plate to cool.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 4,
+      "title": "Fry the vegetables",
+      "instruction": "In the same frying pan, heat 1 tablespoon oil over medium-high heat. Add bell peppers, carrots, and mushrooms, and fry for 3-5 minutes. Season with the spice blend and a pinch of salt.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 5,
+      "title": "Make the curry",
+      "instruction": "Add korma curry paste to the pan and cook for 1 minute, stirring to combine. Pour in coconut milk and simmer over low heat for approximately 4 minutes. Add water if the curry becomes too thick. Adjust seasoning with more spice blend and salt to taste.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Finely chop fresh coriander including the stems. Plate the basmati rice and top with the vegetable curry. Sprinkle with toasted almond flakes and chopped coriander, then serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 658,
+    "protein_g": 14.9,
+    "carbs_g": 80.4,
+    "fat_g": 30.1,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wash vegetables thoroughly before cutting, especially leafy greens which can contain small stones.",
+    "Watch the almond flakes carefully while toasting as they brown quickly and can easily burn.",
+    "If the curry becomes too thick, add water gradually until reaching your desired consistency."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,249 @@
+{
+  "id": "light-melon-bean-salad-with-paprika-miso-dressing-and-sesame",
+  "slug": "light-melon-bean-salad-with-paprika-miso-dressing-and-sesame",
+  "title": "Light Melon-Bean Salad with Paprika-Miso Dressing and Sesame",
+  "original_title": "Leichter Melonen-Bohnen-Salat mit Paprika-Miso-Dressing und Sesam",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_160455_003.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A light and refreshing salad combining roasted yellow peppers, tender green beans, and juicy cantaloupe melon with fresh tomatoes, mint, and lime. The creamy dressing blends roasted peppers with miso paste and roasted sesame oil.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 20,
+  "total_time_min": 40,
+  "difficulty": "easy",
+  "category": "salad",
+  "cuisine": "European",
+  "tags": [
+    "vegetarian",
+    "light",
+    "summer",
+    "fresh herbs",
+    "roasted vegetables",
+    "sesame",
+    "miso"
+  ],
+  "allergens": [
+    "gluten",
+    "soy",
+    "sesame",
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/light-melon-bean-salad-with-paprika-miso-dressing-and-sesame.webp",
+    "thumb_url": "images/recipes/thumbs/light-melon-bean-salad-with-paprika-miso-dressing-and-sesame.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven with grill function",
+    "Baking sheet",
+    "Aluminum foil",
+    "Small pan",
+    "Immersion blender with tall container",
+    "Box grater or zester",
+    "Citrus press"
+  ],
+  "ingredients": [
+    {
+      "name": "yellow peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved and cored",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "green beans",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "ends removed, cut into 3cm pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cantaloupe melon",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "halved, seeded, cut into 2cm chunks",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "halved, cored, quartered",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "limes, untreated",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "zested and juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cashew nuts",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "roughly chopped",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "black sesame seeds",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mint",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "leaves picked and finely sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sumac",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "miso paste",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "roasted sesame oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and prepare peppers",
+      "instruction": "Preheat oven to 250°C with grill function or conventional heat. Halve the yellow peppers lengthwise and remove the cores.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Roast peppers",
+      "instruction": "Line a baking sheet with aluminum foil. Place pepper halves cut-side down and roast for 10-15 minutes until the skin blisters and develops dark spots.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare and roast green beans",
+      "instruction": "Remove ends from green beans and cut into 3cm pieces. Toss with 1 tablespoon olive oil, a pinch of salt, and pepper. Add to the baking sheet with peppers for the final 6 minutes of roasting, stirring halfway through.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare melon and tomatoes",
+      "instruction": "While vegetables roast, halve the cantaloupe and scoop out seeds with a spoon. Cut into 1-2cm strips, remove the skin, and cut flesh into 2cm chunks. Halve tomatoes, remove the core, and quarter each half. Zest the limes, then halve and juice them.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Toast nuts and seeds",
+      "instruction": "Roughly chop the cashews. Toast cashews and black sesame seeds together in a small pan over medium heat until lightly fragrant, about 2-3 minutes. Pick mint leaves and finely slice them.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 6,
+      "title": "Assemble salad",
+      "instruction": "In a large bowl, combine roasted green beans, melon chunks, tomato quarters, lime juice and zest, toasted cashew-sesame mixture, and mint. Season with 1-2 tablespoons olive oil, salt, pepper, and a pinch of sumac. Toss gently to combine.",
+      "timer_min": null
+    },
+    {
+      "step_number": 7,
+      "title": "Make paprika-miso dressing",
+      "instruction": "Peel the charred skin from the roasted peppers. Place peppers in a tall container with miso paste, roasted sesame oil, and 1-2 tablespoons water. Blend with an immersion blender until completely smooth and creamy.",
+      "timer_min": null
+    },
+    {
+      "step_number": 8,
+      "title": "Plate and serve",
+      "instruction": "Divide salad among plates or bowls. Drizzle generously with paprika-miso dressing and serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 436,
+    "protein_g": 12.3,
+    "carbs_g": 41.6,
+    "fat_g": 25.5,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wash all vegetables thoroughly before preparation, especially leafy produce.",
+    "For best results, use untreated limes to safely utilize the zest.",
+    "Roasted peppers can be made 1-2 days ahead and refrigerated until needed.",
+    "If you prefer a milder dressing, reduce the amount of miso paste added."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

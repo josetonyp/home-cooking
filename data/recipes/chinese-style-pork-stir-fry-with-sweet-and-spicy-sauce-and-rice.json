@@ -1,0 +1,186 @@
+{
+  "id": "chinese-style-pork-stir-fry-with-sweet-and-spicy-sauce-and-rice",
+  "slug": "chinese-style-pork-stir-fry-with-sweet-and-spicy-sauce-and-rice",
+  "title": "Chinese-Style Pork Stir-fry with Sweet and Spicy Sauce and Rice",
+  "original_title": "Chinesisches Schweinegeschnetzeltes mit würzig-süKer Sauce und Reis",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094857_005.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A quick Chinese-inspired stir-fry with tender pork strips in a sweet and spicy soy-honey sauce, served with fragrant basmati rice and seared zucchini and bell peppers.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "total_time_min": 40,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Chinese",
+  "tags": [
+    "pork",
+    "rice",
+    "stir-fry",
+    "asian",
+    "quick",
+    "soy"
+  ],
+  "allergens": [
+    "gluten",
+    "soy"
+  ],
+  "image": {
+    "url": "images/recipes/chinese-style-pork-stir-fry-with-sweet-and-spicy-sauce-and-rice.webp",
+    "thumb_url": "images/recipes/thumbs/chinese-style-pork-stir-fry-with-sweet-and-spicy-sauce-and-rice.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large skillet",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "basmati rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "zucchini",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved lengthwise, thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bell pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered, cored, cut into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "spring onion",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut diagonally into fine rings, white and green separated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pork strips",
+      "quantity": null,
+      "unit": "2 packs",
+      "preparation": "patted dry",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 100.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "honey",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook the rice",
+      "instruction": "In a medium pot, bring 800ml lightly salted water to a boil. Rinse the rice in a sieve with cold water until water runs clear. Add the rice to boiling water, cover, and cook on lowest heat for 10-12 minutes until water is absorbed and rice is tender. Remove from heat and let rest covered for 5 minutes.",
+      "timer_min": 17
+    },
+    {
+      "step_number": 2,
+      "title": "Cut the vegetables",
+      "instruction": "Halve the zucchini lengthwise and cut into thin slices. Quarter the bell peppers, remove cores and seeds, and cut into thin strips.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Cut the spring onions",
+      "instruction": "Cut the spring onions diagonally into fine rings. Keep the white and green parts separated.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Stir-fry the vegetables",
+      "instruction": "Heat 2 tablespoons vegetable oil in a large skillet over high heat. Add zucchini and bell peppers and stir-fry for 3-5 minutes until golden and seared. Transfer to a plate.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Stir-fry the pork",
+      "instruction": "Pat pork strips dry. Heat 2 tablespoons oil in the same skillet over high heat. Stir-fry pork for approximately 1 minute on all sides until seared. Add white spring onion rings and stir briefly. Pour in soy sauce and honey, season with pepper, and cook for 1-2 minutes more.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Combine and serve",
+      "instruction": "Once pork is cooked through, return the zucchini and bell peppers to the skillet and toss to combine. Serve the stir-fry over cooked rice and garnish with remaining green spring onion parts.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 737,
+    "protein_g": 37.1,
+    "carbs_g": 91.7,
+    "fat_g": 23.5,
+    "fiber_g": 4.9,
+    "salt_g": 4.5
+  },
+  "tips": [
+    "Wash vegetables thoroughly before preparing.",
+    "Separate white and green spring onion parts for distinct flavor layers.",
+    "Pat pork dry before searing for a better golden crust.",
+    "Use high heat throughout to achieve proper caramelization."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

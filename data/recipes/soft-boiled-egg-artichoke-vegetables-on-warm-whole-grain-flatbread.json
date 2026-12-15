@@ -1,0 +1,226 @@
+{
+  "id": "soft-boiled-egg-artichoke-vegetables-on-warm-whole-grain-flatbread",
+  "slug": "soft-boiled-egg-artichoke-vegetables-on-warm-whole-grain-flatbread",
+  "title": "Soft-Boiled Egg & Artichoke Vegetables on Warm Whole Grain Flatbread",
+  "original_title": "Wachsweiches Ei & Artischockengemüse auf warmem Vollkornfladenbrot",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_160108_003.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A delicious open-faced sandwich featuring soft-boiled eggs over roasted harissa-spiced artichoke hearts and a base of roughly mashed chickpeas seasoned with garlic, lemon, mustard, and honey. Served on warm whole grain flatbread with fresh tomatoes, parsley, and lemon wedges for a satisfying and flavorful meal.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 15,
+  "total_time_min": 25,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "European",
+  "tags": [
+    "eggs",
+    "vegetables",
+    "chickpeas",
+    "artichokes",
+    "quick",
+    "vegetarian"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/soft-boiled-egg-artichoke-vegetables-on-warm-whole-grain-flatbread.webp",
+    "thumb_url": "images/recipes/thumbs/soft-boiled-egg-artichoke-vegetables-on-warm-whole-grain-flatbread.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Small pot",
+    "Large pan",
+    "Potato masher",
+    "Microplane or kitchen grater",
+    "Citrus press",
+    "Aluminum foil",
+    "Sieve or strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "eggs",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemons",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "peeled and finely grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chickpeas",
+      "quantity": 2.0,
+      "unit": "cans",
+      "preparation": "drained",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "whole grain flatbread",
+      "quantity": 2.0,
+      "unit": "packages",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "artichoke hearts",
+      "quantity": 2.0,
+      "unit": "cans",
+      "preparation": "drained",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "harissa spice mix",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "roughly diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsley",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "roughly chopped with stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mustard",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "honey",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Preheat the oven to 220°C (200°C convection). Bring sufficient water to boil in a small pot for the eggs. Zest one lemon, then halve it and juice it. Cut the other lemon into wedges. Peel the garlic cloves and finely grate them.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 2,
+      "title": "Cook eggs",
+      "instruction": "Carefully add the eggs to the boiling water and cook for approximately 6 minutes until soft-boiled. Drain the eggs in a sieve and shock them in cold water.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 3,
+      "title": "Mash chickpeas",
+      "instruction": "Drain the chickpeas in a sieve, reserving about 2 tablespoons of the liquid. Roughly mash the chickpeas with a potato masher. Mix in the grated garlic, lemon zest, 2 tablespoons lemon juice, 2 tablespoons olive oil, 1 tablespoon mustard, and 1 tablespoon honey. Season to taste with salt and pepper.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Warm bread",
+      "instruction": "Stack the flatbreads together, wrap in aluminum foil, and warm in the oven for 4-5 minutes.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Fry artichokes",
+      "instruction": "Drain the artichokes in a sieve. Toss the artichokes with 2 tablespoons olive oil and 1 tablespoon of the harissa spice mix. Season generously with salt and pepper. Fry in a large pan over medium-high heat for approximately 3 minutes per side until golden and crispy.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 6,
+      "title": "Assemble and serve",
+      "instruction": "Dice the tomatoes and roughly chop the parsley with stems. Peel and quarter the soft-boiled eggs. Spread the chickpea mash on the warm flatbreads, arrange the artichokes, tomatoes, and eggs on top. Garnish with parsley and a pinch of harissa spice mix. Serve with lemon wedges.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 716,
+    "protein_g": 25.9,
+    "carbs_g": 116.0,
+    "fat_g": 14.9,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Thoroughly wash all vegetables before preparation, especially leafy greens.",
+    "The soft-boiled eggs are key to this dish—precise timing ensures a perfect runny yolk.",
+    "For a creamier chickpea base, reserve extra canning liquid and adjust to your preferred consistency."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

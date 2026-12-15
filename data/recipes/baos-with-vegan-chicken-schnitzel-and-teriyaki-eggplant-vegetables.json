@@ -1,0 +1,232 @@
+{
+  "id": "baos-with-vegan-chicken-schnitzel-and-teriyaki-eggplant-vegetables",
+  "slug": "baos-with-vegan-chicken-schnitzel-and-teriyaki-eggplant-vegetables",
+  "title": "Baos with Vegan Chicken Schnitzel and Teriyaki Eggplant Vegetables",
+  "original_title": "Baos mit veganem Hähnchenschnitzel und Teriyaki-Auberginengemüse",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094945_003.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Vegan baos (steamed Asian buns) filled with crispy chicken schnitzel slices and fresh Thai basil carrot salad, served with roasted teriyaki eggplant and carrot vegetables. A satisfying, quick Asian-fusion main course.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 35,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Asian",
+  "tags": [
+    "vegan",
+    "asian-fusion",
+    "quick",
+    "eggplant",
+    "teriyaki",
+    "baos"
+  ],
+  "allergens": [
+    "gluten",
+    "soy",
+    "mustard",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/baos-with-vegan-chicken-schnitzel-and-teriyaki-eggplant-vegetables.webp",
+    "thumb_url": "images/recipes/thumbs/baos-with-vegan-chicken-schnitzel-and-teriyaki-eggplant-vegetables.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "2 baking sheets with parchment paper",
+    "Large pot with steamer insert and lid",
+    "Large frying pan",
+    "Box grater"
+  ],
+  "ingredients": [
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "minced",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "carrots",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggplants",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "teriyaki sauce",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hawaiian spice mix",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "Thai basil",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "asian yeast rolls",
+      "quantity": 8.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegan chicken schnitzel",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegan mayonnaise",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomato ketchup",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mustard",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 1.5,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Preheat oven to 240°C (220°C fan). Peel and finely dice the garlic. Peel 2 carrots if needed, halve lengthwise, and cut crosswise into approximately 5cm pieces. Halve the eggplants lengthwise and cut crosswise into approximately 5cm pieces. Set aside 2 tsp of teriyaki sauce, then mix the remaining teriyaki sauce with the garlic and 2 tbsp vegetable oil.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Roast vegetables",
+      "instruction": "Toss the carrots and eggplants with the teriyaki-oil mixture on two parchment-lined baking sheets. Season generously with salt and pepper. Roast for 20 minutes, then toss with the hawaiian spice mix and roast for an additional 5-7 minutes until the vegetables are tender.",
+      "timer_min": 25
+    },
+    {
+      "step_number": 3,
+      "title": "Make carrot salad",
+      "instruction": "Peel the remaining carrot if needed and coarsely grate it. Strip the Thai basil leaves from the stems and finely chop. Stir together the vegan mayonnaise, Thai basil, and vinegar, then mix with the grated carrot. Season with salt and pepper to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Steam the buns",
+      "instruction": "Fill a large pot with water below the steamer insert and bring to a boil. Line the steamer basket with parchment paper, place the buns inside, and steam covered for approximately 7 minutes until soft and fluffy. If needed, steam in two batches. Caution: hot steam!",
+      "timer_min": 7
+    },
+    {
+      "step_number": 5,
+      "title": "Fry the schnitzel",
+      "instruction": "Heat 2 tbsp vegetable oil in a large pan over medium-high heat. Fry the vegan chicken schnitzels for 3-5 minutes on each side until golden brown and crispy.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 6,
+      "title": "Assemble the baos",
+      "instruction": "Mix the reserved 2 tsp teriyaki sauce with 2 tbsp ketchup, 2 tsp mustard, and 2 tsp water to make a sauce. Cut the fried schnitzels into strips. Carefully open each steamed bun, fill with carrot salad and schnitzel strips, then drizzle with the teriyaki-ketchup sauce. Divide among plates and serve with the roasted eggplant and carrot vegetables.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 795,
+    "protein_g": 21.6,
+    "carbs_g": 92.7,
+    "fat_g": 34.6,
+    "fiber_g": 14.3,
+    "salt_g": 3.3
+  },
+  "tips": [
+    "The recipe can be made with regular (non-vegan) mayonnaise if preferred.",
+    "If you don't have a steamer insert, use a heatproof sieve or colander positioned over boiling water."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

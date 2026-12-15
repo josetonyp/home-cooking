@@ -1,0 +1,230 @@
+{
+  "id": "radicchio-bean-salad-with-feta-figs-with-paprika-walnut-cream",
+  "slug": "radicchio-bean-salad-with-feta-figs-with-paprika-walnut-cream",
+  "title": "Radicchio-Bean Salad with Feta & Figs with Paprika-Walnut Cream",
+  "original_title": "Radicchio-Bohnen-Salat mit Feta & Feigen mit Paprika-Walnuss-Creme",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_160455_008.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A fresh summer salad inspired by a traditional Georgian bean stew, featuring roasted red peppers, white beans, radicchio, fresh figs, and crumbled feta cheese. The dish is finished with a smooth, aromatic paprika-walnut cream that adds richness and depth to the light, colorful vegetables.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 10,
+  "total_time_min": 25,
+  "difficulty": "medium",
+  "category": "salad",
+  "cuisine": "European",
+  "tags": [
+    "radicchio",
+    "beans",
+    "feta",
+    "figs",
+    "walnuts",
+    "salad",
+    "summer",
+    "vegetarian"
+  ],
+  "allergens": [
+    "dairy",
+    "nuts",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/radicchio-bean-salad-with-feta-figs-with-paprika-walnut-cream.webp",
+    "thumb_url": "images/recipes/thumbs/radicchio-bean-salad-with-feta-figs-with-paprika-walnut-cream.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pan",
+    "Immersion blender with tall container",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "white beans",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsley",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "radicchio",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "figs",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "feta cheese",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "walnut kernels",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "honey",
+      "quantity": 3.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "mustard",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": 3,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 8.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 3.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Rinse the beans in a sieve with cold water and let drain. Quarter the red peppers, remove the seeds, and cut into approximately 1 cm pieces. Peel the garlic cloves and finely dice.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Fry the peppers",
+      "instruction": "Heat 2 tbsp olive oil and 1 tsp salt in a large pan over high heat. Add the peppers and fry for approximately 2 minutes, stirring occasionally. Reduce heat to medium-low and continue frying for approximately 8 minutes. Add the garlic during the last minute of cooking, then remove the pan from heat.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Make the dressing",
+      "instruction": "In a bowl, whisk together 6 tbsp olive oil, 2 tbsp vinegar, 1 tsp honey, 1 tsp mustard, 1 tsp salt, and 2 generous pinches of black pepper until combined.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare the salad base",
+      "instruction": "Finely chop the parsley including the stems. Slice the radicchio into thin strips, discarding the core. In a large bowl, toss the drained beans, radicchio, and half of the parsley with the dressing. Quarter the figs and crumble the feta cheese with your fingers or a fork.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Make the paprika-walnut cream",
+      "instruction": "Place the cooked peppers, 3/4 of the walnuts, 2 tsp honey, 2 tbsp vinegar, 2 tbsp water, and 1 pinch of black pepper into a tall container. Use an immersion blender to puree until completely smooth and creamy.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Divide the radicchio-bean salad among serving plates or arrange on a platter. Dollop with paprika-walnut cream and distribute the fig quarters on top. Garnish with crumbled feta, remaining walnuts, and remaining parsley. Serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 528,
+    "protein_g": 17.2,
+    "carbs_g": 31.3,
+    "fat_g": 35.7,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Thoroughly wash all vegetables before preparing, particularly leafy greens and salads. This salad can be prepared ahead and refrigerated for up to 24 hours; add the paprika-walnut cream and final garnishes just before serving for the best texture and presentation."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

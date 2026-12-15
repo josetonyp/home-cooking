@@ -1,0 +1,262 @@
+{
+  "id": "sloppy-joes-with-bean-vegetables-and-jalapeno-mayo-salad",
+  "slug": "sloppy-joes-with-bean-vegetables-and-jalapeno-mayo-salad",
+  "title": "Sloppy Joes with Bean Vegetables and Jalapeño Mayo Salad",
+  "original_title": "Sloppy Joes mit Bohnengemüse dazu bunter Salat mit Jalaperio-Mayo-Dressing",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_160249_002.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A vegan take on the classic American sloppy joes, made with black beans, red onions, and celery enhanced with Cajun spices and BBQ sauce. Served with a colorful salad dressed in a spicy jalapeño mayo and topped with smoked almonds.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 20,
+  "total_time_min": 35,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "American",
+  "tags": [
+    "vegan",
+    "beans",
+    "quick",
+    "burger",
+    "one-pot",
+    "salad"
+  ],
+  "allergens": [
+    "gluten",
+    "celery",
+    "mustard",
+    "sulfites",
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/sloppy-joes-with-bean-vegetables-and-jalapeno-mayo-salad.webp",
+    "thumb_url": "images/recipes/thumbs/sloppy-joes-with-bean-vegetables-and-jalapeno-mayo-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven and baking sheet",
+    "Large pot",
+    "Sieve or colander"
+  ],
+  "ingredients": [
+    {
+      "name": "red onion",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled, halved, and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "celery",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut into approximately 1cm cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "black beans (canned)",
+      "quantity": 800.0,
+      "unit": "g",
+      "preparation": "rinsed and drained from 2 cans",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomato paste",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "BBQ sauce",
+      "quantity": 100.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "Cajun spice mix",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cucumber",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "halved lengthwise and thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cherry tomatoes",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "halved",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "smoked almonds",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "roughly chopped",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "jalapeño",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "sliced into thin rings, seeds removed for less heat (optional)",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegan mayonnaise",
+      "quantity": 100.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegan burger buns",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "halved",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mixed salad",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "plant oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and prepare vegetables",
+      "instruction": "Preheat oven to 180°C (160°C fan). Peel, halve, and finely dice the red onions. Cut celery into approximately 1cm cubes. Rinse and drain the black beans in a sieve with cold water.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare remaining ingredients",
+      "instruction": "Halve the cucumber lengthwise and slice thinly. Halve the cherry tomatoes. Roughly chop the smoked almonds. Cut half of the jalapeño (with seeds if you want more heat, or remove seeds for less heat) into fine rings.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Make jalapeño mayo dressing",
+      "instruction": "Mix the vegan mayonnaise with the jalapeño rings, 3-4 tablespoons vinegar, and 3-4 tablespoons water to create a creamy dressing consistency. Season with salt to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Sauté onions and celery",
+      "instruction": "Heat 1-2 tablespoons of plant oil in a large pot over medium-high heat. Add the diced onions and celery with a pinch of salt. Sauté for approximately 1 minute until fragrant.",
+      "timer_min": 1
+    },
+    {
+      "step_number": 5,
+      "title": "Simmer bean filling",
+      "instruction": "Add the drained black beans, tomato paste, BBQ sauce, 1 tablespoon Cajun spice mix, and 3-4 tablespoons of water to the pot. Reduce heat to medium and simmer for 10-13 minutes, stirring occasionally, until the celery is soft.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 6,
+      "title": "Toast burger buns",
+      "instruction": "Halve the burger buns and place them in the preheated oven. Toast for 2-3 minutes until crispy, turning halfway through if needed.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 7,
+      "title": "Season and assemble",
+      "instruction": "Season the bean filling with additional salt, pepper, and more Cajun spice mix if desired. Fill each burger bun half with the bean mixture. Mix the salad with the cucumber slices, halved cherry tomatoes, and jalapeño mayo dressing.",
+      "timer_min": null
+    },
+    {
+      "step_number": 8,
+      "title": "Serve",
+      "instruction": "Plate the sloppy joes and serve with the dressed salad on the side, garnished with the chopped smoked almonds.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 527,
+    "protein_g": 16.8,
+    "carbs_g": 57.7,
+    "fat_g": 23.6,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "For a less spicy version, remove the seeds from the jalapeño before slicing.",
+    "Adjust the amount of Cajun spice mix in step 7 to your personal taste preference.",
+    "The bean filling can be made ahead and stored in the refrigerator for up to 2 days, then reheated before serving."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

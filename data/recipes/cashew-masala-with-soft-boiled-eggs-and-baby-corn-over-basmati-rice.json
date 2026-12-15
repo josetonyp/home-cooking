@@ -1,0 +1,244 @@
+{
+  "id": "cashew-masala-with-soft-boiled-eggs-and-baby-corn-over-basmati-rice",
+  "slug": "cashew-masala-with-soft-boiled-eggs-and-baby-corn-over-basmati-rice",
+  "title": "Cashew Masala with Soft-Boiled Eggs and Baby Corn over Basmati Rice",
+  "original_title": "Cashew-Masala mit wachsweichem Ei mit Babymais auf Basmatireis",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_095028_001.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A fragrant Indian-inspired cashew masala curry with tender vegetables served over fluffy basmati rice. Soft-boiled eggs crown the dish, their creamy yolks mingling with the rich, spiced sauce made from ground cashews and tomato. Fresh coriander and baby corn add brightness and texture.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 30,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Indian",
+  "tags": [
+    "cashew",
+    "masala",
+    "eggs",
+    "rice",
+    "spiced",
+    "vegetarian",
+    "curry"
+  ],
+  "allergens": [
+    "eggs",
+    "peanuts",
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/cashew-masala-with-soft-boiled-eggs-and-baby-corn-over-basmati-rice.webp",
+    "thumb_url": "images/recipes/thumbs/cashew-masala-with-soft-boiled-eggs-and-baby-corn-over-basmati-rice.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Small pot",
+    "Large pan",
+    "Immersion blender with tall vessel",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "basmati rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cashew kernels",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "roasted, salted",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "green bell pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": 1.0,
+      "unit": "piece",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggs",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth seasoning",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cumin-coriander spice mix",
+      "quantity": 2,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomato paste",
+      "quantity": 2.0,
+      "unit": "can",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby corn",
+      "quantity": 2.0,
+      "unit": "can",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh coriander",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook rice",
+      "instruction": "Bring 800ml lightly salted water to a boil in a medium pot. Rinse rice in a sieve under cold water until the water runs clear. Once water boils, add rice, cover, and simmer on lowest heat for 10-12 minutes until water is absorbed and rice is tender. Let rest off heat for about 5 minutes.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare ingredients",
+      "instruction": "Soak cashews in 150ml hot water. Quarter bell peppers, remove seeds, and dice. Peel onions, halve, and slice into thin strips. Peel garlic and ginger, and roughly dice.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Boil eggs",
+      "instruction": "Bring sufficient water to a boil in a small pot. Carefully add eggs and cook at medium heat for 6-7 minutes to achieve soft-boiled yolks with set whites. Drain, shock with cold water, and peel.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 4,
+      "title": "Fry vegetables",
+      "instruction": "Heat 2 tablespoons vegetable oil in a large pan over high heat. Fry diced peppers and sliced onions for 3-4 minutes until beginning to soften. Blend garlic, ginger, vegetable broth seasoning, spice mix, and 50ml water in a tall vessel until smooth. Add this mixture to the pan and cook for about 4 minutes.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 5,
+      "title": "Make masala sauce",
+      "instruction": "Puree the soaked cashews with their soaking liquid in the tall vessel until completely smooth. Add tomato paste, cashew puree, 200ml water, and 2 teaspoons sugar to the vegetable mixture in the pan. Simmer for about 7 minutes. Meanwhile, drain baby corn and slice into 2cm thick pieces. Add baby corn to the masala and simmer together.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Roughly chop fresh coriander including stems. Halve the boiled eggs. Season masala with salt and black pepper to taste. Divide rice among serving plates, top with masala, place egg halves on top, and garnish with fresh coriander.",
+      "timer_min": 5
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 681,
+    "protein_g": 20.9,
+    "carbs_g": 99.8,
+    "fat_g": 19.8,
+    "fiber_g": 6.5,
+    "salt_g": 2.5
+  },
+  "tips": [
+    "For harder-boiled eggs, cook for 1-2 minutes longer than the standard 6-7 minutes.",
+    "Rinse the rice thoroughly until the water runs clear to get perfectly fluffy, non-sticky rice.",
+    "The immersion blender creates a smooth, creamy sauce base from the cashews—don't skip this step.",
+    "Baby corn adds sweetness and crunch; drain well before slicing to avoid excess moisture in the sauce."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

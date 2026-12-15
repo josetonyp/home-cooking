@@ -1,0 +1,78 @@
+{
+  "id": "colored-icing-glaze",
+  "slug": "colored-icing-glaze",
+  "title": "Colored Icing Glaze",
+  "original_title": "Icking",
+  "source_language": "en",
+  "source_file": "EN_OCR_1_N2023-02-27_231946.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A simple, quick glaze for finishing pastries and desserts. Mix icing sugar with water and your choice of natural or artificial coloring to create an opaque or transparent coating for your choux pastries or other baked goods.",
+  "servings": 4,
+  "prep_time_min": 2,
+  "cook_time_min": 0,
+  "total_time_min": 2,
+  "difficulty": "easy",
+  "category": "sauce",
+  "cuisine": "French",
+  "tags": [
+    "glaze",
+    "icing",
+    "topping",
+    "vegetarian"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/colored-icing-glaze.webp",
+    "thumb_url": "images/recipes/thumbs/colored-icing-glaze.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Bowl",
+    "Spoon"
+  ],
+  "ingredients": [
+    {
+      "name": "icing sugar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "few drops",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "food color",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "natural (pomegranate, black currant) or artificial",
+      "aisle": "spices",
+      "optional": true,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Mix icing sugar and water",
+      "instruction": "Add a few drops of water (with color if desired) to the icing sugar and mix until well combined.",
+      "timer_min": 2
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "The mixture must be very thick for an opaque coating.",
+    "If the mixture is too liquid, the glaze will be wet with a transparency effect.",
+    "Adjust water gradually to reach desired consistency and opacity."
+  ],
+  "needs_review": true,
+  "review_notes": "Specific quantities not provided in source. Recipe uses ratios ('few drops of water'). Adjust water incrementally to achieve desired thickness and appearance."
+}

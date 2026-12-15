@@ -1,0 +1,144 @@
+{
+  "id": "choux-cream",
+  "slug": "choux-cream",
+  "title": "Choux Cream",
+  "original_title": "Choux Cream",
+  "source_language": "en",
+  "source_file": "EN_OCR_1_N2023-02-27_231946.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A light, flavored pastry cream filling for choux pastries. This delicate cream is infused with rose water and can be customized with coffee, chocolate, vanilla, or fruit flavors. Pairs perfectly with choux buns or used as a cake filling.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 20,
+  "total_time_min": 45,
+  "difficulty": "medium",
+  "category": "sauce",
+  "cuisine": "French",
+  "tags": [
+    "pastry cream",
+    "filling",
+    "light",
+    "rose water",
+    "vegetarian"
+  ],
+  "allergens": [
+    "eggs",
+    "dairy",
+    "gluten"
+  ],
+  "image": {
+    "url": "images/recipes/choux-cream.webp",
+    "thumb_url": "images/recipes/thumbs/choux-cream.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Saucepan",
+    "Bowl",
+    "Whisk",
+    "Mixing spoon",
+    "Strainer or sieve",
+    "Piping bag"
+  ],
+  "ingredients": [
+    {
+      "name": "milk",
+      "quantity": 500.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "egg yolks",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sugar",
+      "quantity": 90.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "all-purpose flour",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "rose water or rose extract",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "flavor powder",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "coffee, chocolate, or vanilla",
+      "aisle": "spices",
+      "optional": true,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Infuse milk with rose water",
+      "instruction": "In a saucepan, heat the milk with rose water until it reaches a boil. Remove from heat and let cool for 10 minutes.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 2,
+      "title": "Whisk egg yolks and sugar",
+      "instruction": "In a bowl, mix the egg yolks and sugar together, whisking continuously until the mixture turns pale and white.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Add flour to egg mixture",
+      "instruction": "Add the flour to the egg and sugar mixture and mix until well combined.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Temper the cream",
+      "instruction": "Strain the cooled milk. Slowly add the milk to the egg mixture while stirring continuously to prevent flour lumps from forming.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Cook the cream",
+      "instruction": "Pour the mixture back into the saucepan and warm until it reaches a boil, stirring continuously.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 6,
+      "title": "Fill the choux",
+      "instruction": "Transfer the cream to a piping bag and use it to fill the choux pastry bases.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Stir constantly to avoid lumps and ensure smooth texture.",
+    "The cream can be flavored with coffee powder, chocolate powder, vanilla, or other extracts.",
+    "Cool before filling to prevent the pastry from becoming soggy."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

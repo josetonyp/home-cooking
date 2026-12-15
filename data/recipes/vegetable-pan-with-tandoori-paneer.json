@@ -1,0 +1,221 @@
+{
+  "id": "vegetable-pan-with-tandoori-paneer",
+  "slug": "vegetable-pan-with-tandoori-paneer",
+  "title": "Vegetable Pan with Tandoori Paneer",
+  "original_title": "Gemüsepfanne mit Tandoori-Paneer",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_153249_003.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A vibrant vegetable pan featuring mild Indian paneer cheese cooked with zucchini and red bell peppers, aromatic tandoori spices, and ginger. Served over brown rice and topped with fresh lime juice and fruity mango salsa.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 15,
+  "total_time_min": 25,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Indian",
+  "tags": [
+    "paneer",
+    "tandoori",
+    "vegetable",
+    "rice",
+    "vegetarian",
+    "spiced",
+    "quick"
+  ],
+  "allergens": [
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/vegetable-pan-with-tandoori-paneer.webp",
+    "thumb_url": "images/recipes/thumbs/vegetable-pan-with-tandoori-paneer.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "medium pot with lid",
+    "large pan",
+    "measuring cup",
+    "grater",
+    "citrus press"
+  ],
+  "ingredients": [
+    {
+      "name": "onion",
+      "quantity": 1.33,
+      "unit": "pcs",
+      "preparation": "diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "zucchini",
+      "quantity": 2.67,
+      "unit": "pcs",
+      "preparation": "halved lengthwise and sliced crosswise",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red bell pepper",
+      "quantity": 2.67,
+      "unit": "pcs",
+      "preparation": "quartered, seeded and diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": 2.67,
+      "unit": "pcs",
+      "preparation": "peeled and grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "brown rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cumin",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "paneer cheese",
+      "quantity": 533.33,
+      "unit": "g",
+      "preparation": "cubed",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tandoori masala spice mix",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lime",
+      "quantity": 2.67,
+      "unit": "pcs",
+      "preparation": "juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mango salsa",
+      "quantity": 333.33,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 2.67,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 5.33,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cut vegetables",
+      "instruction": "Bring 600ml lightly salted water to boil in a medium pot. Peel and halve the onion, then dice one half or more to taste. Halve the zucchini lengthwise and slice into thin pieces crosswise. Quarter the bell peppers, remove seeds, and dice coarsely. Peel the ginger and grate finely.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cook rice",
+      "instruction": "Add the rice to the boiling water and cook covered over low heat for 8-10 minutes until the water is absorbed and rice is tender. Remove from heat and stir in 2 tablespoons of butter. Keep covered and warm.",
+      "timer_min": 9
+    },
+    {
+      "step_number": 3,
+      "title": "Toast cumin and sauté aromatics",
+      "instruction": "Toast the cumin in a large pan with 2 tablespoons vegetable oil over medium heat for about 1 minute. Add the diced onion and grated ginger with a pinch of salt and sauté for about 3 minutes until softened.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 4,
+      "title": "Cook vegetables",
+      "instruction": "Add the zucchini and bell pepper to the pan and cook for 4-6 minutes. Season the vegetables with a pinch of salt and black pepper to taste.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Season and warm paneer",
+      "instruction": "Cut the paneer into approximately 2cm cubes and toss with the tandoori masala spice mix, 1 tablespoon vegetable oil, and 1 teaspoon of salt. Add the cheese to the vegetable pan and warm for 2-3 minutes.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Halve the limes and squeeze out the juice. Just before serving, season the vegetable pan with 3 tablespoons lime juice, salt, and pepper to taste. Toss the rice with the remaining lime juice and divide between plates with the vegetables. Garnish with mango salsa and serve.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 801,
+    "protein_g": 27.4,
+    "carbs_g": 78.3,
+    "fat_g": 41.9,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wash vegetables thoroughly before preparation, especially leafy greens and salads.",
+    "If you prefer a milder version, use less tandoori masala spice mix according to your taste preference."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

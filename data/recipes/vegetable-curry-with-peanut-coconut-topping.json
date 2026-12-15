@@ -1,0 +1,216 @@
+{
+  "id": "vegetable-curry-with-peanut-coconut-topping",
+  "slug": "vegetable-curry-with-peanut-coconut-topping",
+  "title": "Vegetable Curry with Peanut-Coconut Topping",
+  "original_title": "Gemüsecurry mit Erdnuss-Kokos-Topping",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_160455_001.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A fragrant korma curry featuring sweet potatoes and savoy cabbage with aromatic spices and passata base. Topped with crispy roasted peanuts and toasted coconut flakes, served with fluffy basmati rice and cooling yogurt.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 25,
+  "total_time_min": 45,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Indian",
+  "tags": [
+    "curry",
+    "vegetable",
+    "coconut",
+    "peanuts",
+    "rice",
+    "yogurt",
+    "summer"
+  ],
+  "allergens": [
+    "peanuts",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/vegetable-curry-with-peanut-coconut-topping.webp",
+    "thumb_url": "images/recipes/thumbs/vegetable-curry-with-peanut-coconut-topping.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large pot with lid",
+    "Small pan",
+    "Immersion blender with tall container",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "basmati rice",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "cloves",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "korma curry paste",
+      "quantity": 2.0,
+      "unit": "packages",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "passata",
+      "quantity": 390.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "savoy cabbage",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sweet potatoes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "peanuts",
+      "quantity": 3.0,
+      "unit": "packages",
+      "preparation": "finely chopped",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut flakes",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yogurt",
+      "quantity": 2.0,
+      "unit": "cups",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook rice",
+      "instruction": "Bring 600ml of lightly salted water to a boil in a medium pot. Rinse the basmati rice in a strainer under cold running water until the water runs clear. Once the water is boiling, add the rice and cover with a lid. Cook at the lowest heat for 10-12 minutes until all the water is absorbed and the rice is tender. Remove from heat and let rest, covered, for about 5 minutes.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 2,
+      "title": "Puree spice paste",
+      "instruction": "Peel and halve the garlic and onion, then coarsely chop them. Add them to a tall container along with the korma curry paste, 4 tablespoons of the passata, and 2 teaspoons of salt. Using an immersion blender, coarsely puree the mixture.",
+      "timer_min": 1
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare vegetables and fry paste",
+      "instruction": "Slice the savoy cabbage into thin strips, discarding the core. Peel the sweet potatoes and cut them into 1cm cubes. Heat the vegetable oil in a large pot over very high heat. Add the prepared spice paste and remaining passata to the hot oil and fry for about 2 minutes.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 4,
+      "title": "Cook curry",
+      "instruction": "Add the sliced cabbage and sweet potato cubes to the spice paste in the pot and pour in 600ml of hot water. Bring to a boil, cover with a lid, then reduce heat to medium and simmer for about 10 minutes until the vegetables are tender. Remove the lid and increase heat to high, cooking uncovered for about 4 minutes to reduce the sauce.",
+      "timer_min": 14
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare peanut-coconut topping",
+      "instruction": "Finely chop the roasted peanuts. Toast the coconut flakes in a small pan over medium heat for 1-2 minutes, stirring occasionally, until they turn golden brown. Mix the toasted coconut with the chopped peanuts and season with salt to taste.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Dice the fresh tomatoes into 1cm cubes and stir them into the curry. Divide the cooked basmati rice among serving bowls or plates, then ladle the curry on top. Drizzle with yogurt and garnish generously with the peanut-coconut topping. Serve immediately.",
+      "timer_min": 2
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 862,
+    "protein_g": 20.6,
+    "carbs_g": 100.7,
+    "fat_g": 39.2,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Rinse the rice thoroughly until the water runs clear to achieve fluffier grains.",
+    "Toast the coconut flakes until golden brown for maximum flavor and texture.",
+    "The curry can be made ahead and reheated gently before serving."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

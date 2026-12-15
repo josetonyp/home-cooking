@@ -1,0 +1,159 @@
+{
+  "id": "carrot-bread",
+  "slug": "carrot-bread",
+  "title": "Carrot Bread",
+  "original_title": "Carrot Bread",
+  "source_language": "en",
+  "source_file": "EN_OCR_1_N2023-02-27_232354.pdf",
+  "source_type": "pdf_recipe",
+  "description": "An artisan carrot bread with cumin seeds, walnuts, and currants from Jim Lahey's \"My Bread\" cookbook. This bread uses a long fermentation technique and bakes in a Dutch oven for a crusty exterior.",
+  "servings": 4,
+  "prep_time_min": 5,
+  "cook_time_min": 40,
+  "total_time_min": 950,
+  "difficulty": "medium",
+  "category": "bread",
+  "cuisine": "European",
+  "tags": [
+    "bread",
+    "carrot",
+    "artisan",
+    "nuts",
+    "fermented",
+    "no-knead"
+  ],
+  "allergens": [
+    "gluten",
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/carrot-bread.webp",
+    "thumb_url": "images/recipes/thumbs/carrot-bread.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Medium bowl",
+    "Wooden spoon or hands",
+    "Bowl scraper or rubber spatula",
+    "Clean kitchen towel",
+    "Cast-iron pot, ceramic, or enameled cast-iron (4.5–5.5 quart capacity)",
+    "Pot holders",
+    "Heatproof spatula",
+    "Cooling rack"
+  ],
+  "ingredients": [
+    {
+      "name": "bread flour",
+      "quantity": 1.5,
+      "unit": "cup",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": 0.62,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "active dry yeast",
+      "quantity": 0.12,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrot juice",
+      "quantity": 0.75,
+      "unit": "cup",
+      "preparation": "freshly squeezed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "currants",
+      "quantity": 0.38,
+      "unit": "cup",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "walnuts",
+      "quantity": 0.38,
+      "unit": "cup",
+      "preparation": "coarsely chopped",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cumin seeds",
+      "quantity": 0.5,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Mix dough and let ferment",
+      "instruction": "In a medium bowl, stir together flour, salt, and yeast; add carrot juice. Using a wooden spoon or your hands, mix until a wet, sticky dough is formed, about 30 seconds. If it's not really sticky to the touch, add another tablespoon or two of water. Add currants and walnuts and mix until incorporated. Cover bowl and let stand until surface is dotted with bubbles and dough is more than doubled in size.",
+      "timer_min": 900
+    },
+    {
+      "step_number": 2,
+      "title": "Shape the dough",
+      "instruction": "Generously dust work surface with flour. Using a bowl scraper or rubber spatula, scrape dough out of bowl in one piece. Using floured hands or a bowl scraper, lift edges of dough in toward center. Tuck in edges of dough to make a round.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Second rise",
+      "instruction": "Place a clean kitchen towel on work surface. Generously dust towel with flour and sprinkle with cumin seeds. Gently place dough on towel, seam side-down. If dough is tacky, dust top lightly with flour. Fold the ends of the towel loosely over dough to cover and place in a warm, draft-free spot to rise for 1 to 2 hours. Dough is ready when it is almost doubled in size and holds an impression when gently poked with a finger. If it springs back, let rise 15 minutes more.",
+      "timer_min": 90
+    },
+    {
+      "step_number": 4,
+      "title": "Preheat oven and pot",
+      "instruction": "One half hour before the end of the second rise, preheat oven to 450 degrees with a rack set in bottom third of oven. Place a covered 4 1/2-to-5 1/2-quart cast-iron, high-quality all-ceramic, or enameled cast-iron (with plastic handle removed and screw hole plugged with aluminum foil) in the center of rack.",
+      "timer_min": 30
+    },
+    {
+      "step_number": 5,
+      "title": "Bake covered",
+      "instruction": "Using pot holders, very carefully remove preheated pot from oven and uncover. Unfold towel and quickly but gently invert dough into pot, seam side-up. Cover pot, return to oven, and bake for 25 minutes.",
+      "timer_min": 25
+    },
+    {
+      "step_number": 6,
+      "title": "Bake uncovered and cool",
+      "instruction": "Uncover and continue baking until bread is a deep chestnut color, 15 to 20 minutes more. Using a heatproof spatula or pot holders, carefully lift bread out of pot and place it on a rack; let cool completely.",
+      "timer_min": 20
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Recipe from Jim Lahey's \"My Bread\" cookbook.",
+    "Dough should be very wet and sticky; add more water if needed.",
+    "The long fermentation (12–18 hours) develops flavor and texture; don't rush this step.",
+    "Dough is properly risen when it holds an impression and doesn't spring back immediately.",
+    "Use a Dutch oven or quality covered pot to create steam for a crispy crust.",
+    "Remove plastic handles from cast-iron cookware and plug holes with aluminum foil before heating.",
+    "Bread is done when it reaches a deep chestnut color."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,222 @@
+{
+  "id": "colorful-chorizo-bean-stew-with-fresh-herbs-and-apple",
+  "slug": "colorful-chorizo-bean-stew-with-fresh-herbs-and-apple",
+  "title": "Colorful Chorizo-Bean Stew with Fresh Herbs and Apple",
+  "original_title": "Bunter Chorizo-Bohnen-Eintopf mit frischen Kräutern und Apfel",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094945_004.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A hearty one-pot stew combining chorizo, white beans, and fresh vegetables enhanced with herbs and apple. Served with crispy toasted whole grain baguette slices.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 15,
+  "total_time_min": 35,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "chorizo",
+    "beans",
+    "stew",
+    "one-pot",
+    "herbs",
+    "apple",
+    "comfort-food"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/colorful-chorizo-bean-stew-with-fresh-herbs-and-apple.webp",
+    "thumb_url": "images/recipes/thumbs/colorful-chorizo-bean-stew-with-fresh-herbs-and-apple.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot",
+    "Oven",
+    "Baking sheet",
+    "Parchment paper"
+  ],
+  "ingredients": [
+    {
+      "name": "onion",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic clove",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bell pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "diced into 1cm pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "apple",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "diced into 1cm pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chorizo",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "diced",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsley",
+      "quantity": null,
+      "unit": "handful",
+      "preparation": "finely chopped with stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "rosemary",
+      "quantity": null,
+      "unit": "handful",
+      "preparation": "leaves picked and finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "canned diced tomatoes",
+      "quantity": 2.0,
+      "unit": "can",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "canned white beans",
+      "quantity": 2.0,
+      "unit": "can",
+      "preparation": "with liquid",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "beef broth seasoning packet",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "whole grain baguette roll",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat and prepare aromatics",
+      "instruction": "Preheat oven to 200°C (180°C convection). Peel onion and garlic clove, then finely dice both.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare bell pepper and apple",
+      "instruction": "Quarter bell pepper and remove seeds, then dice into approximately 1cm pieces. Quarter apple, remove core, and dice into 1cm pieces.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Chop fresh herbs",
+      "instruction": "Finely chop parsley leaves and stems together. Strip rosemary leaves from stems and chop finely.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Build the stew",
+      "instruction": "Heat 1 tablespoon olive oil in a medium pot over medium heat. Add onion, bell pepper, apple, and chorizo; sauté for 2-3 minutes. Stir in diced garlic, then deglaze with canned tomatoes and white beans with their liquid. Stir in beef broth seasoning packet. Simmer gently for about 5 minutes, adding water if needed to reach desired consistency.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Toast the bread",
+      "instruction": "Slice baguette roll in half lengthwise. Brush cut surfaces with remaining 1 tablespoon olive oil. Place on parchment-lined baking sheet and toast in oven for 4-5 minutes until golden and crispy. Slice into 2cm thick diagonal pieces.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Stir fresh herbs into the stew. Season with salt and black pepper to taste. Serve in bowls with toasted bread slices on the side.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 743,
+    "protein_g": 29.8,
+    "carbs_g": 75.8,
+    "fat_g": 31.9,
+    "fiber_g": 19.0,
+    "salt_g": 5.0
+  },
+  "tips": [
+    "The apple adds subtle sweetness that balances the chorizo's spiciness",
+    "Add water if the stew becomes too thick during simmering",
+    "This stew can be prepared ahead and reheated gently before serving"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

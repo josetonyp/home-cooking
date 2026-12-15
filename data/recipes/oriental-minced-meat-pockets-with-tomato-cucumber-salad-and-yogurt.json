@@ -1,0 +1,38 @@
+{
+  "id": "oriental-minced-meat-pockets-with-tomato-cucumber-salad-and-yogurt",
+  "slug": "oriental-minced-meat-pockets-with-tomato-cucumber-salad-and-yogurt",
+  "title": "Oriental Minced Meat Pockets with Tomato-Cucumber Salad and Yogurt",
+  "original_title": "Orientalische Hackfleischtaschen mit Tomaten-Gurken-Salat und Joghurt",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_152836.pdf",
+  "source_type": "meal_kit_card",
+  "description": "Filled puff pastry pockets with a succulent and fruity filling of ground beef and dried apricots, refined with delicious oriental spices and fresh parsley. Served with a light tomato-cucumber salad and creamy yogurt.",
+  "servings": 4,
+  "prep_time_min": 30,
+  "cook_time_min": 10,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Middle Eastern",
+  "tags": [
+    "beef",
+    "puff pastry",
+    "apricots",
+    "oriental"
+  ],
+  "allergens": [
+    "gluten"
+  ],
+  "image": {
+    "url": "images/recipes/oriental-minced-meat-pockets-with-tomato-cucumber-salad-and-yogurt.webp",
+    "thumb_url": "images/recipes/thumbs/oriental-minced-meat-pockets-with-tomato-cucumber-salad-and-yogurt.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [],
+  "ingredients": [],
+  "steps": [],
+  "nutrition_per_serving": null,
+  "tips": [],
+  "needs_review": true,
+  "review_notes": "Cross-scan mismatch: title and description reference a minced meat and apricot-filled pastry recipe, but provided ingredients and steps are for a basil-walnut risotto with mushrooms. The actual meat pastry recipe is missing."
+}

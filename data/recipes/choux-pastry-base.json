@@ -1,0 +1,134 @@
+{
+  "id": "choux-pastry-base",
+  "slug": "choux-pastry-base",
+  "title": "Choux Pastry Base",
+  "original_title": "Cream Choux",
+  "source_language": "en",
+  "source_file": "EN_OCR_1_N2023-02-27_231946.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A light and airy pastry base made with the classic choux method. This versatile dough puffs up beautifully in the oven and can be filled with sweet cream or savory fillings. Essential technique for profiteroles, éclairs, and other French pastries.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 25,
+  "total_time_min": 55,
+  "difficulty": "medium",
+  "category": "dessert",
+  "cuisine": "French",
+  "tags": [
+    "choux",
+    "pastry",
+    "pâte à choux",
+    "light",
+    "vegetarian"
+  ],
+  "allergens": [
+    "eggs",
+    "dairy",
+    "gluten"
+  ],
+  "image": {
+    "url": "images/recipes/choux-pastry-base.webp",
+    "thumb_url": "images/recipes/thumbs/choux-pastry-base.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Saucepan",
+    "Mixing spoon",
+    "Piping bag",
+    "Baking sheet",
+    "Oven"
+  ],
+  "ingredients": [
+    {
+      "name": "water",
+      "quantity": 66.67,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "butter",
+      "quantity": 25.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "all-purpose flour",
+      "quantity": 41.67,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "eggs",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Warm water, butter and salt",
+      "instruction": "In a saucepan, warm water, butter, and salt until the mixture comes to a boil.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 2,
+      "title": "Add flour",
+      "instruction": "Remove from heat and add all the flour at once. Mix thoroughly until the mixture forms a ball of dough.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 3,
+      "title": "Cool the dough",
+      "instruction": "Allow the dough to cool for 5 to 10 minutes.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 4,
+      "title": "Add eggs",
+      "instruction": "Add the eggs one by one, mixing thoroughly between each addition to ensure the egg is fully absorbed by the dough before adding the next.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare for baking",
+      "instruction": "Transfer the dough to a piping bag. Grease an aluminum baking tray with butter and flour. Pipe small, regular-sized balls of dough onto the tray, spacing them apart.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Bake the choux",
+      "instruction": "Bake at 220°C for 20–25 minutes. Do not open the oven during the first 10 minutes of baking, as this may cause the puffs to collapse.",
+      "timer_min": 23
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "The choux can be filled with sweet creams in various flavors (coffee, chocolate, vanilla, rose, fruits) or chocolate mousse.",
+    "The same base can be used for savory applications with vegetables inside.",
+    "Ensure each egg is fully incorporated before adding the next one for best results."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

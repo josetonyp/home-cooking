@@ -1,0 +1,171 @@
+{
+  "id": "cornbread",
+  "slug": "cornbread",
+  "title": "Cornbread",
+  "original_title": "Cornbread Recipe",
+  "source_language": "en",
+  "source_file": "English_OCR_1_12023-02-27_232258.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A super moist, buttery cornbread with a fluffy centre and crisp edges. This classic American recipe is straightforward and delivers a tender, golden-brown cornbread perfect as a side dish.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 20,
+  "total_time_min": 30,
+  "difficulty": "easy",
+  "category": "side",
+  "cuisine": "American",
+  "tags": [
+    "cornbread",
+    "quick",
+    "buttery",
+    "comfort food"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy",
+    "eggs"
+  ],
+  "image": {
+    "url": "images/recipes/cornbread.webp",
+    "thumb_url": "images/recipes/thumbs/cornbread.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "9-inch cast iron skillet or 9-inch square baking dish",
+    "Large bowl",
+    "Whisk",
+    "Oven mitts",
+    "Toothpick"
+  ],
+  "ingredients": [
+    {
+      "name": "unsalted butter",
+      "quantity": 0.17,
+      "unit": "cup",
+      "preparation": "melted",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "all-purpose flour",
+      "quantity": 0.33,
+      "unit": "cup",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "yellow cornmeal",
+      "quantity": 0.33,
+      "unit": "cup",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sugar",
+      "quantity": 0.33,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": true,
+      "pantry_staple": true
+    },
+    {
+      "name": "baking powder",
+      "quantity": 0.67,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": true,
+      "pantry_staple": true
+    },
+    {
+      "name": "baking soda",
+      "quantity": 0.17,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": 0.17,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "buttermilk",
+      "quantity": 0.5,
+      "unit": "cup",
+      "preparation": "shake before measuring",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggs",
+      "quantity": 0.67,
+      "unit": "pcs",
+      "preparation": "large",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat and prepare pan",
+      "instruction": "Preheat the oven to 200°C (400°F) and position a rack in the middle. Lightly grease a 9-inch cast iron skillet or 9-inch square baking dish with butter and place into the oven to heat up. Alternatively for cast iron skillets, heat the melted butter in the skillet over medium heat on the stovetop, then turn heat off and allow the butter to cool slightly before adding to the batter.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Mix dry ingredients",
+      "instruction": "In a large bowl, whisk together the flour, cornmeal, sugar, baking powder (if using), baking soda and salt.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Combine wet and dry ingredients",
+      "instruction": "Make a well in the centre of the dry ingredients and add the buttermilk and eggs. Mix together well to combine, then add in the slightly cooled melted butter. Mix again until just combined, being careful not to overmix.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Pour into hot pan",
+      "instruction": "Carefully remove your hot pan or dish from the oven using oven mitts, and pour the batter into the hot skillet or dish.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Bake and cool",
+      "instruction": "Bake until the cornbread begins to brown on top and a toothpick inserted in the centre comes out clean, about 20–23 minutes. Allow to cool for about 10 minutes before slicing and serving.",
+      "timer_min": 23
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 186,
+    "protein_g": 4,
+    "carbs_g": 20,
+    "fat_g": 10,
+    "fiber_g": 1,
+    "salt_g": 0.47
+  },
+  "tips": [
+    "If you don't have buttermilk, make your own by adding 1 tablespoon of white vinegar or fresh lemon juice to 1 cup of room temperature milk. Mix and let sit for 5 minutes. Prepare this before starting the recipe.",
+    "Don't overmix the batter—mix only until ingredients are just combined for the fluffiest cornbread.",
+    "For extra flavour, you can substitute bacon drippings for the butter.",
+    "The hot pan is essential—it creates the crispy exterior and sizzling sound as the batter hits the heat."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

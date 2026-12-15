@@ -1,0 +1,225 @@
+{
+  "id": "coconut-sweet-potato-curry-with-cashews-and-dried-apricots-served-with-rice",
+  "slug": "coconut-sweet-potato-curry-with-cashews-and-dried-apricots-served-with-rice",
+  "title": "Coconut Sweet Potato Curry with Cashews and Dried Apricots, Served with Rice",
+  "original_title": "Kokos-Süßkartoffel-Curry mit Cashews und getrockneten Aprikosen, dazu Reis",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_160455_005.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A vibrant vegan curry that shines with a beautiful golden hue. Creamy coconut milk sauce infused with yellow curry paste combines with sweet potato, dried apricots, and paprika. Served over jasmine rice and topped with roasted cashews, scallion greens, and aromatic Thai basil with fresh lime wedges.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 20,
+  "total_time_min": 25,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Thai",
+  "tags": [
+    "vegan",
+    "vegetarian",
+    "coconut",
+    "curry",
+    "sweet potato",
+    "rice",
+    "quick",
+    "cashews",
+    "dairy-free"
+  ],
+  "allergens": [
+    "nuts",
+    "sulfites"
+  ],
+  "image": {
+    "url": "images/recipes/coconut-sweet-potato-curry-with-cashews-and-dried-apricots-served-with-rice.webp",
+    "thumb_url": "images/recipes/thumbs/coconut-sweet-potato-curry-with-cashews-and-dried-apricots-served-with-rice.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large pan",
+    "Small pan",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "jasmine rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sweet potatoes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and cubed (1cm pieces)",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bell peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "yellow, halved, deseeded and thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "scallions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "white part finely chopped, green part thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cashews",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "raw, unsalted",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "dried apricots",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yellow curry paste",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "use 1/2 package, or full package for extra heat",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut milk",
+      "quantity": 400.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "limes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "untreated, for juice and wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "Thai basil",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "leaves only, stripped from stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 1.5,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 900.0,
+      "unit": "ml",
+      "preparation": "800ml for rice, 100ml for curry",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook rice",
+      "instruction": "Bring 800ml lightly salted water to a boil in a medium pot with lid. Rinse rice in a sieve under cold water until water runs clear. Add rice to boiling water, cover, and cook on lowest heat for 10-12 minutes until water is absorbed and rice is tender. Remove from heat and let stand covered for 5 more minutes.",
+      "timer_min": 17
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare vegetables",
+      "instruction": "Peel and cube sweet potatoes into approximately 1cm pieces. Halve peppers, remove seeds and membranes, and slice thinly. Finely chop the white part of scallions and thinly slice the green part.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Fry vegetables",
+      "instruction": "Heat 1-2 tablespoons vegetable oil in a large pan over medium heat. Add sweet potato cubes, pepper slices, and chopped scallion whites. Fry for 4-6 minutes, stirring occasionally.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Toast cashews",
+      "instruction": "Toast cashews in a small pan over medium heat without added fat for 1-2 minutes until golden brown. Watch carefully as they can brown quickly. Transfer to a plate to cool.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 5,
+      "title": "Cook curry",
+      "instruction": "Add dried apricots, 1/2 of the yellow curry paste, coconut milk, and 100ml water to the pan with fried vegetables. Simmer gently over low heat for 10-12 minutes until sweet potatoes are tender. Season to taste with salt and pepper. Add more water if needed for desired consistency. Tip: for a spicier curry, use the full package of curry paste instead of half.",
+      "timer_min": 11
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Cut limes into wedges. Strip Thai basil leaves from stems. Divide rice among serving plates, top with curry. Garnish with toasted cashews, reserved scallion greens, and Thai basil leaves. Serve with lime wedges on the side.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 888,
+    "protein_g": 15.9,
+    "carbs_g": 133.5,
+    "fat_g": 30.1,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "For extra heat, use the full package of yellow curry paste instead of half.",
+    "For best results, rinse the jasmine rice thoroughly until the water runs clear to remove excess starch."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}
