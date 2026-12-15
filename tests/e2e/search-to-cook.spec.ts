@@ -121,13 +121,16 @@ test("the wife opens the app and cooks step 2 of a curry", async ({ page, baseUR
   await expect(page.locator('[data-testid="sm-empty"]')).toBeVisible();
   step("clear_list_empties_the_tab");
 
-  // --- STEP 17: back to Search, tap the Vegetarian diet chip, verify the
-  // result count drops and that no meat/fish card is visible.
+  // --- STEP 17: back to Search, open the collapsed Filters panel, tap the
+  // Vegetarian diet chip, verify the result count drops.
   await page.click('[data-testid="tab-search"]');
   await expect(page.locator("#screen-search")).toBeVisible();
   const totalBefore = parseInt(
     (await page.locator('[data-testid="results-summary"]').textContent() || "0").match(/(\d+)/)?.[1] || "0",
     10);
+  // Filters area starts collapsed; expand it so the chips become interactive.
+  await page.click('[data-testid="filter-toggle"]');
+  await expect(page.locator('[data-testid="filter-panel"]')).toBeVisible();
   await page.click('[data-testid="chip-diet-vegetarian"]');
   const vegOnly = parseInt(
     (await page.locator('[data-testid="results-summary"]').textContent() || "0").match(/(\d+)/)?.[1] || "0",

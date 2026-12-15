@@ -201,6 +201,12 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
     }
   }
 
+  let filtersOpen = false;    // collapsed by default; auto-opens when a filter is active
+
+  function activeFilterCount() {
+    return dietSet.size + cuisineSet.size;
+  }
+
   function refresh() {
     const results = filteredResults();
     const { byDiet, byCuisine } = facetCounts(index, {
@@ -215,6 +221,16 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
     updateBatchBtn();
     addBatchBtn.hidden = !selectMode;
     resultsSummary.textContent = `${results.length} recipe${results.length === 1 ? "" : "s"}`;
+
+    // If a filter is active, keep the panel open — otherwise the counts shown
+    // on the chips and the current filtered result are invisible to the shopper.
+    if (activeFilterCount() > 0) filtersOpen = true;
+
+    const n = activeFilterCount();
+    filterToggle.textContent = n > 0 ? `Filters · ${n} active` : "Filters";
+    filterToggle.setAttribute("aria-expanded", filtersOpen ? "true" : "false");
+    filterToggle.dataset.active = String(n);
+    filtersPanel.hidden = !filtersOpen;
   }
 
   input.addEventListener("input", () => {
@@ -227,6 +243,28 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
     onClick: () => { dietSet.clear(); cuisineSet.clear(); refresh(); },
   }, "Clear filters");
 
+  const filterToggle = el("button", {
+    type: "button",
+    class: "filter-toggle",
+    id: "filter-toggle",
+    dataset: { testid: "filter-toggle" },
+    "aria-controls": "filter-panel",
+    "aria-expanded": "false",
+    onClick: () => { filtersOpen = !filtersOpen; refresh(); },
+  }, "Filters");
+
+  const filtersPanel = el("div", {
+    class: "filters",
+    id: "filter-panel",
+    dataset: { testid: "filter-panel" },
+    hidden: true,
+  }, [
+    el("div", { class: "filter-label" }, [el("span", {}, "Diet"), clearFiltersBtn]),
+    dietRow,
+    el("div", { class: "filter-label" }, "Country"),
+    cuisineRow,
+  ]);
+
   const outstanding = supermarket.size();
 
   const screen = el("section", { class: "screen screen-search", id: "screen-search" }, [
@@ -235,13 +273,8 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
       selectToggle,
     ]),
     input,
-    el("div", { class: "filters" }, [
-      el("div", { class: "filter-label" }, [el("span", {}, "Diet"), clearFiltersBtn]),
-      dietRow,
-      el("div", { class: "filter-label" }, "Country"),
-      cuisineRow,
-      resultsSummary,
-    ]),
+    el("div", { class: "filter-header" }, [filterToggle, resultsSummary]),
+    filtersPanel,
     list,
     addBatchBtn,
     navBar("search", { outstanding, onSelect: onSelectTab }),
