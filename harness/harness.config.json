@@ -1,0 +1,38 @@
+{
+  "_what_this_is": [
+    "The stack-specific half of the harness, in one file.",
+    "ci.py is the step ladder; every command it runs lives here.",
+    "",
+    "home-cooking uses the http driver — the PWA is a static site served by",
+    "python -m http.server, and the E2E drives it through Playwright.",
+    "",
+    "static: ast check that assets/js/sim/ never touches the DOM.",
+    "unit:   combined pytest (python pipeline) + node:test (sim modules).",
+    "        UNIT_COUNT=<n> is the authoritative marker the gate reads.",
+    "e2e:    the Playwright spec at tests/e2e/search-to-cook.spec.ts emits",
+    "        'E2E_PASSED steps=<n>' on success; harness/e2e.py parses it."
+  ],
+  "static": "python3 scripts/check_sim_purity.py",
+  "unit": "python3 scripts/run_unit.py",
+  "unit_count_pattern": "UNIT_COUNT=(\\d+)",
+  "driver": "http",
+  "e2e_timeout_s": 180,
+  "http": {
+    "start": "python3 -m http.server {port} --bind 127.0.0.1",
+    "health_path": "/",
+    "health_contains": "Home Cooking",
+    "boot_timeout_s": 15
+  },
+  "cli": {
+    "invoke": "",
+    "smoke_args": "",
+    "smoke_contains": ""
+  },
+  "library": {
+    "import_check": ""
+  },
+  "browser": {
+    "install_check": "npx playwright --version",
+    "install_hint": "npm install && npx playwright install chromium"
+  }
+}

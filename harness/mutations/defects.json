@@ -1,0 +1,76 @@
+{
+  "_what_this_is": [
+    "Seven deliberate defects injected into real source on a throwaway copy.",
+    "Each must make the gate go RED. One that escapes is a class of bug that",
+    "can currently merge without anybody reading the diff.",
+    "",
+    "THIS FILE IS PROTECTED. A builder that can edit its own defect set can",
+    "pass it by removing the defect that catches them.",
+    "",
+    "Observed catching-rung distribution (from the real run):",
+    "  M1  pipeline drops a recipe              -> unit  (test asserts count=5)",
+    "  M2  scaling ignores the factor           -> unit  (sim unit test)",
+    "  M3  search card click is dead            -> e2e   (UI-only defect)",
+    "  M4  cooking state advance stuck          -> unit  (sim unit test)",
+    "  M5  pipeline drops thumb_url             -> unit  (index-shape test)",
+    "  M6  pipeline strips needs_review         -> unit  (index-shape test)",
+    "  M7  search ignores original_title        -> HOLDOUT (karrykylling)",
+    "",
+    "M7 is the one defect that ONLY the holdout sees — proof the holdout",
+    "catches a shape of bug nothing below the independence line can. If a",
+    "future unit test grows to cover original_title ranking directly, replace",
+    "M7 with a different holdout-only defect."
+  ],
+
+  "defects": [
+    {
+      "id": "pipeline-silently-skips-a-recipe",
+      "file": "scripts/build_index.py",
+      "find": "        summaries.append(summarize(recipe))",
+      "replace": "        if path.name != 'classic-cheesecake.json': summaries.append(summarize(recipe))",
+      "why": "pipeline ships a smaller catalog without telling anyone; seen in production as 'a recipe disappeared after an unrelated commit'"
+    },
+    {
+      "id": "scaling-ignores-the-factor",
+      "file": "assets/js/sim/scaling.mjs",
+      "find": "  const scaled = quantity * factor;",
+      "replace": "  const scaled = quantity * 1;",
+      "why": "an output made constant — the quantity is right at base servings and a lie everywhere else; the UI widget still changes the number on screen so it feels like it worked"
+    },
+    {
+      "id": "search-card-click-does-nothing",
+      "file": "assets/js/ui/search-screen.mjs",
+      "find": "              onClick: () => onOpen(r.slug),",
+      "replace": "              onClick: () => undefined,",
+      "why": "classic UI-dead-click — the card renders, the hover works, the tap registers, nothing navigates; unit tests of the sim never see it because it is DOM wiring, which is exactly why the E2E rung has to exist"
+    },
+    {
+      "id": "cooking-state-advance-never-moves",
+      "file": "assets/js/sim/cooking-state.mjs",
+      "find": "    state.currentIndex += 1;",
+      "replace": "    state.currentIndex += 0;",
+      "why": "the Next-Step button appears to tap but the counter never moves; the wife is stuck on step 1 forever. A classic off-by-one-at-a-boundary"
+    },
+    {
+      "id": "pipeline-drops-the-thumb-url",
+      "file": "scripts/build_index.py",
+      "find": "    summary[\"thumb_url\"] = thumb",
+      "replace": "    summary[\"thumb_url\"] = \"\"",
+      "why": "Search cards render a broken image icon; MISSION invariant #3 (every recipe has a photo) violated at the catalog boundary. Loaders succeed, the browser shows a torn-paper glyph"
+    },
+    {
+      "id": "pipeline-silently-strips-needs-review",
+      "file": "scripts/build_index.py",
+      "find": "    \"needs_review\",",
+      "replace": "    \"id\",  # duplicate: needs_review dropped",
+      "why": "cross-scan defects (like the Bibimbap card) stop being flagged — the factory ships bad recipes without the needs-review badge. The holdout's uniqueness/title scenario still passes; only a check that actually reads needs_review catches this"
+    },
+    {
+      "id": "pipeline-drops-original-title-from-index",
+      "file": "scripts/build_index.py",
+      "find": "    \"original_title\",",
+      "replace": "    \"unused_slot\",",
+      "why": "The wife remembers 'karrykylling' but not 'Fruity Curry Chicken'. Stripping original_title from the index means non-English searches return nothing — the catalog becomes English-only without anyone editing a sim module. Unit index-shape tests only assert thumb_url/ingredient_names/needs_review are present; sim unit tests never load the real index; the E2E searches 'chicken' which matches via title + tags. Only the holdout's Danish-original search catches it. This is the mutation M7 was promoted to — the previous version targeted sim/search.mjs, which the holdout's duplicated search algorithm bypassed."
+    }
+  ]
+}
