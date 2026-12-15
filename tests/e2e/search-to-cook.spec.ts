@@ -177,6 +177,27 @@ test("the wife opens the app and cooks step 2 of a curry", async ({ page, baseUR
   expect(page.url()).toMatch(/#\/recipe\//);
   step("browser_forward_restores_recipe");
 
+  // --- STEP 22: enter Cooking Mode, confirm stepwise is the default and
+  // the counter shows step 1.
+  await page.click("#start-cooking");
+  await expect(page.locator("#screen-cooking")).toBeVisible();
+  await expect(page.locator('[data-testid="step-counter"]')).toHaveAttribute("data-index", "0");
+  step("cooking_default_stepwise");
+
+  // --- STEP 23: toggle to the all-steps view, verify every step is now
+  // rendered on one page.
+  await page.click('[data-testid="cook-mode-toggle"]');
+  await expect(page.locator('[data-testid="all-steps"]')).toBeVisible();
+  const stepCards = await page.locator('[data-testid="step-card"]').count();
+  expect(stepCards).toBeGreaterThan(1);
+  step("cooking_all_steps_visible");
+
+  // --- STEP 24: toggle back to stepwise — one step at a time returns.
+  await page.click('[data-testid="cook-mode-toggle"]');
+  await expect(page.locator('[data-testid="step-counter"]')).toBeVisible();
+  await expect(page.locator('[data-testid="all-steps"]')).toHaveCount(0);
+  step("cooking_back_to_stepwise");
+
   // Final marker — the gate greps for exactly this format
   // eslint-disable-next-line no-console
   console.log(`E2E_PASSED steps=${steps.length}`);
