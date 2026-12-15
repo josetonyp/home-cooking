@@ -492,3 +492,63 @@ button.secondary {
 .results-summary { margin: 0; }
 .filter-header .results-summary { margin-left: auto; }
 .filters[hidden] { display: none; }
+
+/* ============================================================
+   RESPONSIVE: wider viewports get wider content and more
+   recipe cards per row. Mobile-first stays the default above.
+   ============================================================ */
+
+/* ---- Tablet ---- */
+@media (min-width: 720px) {
+  :root { --max-width: 960px; }
+
+  .recipe-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Vertical card layout at this size — image on top, meta below */
+  .recipe-card-btn,
+  .recipe-card-selected .recipe-card-btn {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+  }
+  .recipe-card-btn .thumb {
+    width: 100%;
+    height: 180px;
+    aspect-ratio: 3 / 2;
+  }
+  .recipe-card-check { grid-column: 1; margin: 0.5rem; }
+}
+
+/* ---- Small desktop ---- */
+@media (min-width: 1080px) {
+  :root { --max-width: 1180px; }
+
+  .recipe-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Side-by-side aisle groups in the Supermarket on wider screens */
+  .sm-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---- Big desktop ---- */
+@media (min-width: 1400px) {
+  :root { --max-width: 1440px; }
+
+  .recipe-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .sm-groups {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Filter area stays collapsible at every viewport width — the filter-toggle
+ * button is never hidden and nothing in the media queries above opens the
+ * panel on resize. Verified: at all three breakpoints the panel starts
+ * closed and only opens on user tap or when a filter is active.
+ */
