@@ -1,0 +1,214 @@
+{
+  "id": "red-chicken-curry-with-peanut-butter-on-glass-noodles-with-carrot-beetroot-salad",
+  "slug": "red-chicken-curry-with-peanut-butter-on-glass-noodles-with-carrot-beetroot-salad",
+  "title": "Red Chicken Curry with Peanut Butter on Glass Noodles with Carrot-Beetroot Salad",
+  "original_title": "Rotes Hähnchencurry mit Erdnussbutter auf Glasnudeln mit Karotten-Bete-Salat",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-07-01_213754_004.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Thai red curry with chicken thigh pieces and peanut butter served over glass noodles, with a fresh grated carrot and beetroot salad garnished with coriander.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 15,
+  "total_time_min": 35,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Thai",
+  "tags": [
+    "chicken",
+    "curry",
+    "peanut",
+    "noodles",
+    "quick",
+    "asian",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "allergens": [
+    "peanuts"
+  ],
+  "image": {
+    "url": "images/recipes/red-chicken-curry-with-peanut-butter-on-glass-noodles-with-carrot-beetroot-salad.webp",
+    "thumb_url": "images/recipes/thumbs/red-chicken-curry-with-peanut-butter-on-glass-noodles-with-carrot-beetroot-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Small pot",
+    "Medium pan",
+    "Vegetable peeler",
+    "Box grater",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "glass noodles",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chicken thigh fillets",
+      "quantity": 6.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red curry paste",
+      "quantity": null,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut milk",
+      "quantity": 400.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "peanut butter",
+      "quantity": null,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "beetroot",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrot",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coriander",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "fresh",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 3.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Sear the chicken",
+      "instruction": "Boil enough salted water for the noodles in a small pot. Pat the chicken dry, cut into 2-3cm pieces, and season with 1 pinch each of salt and pepper. Sear the chicken in a medium pan with 1 tbsp vegetable oil over medium-high heat for 2-3 minutes, turning occasionally.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 2,
+      "title": "Cook the noodles",
+      "instruction": "Add the noodles to the boiling water, remove the pot from heat, and let the noodles cook through for 3-5 minutes. Drain into a sieve, rinse with cold water, and drain well. Tip: To make further processing easier, optionally cut the noodles 1-2 times with clean scissors.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare the curry",
+      "instruction": "Add about 1/3 of the curry paste to the chicken in the pan and cook for about 1 minute, then stir in the coconut milk, peanut butter, and 1 tbsp sugar. Add more curry paste to taste if desired, and simmer the curry gently over low heat for 6-8 minutes.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 4,
+      "title": "Grate the vegetables",
+      "instruction": "Peel the beetroot and grate coarsely with a box grater (wear gloves and an apron to avoid staining). Peel the carrot if desired and grate coarsely as well.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare the salad",
+      "instruction": "Mix the grated beetroot and carrot with 1 tbsp vegetable oil, 1.5 tbsp vinegar, and 1 pinch of salt. Roughly chop the coriander with stems.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Just before serving, mix half of the coriander into the salad. Distribute the noodles onto deep plates and arrange the curry on top. Garnish with the carrot-beetroot salad and remaining coriander and serve.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 1014,
+    "protein_g": 37.8,
+    "carbs_g": 68.5,
+    "fat_g": 65.2,
+    "fiber_g": 7.8,
+    "salt_g": 3.5
+  },
+  "tips": [
+    "Wear gloves when grating beetroot to avoid staining.",
+    "Optionally cut the noodles shorter with clean scissors for easier handling.",
+    "Adjust the spiciness by adding more curry paste to taste."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

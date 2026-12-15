@@ -1,0 +1,248 @@
+{
+  "id": "mushroom-porcini-risotto-with-tricolor-beet-salad",
+  "slug": "mushroom-porcini-risotto-with-tricolor-beet-salad",
+  "title": "Mushroom Porcini Risotto with Tricolor Beet Salad",
+  "original_title": "Champignon-Steinpilz-Risotto mit Salat von dreierlei Bete",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-03-07_151027.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A creamy and rustic mushroom risotto enriched with fresh button mushrooms and dried porcini mushrooms, served alongside a vibrant and crunchy tricolor beet salad made from red, yellow, and Chioggia beets. The umami-rich porcini and sautéed mushrooms create a deeply satisfying main course.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 30,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Italian",
+  "tags": [
+    "risotto",
+    "mushrooms",
+    "porcini",
+    "beets",
+    "vegetarian",
+    "creamy"
+  ],
+  "allergens": [
+    "dairy",
+    "eggs"
+  ],
+  "image": {
+    "url": "images/recipes/mushroom-porcini-risotto-with-tricolor-beet-salad.webp",
+    "thumb_url": "images/recipes/thumbs/mushroom-porcini-risotto-with-tricolor-beet-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pan",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Kitchen grater"
+  ],
+  "ingredients": [
+    {
+      "name": "brown mushrooms",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "cleaned and thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsley",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "leaves and stems separated, finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth seasoning",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "dissolved in 1.5L hot water",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "risotto rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "porcini powder",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red beets",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and coarsely grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yellow beets",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and coarsely grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "Chioggia beets",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and coarsely grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hard cheese",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "finely grated",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "butter",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 3.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Clean the mushrooms if needed and slice thinly. Peel the onions and garlic, then finely dice them. Pluck the parsley leaves and finely chop both leaves and stems separately, keeping them apart. Dissolve the vegetable broth seasoning in 1.5L of hot water.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Fry mushrooms",
+      "instruction": "Heat 1 tablespoon olive oil in a large pan over high heat. Add the sliced mushrooms, diced onions, garlic, and parsley stems, then fry for approximately 5 minutes until golden brown. Season with salt and pepper to taste.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Cook risotto",
+      "instruction": "Add the risotto rice and porcini powder to the pan and toast for about 1 minute. Then gradually add the hot vegetable broth while stirring constantly to prevent sticking. Continue stirring for 18-20 minutes until the broth is used up and the rice is al dente. Add more water if needed.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare salad",
+      "instruction": "Meanwhile, peel the beets and coarsely grate them with a kitchen grater. Tip: wear kitchen gloves and an apron when handling red beets as they stain easily. Mix the grated beets with 3-4 tablespoons vinegar, 1-2 teaspoons sugar, and season with salt and pepper to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Grate cheese",
+      "instruction": "Finely grate the hard cheese using a kitchen grater.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Finish risotto",
+      "instruction": "Stir the grated cheese and 1 tablespoon butter into the risotto until well combined. Divide the risotto onto plates, garnish with the reserved chopped parsley leaves as desired, and serve alongside the tricolor beet salad.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 631,
+    "protein_g": 17.69,
+    "carbs_g": 110.3,
+    "fat_g": 12.2,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wear kitchen gloves when preparing red beets to prevent staining your hands",
+    "Stir the risotto constantly during cooking to achieve the characteristic creamy texture",
+    "The tricolor beet salad provides a beautiful visual contrast and fresh crunch to balance the rich, creamy risotto"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,215 @@
+{
+  "id": "chicken-stroganoff-with-mushrooms-and-carrots",
+  "slug": "chicken-stroganoff-with-mushrooms-and-carrots",
+  "title": "Chicken Stroganoff with Mushrooms and Carrots",
+  "original_title": "Feines Hähnchen-Stroganoff mit Champignons und Karotten",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091239_005.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A classic stroganoff featuring tender chicken, earthy brown mushrooms, and carrots in a rich, creamy mustard sauce served over fluffy basmati rice. This German-style dish balances savory, slightly tangy flavors with the comfort of a one-plate meal, designed by Marley Spoon.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 30,
+  "total_time_min": 45,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "chicken",
+    "stroganoff",
+    "rice",
+    "mushrooms",
+    "cream",
+    "mustard"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/chicken-stroganoff-with-mushrooms-and-carrots.webp",
+    "thumb_url": "images/recipes/thumbs/chicken-stroganoff-with-mushrooms-and-carrots.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Small pot",
+    "Large frying pan",
+    "Kettle",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "basmati rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "chicken breast",
+      "quantity": 2.0,
+      "unit": "packages",
+      "preparation": "diced",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "brown mushrooms",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "halved if large",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved crosswise and cut lengthwise into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "halved and sliced into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "crème fraîche",
+      "quantity": 2.0,
+      "unit": "cup",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "mustard",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "chicken broth seasoning",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsley",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "finely chopped with stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook the rice",
+      "instruction": "Bring 800ml lightly salted water to a boil in a medium pot with lid. Rinse the rice in a sieve with cold water until the water runs clear. Once boiling, add the rice and cover. Cook on the lowest heat for 10-12 minutes until the water is absorbed and rice is tender. Remove from heat and let rest covered for approximately 5 minutes.",
+      "timer_min": 17
+    },
+    {
+      "step_number": 2,
+      "title": "Cook the carrots",
+      "instruction": "Bring 500ml water to a boil in a kettle. Peel the carrots if needed, halve them crosswise, and cut lengthwise into thin strips. Place in a small pot, cover with hot water, salt lightly, and cook on medium heat for 7-8 minutes until tender-crisp. Drain in a sieve, return to the pot, and season with 1 teaspoon olive oil, salt, and pepper. Keep warm until serving.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Sear the chicken",
+      "instruction": "Pat the chicken dry and toss with 1 tablespoon olive oil and a generous pinch each of salt and pepper. In a large frying pan over high heat, sear the chicken for 1-2 minutes on all sides until browned. Set aside on a plate and cover with another plate or foil. Reserve the pan for the next step.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 4,
+      "title": "Cook the mushrooms and onions",
+      "instruction": "Dissolve the chicken broth seasoning in 400ml hot water. Finely chop the parsley including the stems. Clean the mushrooms if needed and halve any large ones. Peel the onion, halve it, and slice into thin strips. In the same frying pan, heat 1 tablespoon olive oil over high heat. Add the mushrooms and onions and sauté for 3-4 minutes until well browned.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Build the sauce",
+      "instruction": "Reduce the heat to medium. Sprinkle 2 tablespoons flour over the mushrooms and stir well to combine. Add the crème fraîche and simmer gently for about 1 minute. Pour in the prepared chicken broth. Season the sauce with 2 tablespoons mustard, salt, and pepper. Simmer gently for 2-3 minutes to reduce slightly.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Return the seared chicken to the sauce, stir gently to combine, and simmer for 3-4 minutes until cooked through. Fluff the rice with a fork and fold in approximately 3/4 of the chopped parsley. Divide the rice among serving plates, top with the chicken stroganoff, arrange the carrots alongside, and garnish with the remaining parsley. Serve immediately.",
+      "timer_min": 5
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 892,
+    "protein_g": 39.5,
+    "carbs_g": 95.9,
+    "fat_g": 38.1,
+    "fiber_g": 6.5,
+    "salt_g": 2.8
+  },
+  "tips": [
+    "This recipe can be easily scaled to 2 servings by halving all quantities.",
+    "Prepare all ingredients before starting to cook, as the final assembly moves quickly.",
+    "Do not overcook the chicken; sear it quickly initially and simmer gently at the end to keep it tender."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

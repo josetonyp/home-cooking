@@ -1,0 +1,206 @@
+{
+  "id": "halloumi-with-beetroot-borani-and-pearl-couscous-with-dukkah",
+  "slug": "halloumi-with-beetroot-borani-and-pearl-couscous-with-dukkah",
+  "title": "Halloumi with Beetroot Borani and Pearl Couscous with Dukkah",
+  "original_title": "Halloumi auf Rote-Bete-Borani und Perlencouscous mit Dukkah",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-03-07_151027_005.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A Persian-inspired dish named after an ancient queen with a preference for yogurt. This traditional Borani features vibrant pre-cooked beetroot, pearl couscous, fresh dill, zesty lemon, and aromatic dukkah spice, topped with deliciously grilled halloumi cheese.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 20,
+  "total_time_min": 25,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Mediterranean",
+  "tags": [
+    "halloumi",
+    "vegetarian",
+    "Mediterranean",
+    "quick",
+    "couscous",
+    "beetroot",
+    "grilled",
+    "spiced"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/halloumi-with-beetroot-borani-and-pearl-couscous-with-dukkah.webp",
+    "thumb_url": "images/recipes/thumbs/halloumi-with-beetroot-borani-and-pearl-couscous-with-dukkah.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot",
+    "Grill pan or skillet",
+    "Immersion blender with tall vessel",
+    "Citrus press",
+    "Sieve/colander"
+  ],
+  "ingredients": [
+    {
+      "name": "pearl couscous",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "beetroot",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "pre-cooked, diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "peeled and halved",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "lemon",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "halved",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yogurt",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "halloumi",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced into 8 pieces each",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "dill",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "fresh, finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "dukkah spice mix",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare ingredients",
+      "instruction": "In a medium pot, bring sufficient salted water to a boil for the pearl couscous. Coarsely dice the pre-cooked beetroot (wear gloves to avoid staining hands and clothes). Peel and halve the garlic. Halve the lemon and squeeze the juice.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare beetroot Borani",
+      "instruction": "Blend the beetroot with the garlic, 1-2 tablespoons lemon juice, yogurt, and a generous pinch each of salt and pepper in a tall vessel using an immersion blender until smooth. Adjust seasoning to taste with more lemon juice and salt as needed.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Cook pearl couscous",
+      "instruction": "Add the pearl couscous to the boiling water and cook for 8-10 minutes until tender but still slightly firm.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 4,
+      "title": "Wilt spinach",
+      "instruction": "Place the baby spinach in a sieve. Pour the cooked pearl couscous into the sieve so the hot water wilts the spinach. Transfer the spinach and couscous to a bowl or back to the pot, and stir in 2 tablespoons olive oil.",
+      "timer_min": 1
+    },
+    {
+      "step_number": 5,
+      "title": "Fry halloumi",
+      "instruction": "Slice the halloumi into about 8 pieces each and coat all sides with 2 tablespoons olive oil. Fry in a grill pan or regular skillet over medium heat for 2-3 minutes per side until soft and golden brown.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Season and serve",
+      "instruction": "Finely chop the dill with its stems. Season the pearl couscous to taste with 1-2 tablespoons lemon juice, the dukkah spice mix, and salt. Distribute the beetroot Borani onto deep plates, arrange the couscous and halloumi on top, garnish with fresh dill, and serve.",
+      "timer_min": 2
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 919,
+    "protein_g": 39.4,
+    "carbs_g": 100,
+    "fat_g": 41.0,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wear gloves when handling beetroot to avoid staining your hands and clothes.",
+    "The halloumi cheese will soften significantly when cooked but should maintain its shape."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

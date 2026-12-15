@@ -25,8 +25,10 @@ test("the wife opens the app and cooks step 2 of a curry", async ({ page, baseUR
   await expect(page.locator("#screen-search")).toBeVisible();
   step("pin_accepted");
 
-  // --- STEP 3: search for chicken
-  await page.fill("#search-input", "chicken");
+  // --- STEP 3: search by the Danish original title so we deterministically
+  // hit the fruity-curry-chicken seed — its scaling assertion (300 g → 150 g)
+  // depends on this specific recipe.
+  await page.fill("#search-input", "karrykylling");
   const firstCard = page.locator('[data-testid="recipe-card"]').first();
   await expect(firstCard).toBeVisible();
   step("search_matched");

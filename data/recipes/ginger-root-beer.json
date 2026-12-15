@@ -1,0 +1,162 @@
+{
+  "id": "ginger-root-beer",
+  "slug": "ginger-root-beer",
+  "title": "Ginger Root Beer",
+  "original_title": "Gesundheitsgebende Ginger Root Beer Herstellung",
+  "source_language": "de",
+  "source_file": "Ginger Root Beer Herstellung.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A fermented ginger-flavored sparkling beverage made with a water kefir culture, fresh ginger, dried fruits, and lemon. The fermentation process over 1–3 days converts sugars into beneficial compounds while creating natural carbonation.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 0,
+  "total_time_min": 15,
+  "difficulty": "easy",
+  "category": "ferments",
+  "cuisine": "European",
+  "tags": [
+    "fermented",
+    "ginger",
+    "beverage",
+    "water kefir",
+    "probiotic"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/ginger-root-beer.webp",
+    "thumb_url": "images/recipes/thumbs/ginger-root-beer.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Fermentation vessel with 1 liter capacity",
+    "Glass or plastic bottle",
+    "Plastic sieve",
+    "Plastic spoon"
+  ],
+  "ingredients": [
+    {
+      "name": "water",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "ginger root culture",
+      "quantity": 30.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sugar",
+      "quantity": 60.0,
+      "unit": "g",
+      "preparation": "or whole cane sugar",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "molasses",
+      "quantity": 15.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "dried fruits",
+      "quantity": 30.0,
+      "unit": "g",
+      "preparation": "raisins, prunes, or dates; must be unsulfured",
+      "aisle": "pantry",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": 60.0,
+      "unit": "g",
+      "preparation": "freshly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced, organic preferred",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare sugar solution",
+      "instruction": "Fill the fermentation vessel with 1 liter of water at room temperature. Stir in the sugar and molasses until completely dissolved.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Add culture",
+      "instruction": "Add the Ginger-Root culture (30g) to the sugar water without the protective liquid in which it shipped.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Add flavoring",
+      "instruction": "Add the dried fruits, lemon slices, and freshly sliced ginger to the vessel.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Cover loosely",
+      "instruction": "Seal the vessel so carbon dioxide can escape. For screw-cap jars, tighten the lid only slightly. For other vessels, secure plastic wrap with a rubber band.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Ferment",
+      "instruction": "Place the vessel in a warm location, ideally around 24°C. The crystals will rise and fall as carbon dioxide is produced—this is normal.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Strain and bottle",
+      "instruction": "After 1–3 days, strain the liquid through a sieve into a glass or bottle, discarding the ginger, lemon, and dried fruit. Taste to your preference: at 1 day, it tastes like sweet soda; at 2 days, it becomes more sour; longer fermentation creates a bitter taste. Squeeze fresh lemon juice into the finished beverage if desired.",
+      "timer_min": null
+    },
+    {
+      "step_number": 7,
+      "title": "Rinse the culture",
+      "instruction": "Rinse the culture crystals remaining in the sieve with cold to lukewarm water. The culture multiplies over time; excess crystals can be discarded, composted, or shared with friends.",
+      "timer_min": null
+    },
+    {
+      "step_number": 8,
+      "title": "Clean the vessel",
+      "instruction": "Thoroughly wash the fermentation vessel with dish soap and rinse thoroughly with hot water. Ensure no chemical residues remain. The culture is now ready for the next batch.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Cleanliness and hygiene are essential—all equipment touching the culture must be washed with dish soap and rinsed with hot water.",
+    "Use only plastic or glass utensils; never metal, as it damages the culture.",
+    "Avoid storing the culture near sources of mold, such as potted plants with damp soil.",
+    "If the beverage develops a musty or moldy smell, discard the batch and restart with rinsed crystals and fresh water.",
+    "For travel, store the culture in the refrigerator or a cold cellar for extended periods. After returning, discard the first batch and restart; the culture may need 2–3 cycles to resume normal fermentation.",
+    "Do not use honey in place of sugar—it is incompatible with this fermentation."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

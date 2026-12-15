@@ -1,0 +1,251 @@
+{
+  "id": "portobello-mushrooms-with-porcini-sauce",
+  "slug": "portobello-mushrooms-with-porcini-sauce",
+  "title": "Portobello Mushrooms with Porcini Sauce",
+  "original_title": "Portobello-Pilze mit Steinpilzsauce dazu Ofenkartoffeln und bunter Spinatsalat",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-07-01_213754_002.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A vegetarian main course featuring roasted portobello mushrooms with creamy porcini mushroom sauce, crispy oven-roasted potato wedges, and a fresh colorful salad with spinach, cucumber, and tomato, served with a chive-infused mayonnaise dip.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 35,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "European",
+  "tags": [
+    "mushrooms",
+    "portobello",
+    "porcini",
+    "potatoes",
+    "vegetarian",
+    "baked"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "soy",
+    "dairy",
+    "sulfites"
+  ],
+  "image": {
+    "url": "images/recipes/portobello-mushrooms-with-porcini-sauce.webp",
+    "thumb_url": "images/recipes/thumbs/portobello-mushrooms-with-porcini-sauce.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "2 baking sheets with parchment paper",
+    "Medium pot",
+    "Measuring cup",
+    "Pastry brush"
+  ],
+  "ingredients": [
+    {
+      "name": "waxy potatoes",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "unpeeled, cut into wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "portobello mushrooms",
+      "quantity": 8.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "porcini powder",
+      "quantity": null,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "black peppercorns",
+      "quantity": null,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cucumber",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut into wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chives",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "sliced into rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "balsamic vinegar",
+      "quantity": 5.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mayonnaise",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Bake potatoes",
+      "instruction": "Preheat oven to 240°C (220°C fan). Cut waxy potatoes with skins on into approximately 1cm wide wedges. Toss with 2 tbsp olive oil and a pinch each of salt and pepper on a parchment paper-lined baking sheet. Bake for 25-30 minutes until golden brown, turning over halfway through.",
+      "timer_min": 25
+    },
+    {
+      "step_number": 2,
+      "title": "Bake mushrooms",
+      "instruction": "Mix 2 tbsp soy sauce with 2 tbsp olive oil and 3 tbsp balsamic vinegar. Brush the mushrooms all over with this seasoning mixture and place gill-side up on a parchment paper-lined baking sheet. Bake in the lower part of the oven for 10-12 minutes until cooked through. Reserve the pan juices.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Make porcini sauce",
+      "instruction": "Peel and mince the garlic. Warm the porcini powder and 1 tbsp wheat flour in a medium pot with 1 tbsp butter over low heat for about 2 minutes, stirring constantly. Add the minced garlic and black peppercorns. Pour in 400ml hot water, bring to a boil, then simmer over low heat for 10-12 minutes, stirring occasionally.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare salad",
+      "instruction": "Whisk together 2 tbsp olive oil, 2 tbsp balsamic vinegar, and a pinch each of salt and pepper to make dressing. Halve the cucumber lengthwise and slice thinly across. Cut the tomatoes into thin wedges. Toss the cucumber and tomatoes with dressing and season with salt and pepper to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Make chive dip",
+      "instruction": "Slice the chives into thin rings. Mix 2 tbsp chives with 4 tbsp mayonnaise and season with salt and pepper to taste. Stir the remaining chives into the porcini sauce.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Pour the reserved mushroom pan juices into the porcini sauce, bring to a boil, and season with the remaining soy sauce, salt, and pepper to taste. Fold the baby spinach into the cucumber-tomato salad. Distribute portobello mushroom steaks onto serving plates, drizzle with porcini sauce. Serve with roasted potato wedges, chive dip, and spinach salad alongside.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 627,
+    "protein_g": 12.3,
+    "carbs_g": 56.5,
+    "fat_g": 28.0,
+    "fiber_g": 7.1,
+    "salt_g": 2.3
+  },
+  "tips": [
+    "For a stronger aroma, crush the black peppercorns slightly before adding to the sauce.",
+    "Wash vegetables and fruits thoroughly, especially leafy greens and salads."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

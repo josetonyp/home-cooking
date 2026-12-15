@@ -1,0 +1,209 @@
+{
+  "id": "korma-chicken-thighs-with-coconut-sauce-and-basmati-rice",
+  "slug": "korma-chicken-thighs-with-coconut-sauce-and-basmati-rice",
+  "title": "Korma Chicken Thighs with Coconut Sauce and Basmati Rice",
+  "original_title": "Korma-Hähnchenschenkel mit Kokossauce und Basmatireis",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091138_003.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Tender chicken thighs coated in korma curry paste and roasted until golden brown, served with a creamy coconut sauce and sautéed vegetables over fluffy basmati rice.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 35,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Indian",
+  "tags": [
+    "chicken",
+    "curry",
+    "rice",
+    "coconut"
+  ],
+  "allergens": [
+    "gluten",
+    "sulfites"
+  ],
+  "image": {
+    "url": "images/recipes/korma-chicken-thighs-with-coconut-sauce-and-basmati-rice.webp",
+    "thumb_url": "images/recipes/thumbs/korma-chicken-thighs-with-coconut-sauce-and-basmati-rice.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet and parchment paper",
+    "Medium pot with lid",
+    "Large pot",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "chicken thighs",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "korma curry paste",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "basmati rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "bell peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered and seeded",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "sliced thin",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "halved and thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut flakes",
+      "quantity": 40.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut milk",
+      "quantity": 400.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "plant oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and coat chicken",
+      "instruction": "Preheat oven to 240°C (220°C convection). Pat chicken thighs dry with paper towels. Mix half of the korma curry paste with 2 tablespoons plant oil and 1/2 teaspoon salt into a paste. Coat the chicken thighs thoroughly with this mixture. Place on a baking sheet lined with parchment paper.",
+      "timer_min": 0
+    },
+    {
+      "step_number": 2,
+      "title": "Roast chicken",
+      "instruction": "Bake for 20-30 minutes until cooked through and golden brown.",
+      "timer_min": 25
+    },
+    {
+      "step_number": 3,
+      "title": "Cook rice",
+      "instruction": "In a medium pot, bring 800ml lightly salted water to a boil. Rinse basmati rice in a sieve under cold water until the water runs clear. When water reaches a boil, add the rice, cover, and reduce heat to the lowest setting. Cook 10-12 minutes until the water is absorbed and rice is tender. Remove from heat and let stand covered for about 5 minutes.",
+      "timer_min": 17
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare vegetables",
+      "instruction": "Quarter the bell peppers and remove seeds. Cut pepper quarters into strips. Slice tomatoes thinly. Peel the onion, halve it, and cut into thin slices. Peel the garlic cloves and mince finely.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Sauté vegetables",
+      "instruction": "Heat 2 tablespoons plant oil in a large pot over medium-high heat. Sauté the onion slices for 1-2 minutes until softened. Add the bell pepper strips, tomato slices, and minced garlic. Sauté briefly until fragrant.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Make sauce",
+      "instruction": "Stir in the remaining curry paste and coconut flakes. Dust the mixture with 2 tablespoons wheat flour, then deglaze with the 400ml coconut milk. Simmer for 2-3 minutes, stirring occasionally. Season to taste with salt and pepper.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 7,
+      "title": "Plate and serve",
+      "instruction": "Divide the cooked rice and coconut sauce among serving plates. Top each with a roasted chicken thigh and serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 1176,
+    "protein_g": 45,
+    "carbs_g": 117,
+    "fat_g": 65,
+    "fiber_g": 10,
+    "salt_g": 2
+  },
+  "tips": [
+    "Thoroughly rinse the rice to remove excess starch and achieve fluffier grains.",
+    "Pat the chicken completely dry before coating to ensure better browning in the oven.",
+    "Adjust sauce consistency by adding more coconut milk for a thinner sauce or reducing simmering time for a thicker version."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

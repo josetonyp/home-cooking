@@ -1,0 +1,258 @@
+{
+  "id": "dum-aloo",
+  "slug": "dum-aloo",
+  "title": "Dum Aloo",
+  "original_title": "Dum Aloo",
+  "source_language": "en",
+  "source_file": "English_OCR_1_12023-02-27_233412_007.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A traditional Indian potato curry where baby potatoes are slow-cooked in a rich, spiced yogurt gravy. The potatoes are boiled, peeled, and pricked to absorb the aromatic spice blend. This creamy, comforting dish pairs well with rice or Indian breads.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 25,
+  "total_time_min": 45,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Indian",
+  "tags": [
+    "potatoes",
+    "Indian curry",
+    "vegetarian",
+    "braised",
+    "spiced",
+    "yogurt"
+  ],
+  "allergens": [
+    "nuts",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/dum-aloo.webp",
+    "thumb_url": "images/recipes/thumbs/dum-aloo.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Large pot",
+    "Pan",
+    "Fork",
+    "Spoon"
+  ],
+  "ingredients": [
+    {
+      "name": "baby potatoes",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "boiled and peeled",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 250.0,
+      "unit": "g",
+      "preparation": "chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger paste",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cashew paste",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "yogurt",
+      "quantity": 1.0,
+      "unit": "cup",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "oil",
+      "quantity": 3.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "turmeric powder",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cumin powder",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "coriander powder",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "chilli powder",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garam masala powder",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cinnamon",
+      "quantity": 1.0,
+      "unit": "stick",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cardamom pods",
+      "quantity": 4.0,
+      "unit": "pods",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cloves",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bay leaves",
+      "quantity": 1.0,
+      "unit": "leaf",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh coriander",
+      "quantity": null,
+      "unit": "handful",
+      "preparation": "chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare potatoes",
+      "instruction": "Boil baby potatoes with peel until tender. Cool, peel, and prick each with a fork to allow spices to penetrate during cooking.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 2,
+      "title": "Infuse spices",
+      "instruction": "Heat oil in a large pan and add cinnamon stick, cardamom pods, cloves, and bay leaf. Let the spices sizzle for 1-2 minutes until fragrant.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 3,
+      "title": "Cook tomatoes",
+      "instruction": "Add chopped tomatoes and cook until completely softened and pulped, breaking them down with the back of a spoon.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Build masala base",
+      "instruction": "Add ginger paste, turmeric powder, cumin powder, coriander powder, chilli powder, and salt. Stir well to combine.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 5,
+      "title": "Cook spice mixture",
+      "instruction": "Add a little water and stir. Cook for 3-4 minutes, stirring occasionally, until oil begins to separate from the spice mixture.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 6,
+      "title": "Add yogurt",
+      "instruction": "Stir in the yogurt gently and cook for 5 minutes, stirring occasionally to prevent curdling.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 7,
+      "title": "Cook with potatoes",
+      "instruction": "Add the boiled potatoes to the masala and cook for 10 minutes to allow them to absorb the flavors. If using cashew paste, stir it in now for added richness.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 8,
+      "title": "Finish and serve",
+      "instruction": "Sprinkle garam masala powder and fresh chopped coriander over the curry. Serve hot with rice or Indian bread.",
+      "timer_min": 1
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Pricking the potatoes is essential—it allows the spices to penetrate during cooking.",
+    "Wait for the oil to separate from the masala before adding the yogurt; this ensures proper seasoning.",
+    "Stir the yogurt gently to avoid curdling; don't let it boil.",
+    "Baby potatoes work best; they cook faster and have better texture than large potatoes.",
+    "Use full-fat yogurt for a richer, creamier gravy.",
+    "For extra richness, add 1-2 tablespoons of cashew paste in the final step.",
+    "This dish tastes even better the next day as flavors develop.",
+    "Adjust chilli powder to your preferred spice level—the base recipe is mild to medium."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

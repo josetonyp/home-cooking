@@ -1,0 +1,225 @@
+{
+  "id": "shrimp-on-fennel-cucumber-bulgur-with-roasted-tomato-orange-dressing",
+  "slug": "shrimp-on-fennel-cucumber-bulgur-with-roasted-tomato-orange-dressing",
+  "title": "Shrimp on Fennel-Cucumber-Bulgur with Roasted Tomato-Orange Dressing",
+  "original_title": "Garnelen auf Fenchel-Gurken-Bulgur mit Rösttomaten-Orangen-Dressing",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-07-01_213754_001.pdf",
+  "source_type": "pdf_recipe",
+  "description": "An elegant light dish featuring succulent pan-seared shrimp atop a fluffy bulgur base with fresh cucumber and tender roasted fennel, all brought together with a vibrant roasted tomato and orange dressing infused with aromatic Madras curry.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 40,
+  "total_time_min": 60,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Mediterranean",
+  "tags": [
+    "shrimp",
+    "bulgur",
+    "fennel",
+    "curry",
+    "roasted vegetables",
+    "quick"
+  ],
+  "allergens": [
+    "gluten",
+    "shellfish",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/shrimp-on-fennel-cucumber-bulgur-with-roasted-tomato-orange-dressing.webp",
+    "thumb_url": "images/recipes/thumbs/shrimp-on-fennel-cucumber-bulgur-with-roasted-tomato-orange-dressing.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet and parchment paper",
+    "Medium pot with lid",
+    "Large skillet",
+    "Immersion blender with tall container",
+    "Measuring cup",
+    "Citrus press",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "bulgur",
+      "quantity": 600.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "fennel bulb",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 4.0,
+      "unit": "cloves",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "Madras curry powder",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth seasoning",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "scallions",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cucumber",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "large",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "orange",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "untreated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "shrimp",
+      "quantity": 4.0,
+      "unit": "packages",
+      "preparation": "thawed",
+      "aisle": "frozen",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 10.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and prepare vegetables",
+      "instruction": "Preheat oven to 240°C (220°C with fan circulation). Bring 1.5L water to boil for bulgur. Cut fennel bulb in half lengthwise and slice into thin slices; set aside any green fennel fronds for garnish. Cut tomatoes into wedges. Peel garlic and roughly chop.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Roast fennel and tomatoes",
+      "instruction": "Toss fennel and garlic with half of the curry powder, 1 tbsp olive oil, and a generous pinch of salt. Place on a parchment-lined baking sheet along with the tomatoes. Roast for 15-18 minutes until golden brown, turning fennel halfway through cooking.",
+      "timer_min": 17
+    },
+    {
+      "step_number": 3,
+      "title": "Cook bulgur",
+      "instruction": "Stir vegetable broth seasoning into boiling water, then add bulgur. Cook at medium heat for 8-10 minutes until tender. Drain through a sieve, reserving 100ml cooking water. Let bulgur cool.",
+      "timer_min": 9
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare scallions, cucumber, and orange",
+      "instruction": "Roughly chop the white parts of scallions and thinly slice green parts into rings. Quarter cucumber lengthwise and cut into approximately 1cm cubes. Halve oranges and juice them.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Make roasted tomato-orange dressing",
+      "instruction": "Blend the roasted tomatoes with white scallion rings, orange juice, remaining curry powder, 100ml cooking water, 2 tbsp olive oil, 3 tbsp vinegar, 1/2 tsp salt, and a pinch of pepper using an immersion blender until smooth. Meanwhile, rinse shrimp in a sieve under cold water and pat dry.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Sear shrimp and plate",
+      "instruction": "Heat 2 tbsp olive oil in a large skillet over medium-high heat. Sear shrimp for 1-2 minutes per side and season with a generous pinch of salt. Toss fennel and cucumber with dressing and bulgur. Divide between plates, top with shrimp, and garnish with green scallion parts and fennel fronds if available.",
+      "timer_min": 2
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 573,
+    "protein_g": 25.9,
+    "carbs_g": 67.2,
+    "fat_g": 20.9,
+    "fiber_g": 13.7,
+    "salt_g": 3.5
+  },
+  "tips": [
+    "Reserve the green fennel fronds as a fresh, aromatic garnish.",
+    "Pat the shrimp completely dry before searing for a beautiful golden crust."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

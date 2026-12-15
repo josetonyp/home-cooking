@@ -1,0 +1,221 @@
+{
+  "id": "loaded-fries-with-vegan-burger-meat",
+  "slug": "loaded-fries-with-vegan-burger-meat",
+  "title": "Loaded Fries with Vegan Burger Meat",
+  "original_title": "Loaded Fries mit veganem Burgerfleisch",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091239_006.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Crispy oven-baked potato wedges loaded with crumbled vegan burger meat, bell peppers, and red onions. Topped with creamy herb ranch dressing and fresh tomato salsa, then garnished with fresh dill for a satisfying plant-based comfort meal.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 30,
+  "total_time_min": 45,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Contemporary",
+  "tags": [
+    "vegan",
+    "potatoes",
+    "comfort food",
+    "quick",
+    "burger"
+  ],
+  "allergens": [
+    "soy"
+  ],
+  "image": {
+    "url": "images/recipes/loaded-fries-with-vegan-burger-meat.webp",
+    "thumb_url": "images/recipes/thumbs/loaded-fries-with-vegan-burger-meat.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "2 baking sheets",
+    "Parchment paper",
+    "Immersion blender with tall container",
+    "Box grater",
+    "Citrus press"
+  ],
+  "ingredients": [
+    {
+      "name": "waxy potatoes",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bell peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered, seeded, sliced thin",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "sliced thin",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "peeled",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "untreated, zested and juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sweet paprika powder",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegan beef patties",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "crumbled into 1-2 cm pieces",
+      "aisle": "frozen",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh dill and parsley",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegan mayonnaise",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 8.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 3.0,
+      "unit": "tbsp",
+      "preparation": "or more as needed",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and prepare potatoes",
+      "instruction": "Preheat oven to 240°C (220°C fan convection). Halve potatoes lengthwise with skin, then cut into wedges.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Bake potatoes initially",
+      "instruction": "On two parchment-lined baking sheets, toss potatoes with 4 tablespoons oil, 1 teaspoon paprika, salt, and pepper. Distribute evenly and bake for approximately 10 minutes.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare ingredients",
+      "instruction": "Quarter bell peppers, remove seeds, and slice into thin strips. Peel onion, halve, and slice into thin strips. Peel garlic. Zest lemon, then halve and juice it. Chop together 3/4 of the dill and all the parsley coarsely.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Bake burger and vegetables",
+      "instruction": "Crumble vegan patties into 1-2 cm pieces. Mix with bell peppers, onions, 2 tablespoons oil, 1 teaspoon paprika, salt, and pepper. Distribute on the par-baked potatoes and bake for 15-20 minutes until golden and crispy, switching tray positions halfway through.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 5,
+      "title": "Make ranch dressing",
+      "instruction": "In a tall container, blend herbs, garlic, lemon zest, 1 tablespoon lemon juice, 6 tablespoons vegan mayonnaise, 2 tablespoons oil, 3-4 tablespoons water, salt, and pepper until smooth. Adjust water and seasonings to taste.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Make salsa and assemble",
+      "instruction": "Dice tomatoes finely and mix with remaining lemon juice, paprika, salt, and pepper. Distribute loaded fries on plates, garnish with salsa and ranch dressing as desired, top with remaining fresh dill, and serve.",
+      "timer_min": 5
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 800,
+    "protein_g": 24,
+    "carbs_g": 56,
+    "fat_g": 52,
+    "fiber_g": 15,
+    "salt_g": 1.8
+  },
+  "tips": [
+    "For a non-vegan version, substitute regular mayonnaise for vegan",
+    "Switch baking sheet positions halfway through cooking for even browning",
+    "Use untreated lemons for zesting to avoid pesticides"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

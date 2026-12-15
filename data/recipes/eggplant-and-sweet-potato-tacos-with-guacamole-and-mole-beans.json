@@ -1,0 +1,247 @@
+{
+  "id": "eggplant-and-sweet-potato-tacos-with-guacamole-and-mole-beans",
+  "slug": "eggplant-and-sweet-potato-tacos-with-guacamole-and-mole-beans",
+  "title": "Eggplant and Sweet Potato Tacos with Guacamole and Mole Beans",
+  "original_title": "Auberginen-Süßkartoffel-Tacos mit Guacamole und Bohnen in Mole",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_090306.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Mexican-inspired vegetarian tacos featuring crispy roasted eggplant and sweet potato, topped with a rich peanut-based mole sauce enriched with cocoa. The dish is garnished with fresh guacamole, roasted peanuts, and lime zest for a balanced combination of textures and flavors. Served on warm corn tortillas.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 30,
+  "total_time_min": 45,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Mexican",
+  "tags": [
+    "vegetarian",
+    "eggplant",
+    "sweet potato",
+    "tacos",
+    "mole",
+    "beans",
+    "guacamole"
+  ],
+  "allergens": [
+    "gluten",
+    "peanuts"
+  ],
+  "image": {
+    "url": "images/recipes/eggplant-and-sweet-potato-tacos-with-guacamole-and-mole-beans.webp",
+    "thumb_url": "images/recipes/thumbs/eggplant-and-sweet-potato-tacos-with-guacamole-and-mole-beans.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven with grill function",
+    "Baking sheet",
+    "Parchment paper",
+    "Medium pot",
+    "Large covered pan",
+    "Immersion blender",
+    "Vegetable peeler",
+    "Box grater",
+    "Citrus press",
+    "Sieve",
+    "Aluminum foil"
+  ],
+  "ingredients": [
+    {
+      "name": "sweet potatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "peeled and diced into small cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 6.0,
+      "unit": "pcs",
+      "preparation": "roughly diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 4.0,
+      "unit": "clove",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lime",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "zest removed and juice squeezed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggplants",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "halved lengthwise and sliced into 1cm thick pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "Mexican spice blend",
+      "quantity": null,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cocoa powder",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "peanut butter",
+      "quantity": null,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mini corn tortillas",
+      "quantity": 32.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "black beans, canned organic",
+      "quantity": 4.0,
+      "unit": "cans",
+      "preparation": "rinsed and drained",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "guacamole",
+      "quantity": 4.0,
+      "unit": "cup",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "peanuts, roasted and salted",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and prepare vegetables",
+      "instruction": "Preheat oven to 250°C with grill function or convection bake. Peel and dice sweet potatoes into small cubes. Roughly dice tomatoes. Peel and finely dice garlic. Zest the lime and squeeze the juice. Halve eggplants lengthwise and slice into approximately 1cm thick pieces.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Bake eggplants",
+      "instruction": "Toss eggplant slices with 3 tablespoons vegetable oil, 1/2 teaspoon salt, and a pinch of pepper. Arrange on a parchment-lined baking sheet and grill in the oven until golden brown and cooked through.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 3,
+      "title": "Cook sweet potatoes",
+      "instruction": "Heat sweet potatoes in a large covered pan with 2 tablespoons vegetable oil and 1/2 teaspoon salt over medium heat, stirring occasionally. After 5-7 minutes, stir in half of the Mexican spice blend and cook for an additional 2 minutes. Season with salt to taste and keep covered to stay warm.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare peanut mole sauce",
+      "instruction": "In a medium pot, sauté the garlic and remaining spice blend with 2 tablespoons vegetable oil over medium heat for 1 minute. Add tomatoes and cook for 4 minutes. Dust with 25g cocoa powder, then stir in 2 tablespoons lime juice, peanut butter, 4-6 tablespoons water, 1 tablespoon sugar, and 1/2 teaspoon salt. Simmer over low heat for 5 minutes.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 5,
+      "title": "Warm tortillas and prepare beans",
+      "instruction": "Stack tortillas, wrap in aluminum foil, and warm in the oven for 3-4 minutes. Rinse canned black beans in a sieve with cold water and drain. Using an immersion blender, blend the mole sauce until smooth. Add the drained beans to the mole and warm through over medium heat for 2 minutes. Adjust consistency with water if needed and season with salt and pepper.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Assemble and serve tacos",
+      "instruction": "Fill warm tortillas with sliced roasted eggplant and sweet potatoes. Top generously with mole sauce and beans. Garnish with guacamole, roasted peanuts, and lime zest. Serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 1144,
+    "protein_g": 31.7,
+    "carbs_g": 113.5,
+    "fat_g": 61.4,
+    "fiber_g": 19.8,
+    "salt_g": 2.0
+  },
+  "tips": [
+    "Make sure eggplant slices are cooked through and golden for the best texture",
+    "The mole sauce can be made ahead and reheated",
+    "Adjust the amount of water added to the mole to reach desired consistency"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

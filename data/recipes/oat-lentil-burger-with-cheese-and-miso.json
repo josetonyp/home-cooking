@@ -1,0 +1,270 @@
+{
+  "id": "oat-lentil-burger-with-cheese-and-miso",
+  "slug": "oat-lentil-burger-with-cheese-and-miso",
+  "title": "Oat-Lentil Burger with Cheese and Miso",
+  "original_title": "Hafer-Linsen-Burger mit Käse und Miso",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_090306_001.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A vegetarian burger made from oats and lentils with miso umami, topped with melted cheddar cheese. Served with crispy roasted garlic potatoes and a fresh vegetable salad with pickled cucumber slices.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 30,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "vegetarian",
+    "lentils",
+    "burger",
+    "cheese",
+    "miso",
+    "potatoes"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "soy",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/oat-lentil-burger-with-cheese-and-miso.webp",
+    "thumb_url": "images/recipes/thumbs/oat-lentil-burger-with-cheese-and-miso.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "2 baking sheets",
+    "Parchment paper",
+    "Large pan with lid",
+    "Immersion blender with tall vessel",
+    "Kitchen scale",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "potatoes",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "floury variety, skin-on",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "lentils",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "canned, drained",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "oat flakes",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "miso paste",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cucumber",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "large",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "brioche burger buns",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cheddar",
+      "quantity": 150.0,
+      "unit": "g",
+      "preparation": "grated",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggs",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mayonnaise",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomato ketchup",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "for roasting and frying",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "light or clear",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat and roast potatoes",
+      "instruction": "Preheat oven to 240°C (220°C fan). Halve potatoes lengthwise and cut into ~2cm wide strips. Peel and roughly dice garlic. Toss potatoes with half the garlic, 2 tbsp vegetable oil, salt, and pepper. Spread on two parchment-lined baking sheets in a single layer. Roast for 20-25 minutes, flipping halfway through and swapping sheet positions.",
+      "timer_min": 25
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare patty mixture",
+      "instruction": "Drain approximately 3/4 of the canned lentils in a sieve. In a tall vessel, blend 200g oat flakes with the drained lentils, remaining minced garlic, miso paste, 2 eggs, 1 tsp salt, and 1 tsp pepper until chunky (not smooth). If the mixture is too wet, add more oat flakes until it holds together when formed.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Form and fry patties",
+      "instruction": "With wet hands, form the lentil mixture into 4 equal patties, roughly the same size as the burger buns. Heat 2 tbsp vegetable oil in a large pan over medium-high heat. Fry each patty for 4-6 minutes per side until golden brown and cooked through.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare vegetables",
+      "instruction": "Slice tomatoes thinly. Peel the red onion, halve it, and slice into thin strips. Slice cucumber thinly crosswise. Toss the cucumber with 4 tbsp light vinegar, 1/2 tsp salt, and 1/2 tsp sugar to pickle.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Toast buns and prepare sauce",
+      "instruction": "Split the brioche buns and toast in the oven for 2-3 minutes until warm and lightly golden. In a small bowl, mix 4 tbsp mayonnaise with 4 tbsp ketchup and a pinch of pepper to make the burger sauce.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 6,
+      "title": "Assemble burgers",
+      "instruction": "Just before the patties finish cooking, sprinkle 150g grated cheddar evenly over the patties. Cover the pan and let the cheese melt for 1-2 minutes. Spread the sauce on the toasted bun bottoms. Top each bun with a cheesy patty, some baby spinach, tomato slices, red onion slices, and pickled cucumber. Optionally, mix any remaining spinach and pickled cucumber juice to serve as a side salad with the burgers and potatoes.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 1181,
+    "protein_g": 44.2,
+    "carbs_g": 144.8,
+    "fat_g": 45.0,
+    "fiber_g": 18.5,
+    "salt_g": 2.3
+  },
+  "tips": [
+    "If desired, mix any remaining lentils into the side salad for extra texture and protein.",
+    "Form patties to roughly match the size of your burger buns for the best burger-to-bread ratio."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,254 @@
+{
+  "id": "crispy-sweet-tofu-cubes-with-jasmine-rice-and-carrot-peanut-salad",
+  "slug": "crispy-sweet-tofu-cubes-with-jasmine-rice-and-carrot-peanut-salad",
+  "title": "Crispy-sweet tofu cubes with jasmine rice and carrot-peanut salad",
+  "original_title": "Knusprig-süße Tofuwürfel mit Jasminreis und Karotten-Erdnuss-Salat",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091239_003.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A vibrant vegetarian Asian dish featuring golden, crispy tofu cubes served over fluffy jasmine rice with a fresh carrot-peanut salad dressed in a tangy ginger and chili sauce. The combination of textures and flavors creates a satisfying, well-balanced meal.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 20,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Asian",
+  "tags": [
+    "tofu",
+    "vegetarian",
+    "rice",
+    "peanuts",
+    "quick",
+    "Asian"
+  ],
+  "allergens": [
+    "gluten",
+    "peanuts",
+    "soy",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/crispy-sweet-tofu-cubes-with-jasmine-rice-and-carrot-peanut-salad.webp",
+    "thumb_url": "images/recipes/thumbs/crispy-sweet-tofu-cubes-with-jasmine-rice-and-carrot-peanut-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large skillet",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Grater",
+    "Sieve",
+    "Heat-resistant bowl"
+  ],
+  "ingredients": [
+    {
+      "name": "jasmine rice",
+      "quantity": 533.33,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.67,
+      "unit": "pcs",
+      "preparation": "peeled",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "green onion",
+      "quantity": 1.33,
+      "unit": "pcs",
+      "preparation": "white and green parts separated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.33,
+      "unit": "clove",
+      "preparation": "peeled and roughly chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chili flakes",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "peanuts",
+      "quantity": 133.33,
+      "unit": "g",
+      "preparation": "roasted and salted",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tofu",
+      "quantity": 2.67,
+      "unit": "pcs",
+      "preparation": "organic, cut into 1-2cm cubes",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mushrooms",
+      "quantity": 533.33,
+      "unit": "g",
+      "preparation": "sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": 1.33,
+      "unit": "pcs",
+      "preparation": "peeled and finely grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 33.33,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "hoisin sauce",
+      "quantity": 133.33,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sweet chili sauce",
+      "quantity": 66.67,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": 1.33,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 1.33,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "plant oil",
+      "quantity": 5.33,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 2.67,
+      "unit": "tbsp",
+      "preparation": "light",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 1066.67,
+      "unit": "ml",
+      "preparation": "slightly salted",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook rice",
+      "instruction": "Bring 800ml slightly salted water to a boil in a medium pot with lid. Rinse rice in a sieve with cold water until water runs clear. Add rice to boiling water and cook covered on lowest heat for 10-12 minutes until water is absorbed and rice is tender. Let rest off heat for about 5 minutes.",
+      "timer_min": 17
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare salad",
+      "instruction": "Peel carrots if needed and cut into wide strips with a vegetable peeler. Slice white part of green onion into thin rings. Peel garlic and roughly chop. Combine carrot strips, white onion rings, and garlic with half of the chili flakes, 1 teaspoon sugar, 1/2 teaspoon salt, and 2 tablespoons light vinegar in a heat-resistant bowl.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Finish salad",
+      "instruction": "Toast peanuts in a large skillet with 2 tablespoons plant oil over medium heat for 1-2 minutes until fragrant and golden brown. Pour hot peanuts with oil over carrot salad and mix well.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 4,
+      "title": "Fry tofu and mushrooms",
+      "instruction": "Pat tofu dry and cut into 1-2cm cubes. Fry tofu in the same skillet with 2 tablespoons plant oil over medium-high heat for 3-4 minutes until golden brown on all sides. Remove tofu and add mushrooms to pan, cooking for about 5 minutes until liquid has mostly evaporated and mushrooms are golden brown.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare sauce",
+      "instruction": "Peel ginger, finely grate it, and stir together with soy sauce, hoisin sauce, sweet chili sauce, and 1 tablespoon water. Slice green part of green onion into rough rings.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Return tofu to pan with mushrooms and add sauce. Simmer over medium heat for 2-3 minutes until sauce thickens. Divide rice onto plates, arrange tofu and carrot-peanut salad on top, and garnish with green onion rings.",
+      "timer_min": 3
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 918,
+    "protein_g": 31,
+    "carbs_g": 114,
+    "fat_g": 36,
+    "fiber_g": 12,
+    "salt_g": 3.5
+  },
+  "tips": [
+    "Wash vegetables thoroughly, especially leafy greens before eating raw",
+    "Cut tofu into uniform 1-2cm cubes for even cooking and crispiness",
+    "Toast peanuts until fragrant and golden brown to maximize flavor",
+    "Prepare the ginger sauce last before serving to tie all components together"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

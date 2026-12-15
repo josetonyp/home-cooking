@@ -1,0 +1,221 @@
+{
+  "id": "raspberry-tart",
+  "slug": "raspberry-tart",
+  "title": "Raspberry Tart",
+  "original_title": "Himbeertorte",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-02-27_231602_003.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A German raspberry tart with a creamy filling made from cream cheese, sour cream, and whipped cream, enriched with lemon zest and fresh raspberries. The gelatin-stabilized filling is topped with frozen raspberries and a glossy cake glaze.",
+  "servings": 4,
+  "prep_time_min": 30,
+  "cook_time_min": 0,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "dessert",
+  "cuisine": "German",
+  "tags": [
+    "raspberries",
+    "cheese",
+    "no-bake",
+    "gelatin",
+    "tart"
+  ],
+  "allergens": [
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/raspberry-tart.webp",
+    "thumb_url": "images/recipes/thumbs/raspberry-tart.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Tart ring or cake ring (8-10 inch)",
+    "Parchment paper",
+    "Whisk or electric mixer",
+    "Medium bowl",
+    "Small bowl for gelatin",
+    "Tablespoon"
+  ],
+  "ingredients": [
+    {
+      "name": "leaf gelatin",
+      "quantity": 4.0,
+      "unit": "sheets",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cream cheese",
+      "quantity": 120.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sour cream",
+      "quantity": 40.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "heavy cream",
+      "quantity": 160.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon",
+      "quantity": 0.4,
+      "unit": "pcs",
+      "preparation": "zest",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "raspberries",
+      "quantity": 160.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sugar",
+      "quantity": 40.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "raspberries",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "frozen",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cake glaze powder",
+      "quantity": 0.4,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "water",
+      "quantity": 100.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 0.8,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "whipped cream stiffener",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": true,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare the filling base",
+      "instruction": "Mix cream cheese with sour cream, lemon zest, sugar, and fresh raspberries in a bowl.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare the gelatin",
+      "instruction": "Soak the gelatin sheets briefly in cold water.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Dissolve and incorporate gelatin",
+      "instruction": "Squeeze the gelatin sheets to remove excess water, then dissolve the individual sheets in a very small amount of hot water. Mix the dissolved gelatin into the cream cheese mixture.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Whip and fold the cream",
+      "instruction": "Whip the heavy cream until stiff peaks form. Gently fold the whipped cream into the cream cheese mixture.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare the tart ring",
+      "instruction": "Butter the tart ring and line the inside with parchment paper. Place it on a serving plate or cake base. Spread the cream cheese mixture evenly into the ring.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Chill the filling",
+      "instruction": "Refrigerate the tart until the filling is firm, at least 2 to 3 hours.",
+      "timer_min": null
+    },
+    {
+      "step_number": 7,
+      "title": "Add whipped cream stiffener (optional)",
+      "instruction": "If using whipped cream stiffener, spread it over the top of the chilled tart to help the topping adhere better.",
+      "timer_min": null
+    },
+    {
+      "step_number": 8,
+      "title": "Top with frozen raspberries",
+      "instruction": "Distribute the frozen raspberries evenly over the top of the tart.",
+      "timer_min": null
+    },
+    {
+      "step_number": 9,
+      "title": "Prepare and apply the glaze",
+      "instruction": "Heat the cake glaze powder with 250 ml water and 2 tablespoons sugar until it reaches a boil. Carefully distribute the warm glaze over the raspberries using a tablespoon.",
+      "timer_min": null
+    },
+    {
+      "step_number": 10,
+      "title": "Set the glaze",
+      "instruction": "Allow the glaze to cool and set completely, approximately 20 minutes.",
+      "timer_min": 20
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "The sponge cake base recipe (Biskuit) is referenced on another page of the source document and is not included here. Use any basic sponge cake or bisque recipe as the base for this tart.",
+    "Schmand (German sour cream) can be replaced with crème fraîche or regular sour cream if unavailable.",
+    "The whipped cream stiffener helps keep the topping stable if the tart needs to be made ahead or will sit for several hours before serving.",
+    "Frozen raspberries work particularly well in the glaze as they hold their shape better than fresh ones."
+  ],
+  "needs_review": true,
+  "review_notes": "This recipe covers only the filling and topping components. The sponge cake base (Biskuit) is referenced on another page of the source document and is not included. The filling and topping instructions are complete. Total time estimate (50 minutes) includes active preparation and glaze setting only; add 2-3 hours for the filling to chill before assembling the top."
+}

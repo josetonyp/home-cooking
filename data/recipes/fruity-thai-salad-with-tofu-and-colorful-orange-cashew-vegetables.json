@@ -1,0 +1,243 @@
+{
+  "id": "fruity-thai-salad-with-tofu-and-colorful-orange-cashew-vegetables",
+  "slug": "fruity-thai-salad-with-tofu-and-colorful-orange-cashew-vegetables",
+  "title": "Fruity Thai Salad with Tofu and Colorful Orange-Cashew Vegetables",
+  "original_title": "Fruchtiger Thai-Salat mit Tofu und buntem Orangen-Cashew-Gemüse",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-03-07_151027_003.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A vibrant Thai-inspired salad combining crispy pan-fried tofu with roasted cashews, fresh vegetables including carrots, bell peppers, and red onion, topped with citrusy oranges and bright cilantro. The fruity-sweet orange dressing ties together the crunchy textures and aromatic flavors for a nutritious, refreshing meal.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 10,
+  "total_time_min": 25,
+  "difficulty": "easy",
+  "category": "salad",
+  "cuisine": "Thai",
+  "tags": [
+    "tofu",
+    "vegan",
+    "vegetarian",
+    "quick",
+    "citrus",
+    "cashews",
+    "oranges",
+    "lime"
+  ],
+  "allergens": [
+    "gluten",
+    "soy",
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/fruity-thai-salad-with-tofu-and-colorful-orange-cashew-vegetables.webp",
+    "thumb_url": "images/recipes/thumbs/fruity-thai-salad-with-tofu-and-colorful-orange-cashew-vegetables.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pan",
+    "Immersion blender with tall container",
+    "Box grater",
+    "Citrus press"
+  ],
+  "ingredients": [
+    {
+      "name": "tofu",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "patted dry, cut into 2cm cubes",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cashew kernels",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red bell peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red mizuna salad",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cilantro",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "leaves and stems separated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "limes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved and juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": 25.0,
+      "unit": "g",
+      "preparation": "peeled and finely grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "oranges",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "pith removed, cut into pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "plant oil",
+      "quantity": 60.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 30.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare tofu and toast cashews",
+      "instruction": "Pat the tofu dry and cut into approximately 2cm cubes. Toast the cashews in a large pan over medium heat without any oil for 1-2 minutes until golden brown, being careful not to let them burn. Remove to cool.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 2,
+      "title": "Fry the tofu",
+      "instruction": "Fry the tofu in the same pan with 2 tablespoons plant oil over medium heat for 1-2 minutes. Deglaze with half of the soy sauce and continue frying for 3-5 minutes until the tofu is crispy, stirring occasionally. Season with a pinch of salt and pepper.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare the vegetables",
+      "instruction": "Peel the carrots if needed and grate them coarsely. Peel the red onion, halve it, and slice thinly.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 4,
+      "title": "Mix the salad",
+      "instruction": "Halve the bell peppers, remove the seeds, and dice into small pieces. Combine with the grated carrots, sliced onion, and mizuna salad. Pluck cilantro leaves from the stems; finely chop half the leaves and add to the salad, reserving the stems and remaining leaves. Halve and juice the limes. Peel the ginger and finely grate it.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Make the dressing",
+      "instruction": "In a tall container, blend half of the toasted cashews with the remaining soy sauce, grated ginger, reserved cilantro stems, 2 teaspoons sugar, 2-3 tablespoons lime juice, 2 tablespoons plant oil, and 2 tablespoons vinegar using an immersion blender until slightly thick. Adjust seasoning with more lime juice, salt, and pepper to taste.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Remove the orange peel and white pith, then cut the fruit into pieces. Mix half of the dressing into the salad with the orange pieces. Arrange the salad on a plate, top with the crispy tofu, drizzle with remaining dressing, and scatter with remaining cashews and reserved cilantro leaves. Serve immediately.",
+      "timer_min": 3
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 472,
+    "protein_g": 19.0,
+    "carbs_g": 32.1,
+    "fat_g": 28.2,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Toast the cashews without oil to bring out their natural flavor",
+    "Prepare the tofu and vegetables just before assembly to keep the salad crisp",
+    "The dressing can be made up to 2 hours ahead and stored in the refrigerator",
+    "For a spicier version, add fresh chili to the dressing"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,208 @@
+{
+  "id": "mushroom-risotto-with-spinach-pesto-and-fresh-cherry-tomatoes",
+  "slug": "mushroom-risotto-with-spinach-pesto-and-fresh-cherry-tomatoes",
+  "title": "Mushroom Risotto with Spinach Pesto and Fresh Cherry Tomatoes",
+  "original_title": "Pilzrisotto mit Spinatpesto und frischen Kirschtomaten",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-03-07_151027_002.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A vegan risotto featuring tender mushrooms, vibrant cherry tomatoes, and a smooth spinach-walnut pesto. Despite risotto's reputation for being time-consuming and temperamental, this recipe requires only steady stirring and careful attention, delivering creamy, perfectly cooked results. Experience authentic Italian comfort food at its finest.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Italian",
+  "tags": [
+    "vegan",
+    "risotto",
+    "mushrooms",
+    "cherry tomatoes",
+    "spinach",
+    "walnut pesto"
+  ],
+  "allergens": [
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/mushroom-risotto-with-spinach-pesto-and-fresh-cherry-tomatoes.webp",
+    "thumb_url": "images/recipes/thumbs/mushroom-risotto-with-spinach-pesto-and-fresh-cherry-tomatoes.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot",
+    "Large skillet",
+    "Immersion blender with tall vessel"
+  ],
+  "ingredients": [
+    {
+      "name": "mushrooms",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "cleaned and quartered",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cherry tomatoes",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "halved",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth powder",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "risotto rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "walnut kernels",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "basil",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 5.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables",
+      "instruction": "Clean the mushrooms and quarter them. Halve the cherry tomatoes. Peel the onion and garlic, then finely dice both. Dissolve the vegetable broth powder packets in 1.5 liters of hot water.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare pesto",
+      "instruction": "Roughly chop the basil with stalks. Set aside 2 handfuls of baby spinach. In a tall vessel, blend the remaining spinach with the basil, walnut kernels, 3 tablespoons of olive oil, and 1 tablespoon of vinegar using an immersion blender until smooth. Season with salt and pepper to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Cook risotto",
+      "instruction": "Heat 2 tablespoons of olive oil in a large pot over medium heat. Toast the rice and diced onion for about 1 minute. Gradually add the hot vegetable broth, one ladle at a time, while stirring constantly to prevent the rice from sticking and to ensure it absorbs the liquid evenly. Continue this process for 18–20 minutes until the broth is consumed and the rice is creamy but still al dente. Season with salt to taste.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 4,
+      "title": "Fry mushrooms",
+      "instruction": "Heat the large skillet over medium heat without adding any fat. Cook the mushrooms for 5–8 minutes until they release their liquid. Add the diced garlic for the last 1–2 minutes and cook together. Season with salt and pepper to taste.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 5,
+      "title": "Finish risotto",
+      "instruction": "Mix the pesto into the cooked risotto. Gently fold in the cherry tomatoes and mushrooms. For a richer texture, optional: stir in a small amount of vegan margarine.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Prepare salad",
+      "instruction": "Toss the reserved baby spinach with 1 tablespoon of olive oil, 2 teaspoons of vinegar, a pinch of salt, and a pinch of pepper. Serve as a fresh salad alongside the risotto.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 730,
+    "protein_g": 15.7,
+    "carbs_g": 94.7,
+    "fat_g": 32.2,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Optional: for a richer risotto, stir in a small amount of vegan margarine at the end of step 5."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

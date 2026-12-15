@@ -1,0 +1,289 @@
+{
+  "id": "sukto-bengali-mixed-vegetable",
+  "slug": "sukto-bengali-mixed-vegetable",
+  "title": "Sukto (Bengali Mixed Vegetable)",
+  "original_title": "Sukto (Bengali Mixed Vegetable)",
+  "source_language": "en",
+  "source_file": "English_OCR_1_12023-02-27_233412_003.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A traditional Bengali mixed vegetable curry where vegetables are fried individually and then combined with ginger, mustard seeds, and aromatic spices. The dish is finished with milk for a subtle richness.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 20,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "side",
+  "cuisine": "Indian",
+  "tags": [
+    "vegetable",
+    "Bengali",
+    "curry",
+    "Indian",
+    "spiced"
+  ],
+  "allergens": [
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/sukto-bengali-mixed-vegetable.webp",
+    "thumb_url": "images/recipes/thumbs/sukto-bengali-mixed-vegetable.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Medium pan with lid"
+  ],
+  "ingredients": [
+    {
+      "name": "bitter gourd",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "cut into pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "drumstick",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut into pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "brinjal (eggplant)",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "cut into pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "potato",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "cut into pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "squash",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "cut into pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "raw banana",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "cut into pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger paste",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mustard seeds",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "mustard paste",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bay leaf",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "radhuni spice",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "turmeric",
+      "quantity": 1,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": true,
+      "pantry_staple": true
+    },
+    {
+      "name": "milk",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "oil",
+      "quantity": 75.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": null,
+      "unit": "as needed",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables",
+      "instruction": "Cut all the vegetables into pieces.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Heat oil",
+      "instruction": "Put oil in the pan.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Fry bitter gourd",
+      "instruction": "Fry the bitter gourd first.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Remove bitter gourd",
+      "instruction": "Take out the bitter gourd from the pan.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Temper spices",
+      "instruction": "Put mustard seeds, bay leaf and radhuni spice in the oil and let them splatter.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Add other vegetables",
+      "instruction": "Put all other vegetables one by one into the pan.",
+      "timer_min": null
+    },
+    {
+      "step_number": 7,
+      "title": "Stir vegetables",
+      "instruction": "Stir all vegetables for 10 minutes.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 8,
+      "title": "Add ginger and salt",
+      "instruction": "Add ginger paste, salt and a pinch of turmeric if desired.",
+      "timer_min": null
+    },
+    {
+      "step_number": 9,
+      "title": "Continue cooking",
+      "instruction": "Stir for another five minutes.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 10,
+      "title": "Add water",
+      "instruction": "Add water so that all the vegetables get boiled.",
+      "timer_min": null
+    },
+    {
+      "step_number": 11,
+      "title": "Return bitter gourd",
+      "instruction": "Add the fried bitter gourd back into the pan.",
+      "timer_min": null
+    },
+    {
+      "step_number": 12,
+      "title": "Simmer",
+      "instruction": "Keep the mixture simmering.",
+      "timer_min": null
+    },
+    {
+      "step_number": 13,
+      "title": "Add milk",
+      "instruction": "Add one tablespoon of milk mixed into the mustard paste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 14,
+      "title": "Final simmer",
+      "instruction": "Leave it for two to three minutes.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 15,
+      "title": "Serve",
+      "instruction": "Sukto is now ready to serve.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Bitter gourd is fried separately first to prevent its bitterness from overwhelming the other vegetables.",
+    "Radhuni is a traditional Bengali spice blend; if unavailable, substitute with a pinch of fenugreek seeds."
+  ],
+  "needs_review": true,
+  "review_notes": "Source OCR quality is poor with significant garbled text in ingredient quantities. Servings not specified in original. Multiple vegetable quantities unclear due to OCR errors (listed as 'to taste'). Recipe is interpretable but quantities should be verified against original source."
+}

@@ -1,0 +1,253 @@
+{
+  "id": "grilled-cheese-with-roasted-vegetables-and-paprika-walnut-dip",
+  "slug": "grilled-cheese-with-roasted-vegetables-and-paprika-walnut-dip",
+  "title": "Grilled Cheese with Roasted Vegetables and Paprika-Walnut Dip",
+  "original_title": "Grillkäse mit Bohnen und Ofengemüse dazu rauchiger Paprika-Walnuss-Dip",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091138_005.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Pan-fried halloumi cheese served with roasted seasonal vegetables and cannellini beans, topped with a creamy smoky paprika and walnut dip with hints of lemon and Mediterranean spices.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 30,
+  "total_time_min": 45,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Mediterranean",
+  "tags": [
+    "vegetarian",
+    "cheese",
+    "beans",
+    "roasted vegetables",
+    "Mediterranean",
+    "dip"
+  ],
+  "allergens": [
+    "dairy",
+    "nuts",
+    "sesame",
+    "sulfites"
+  ],
+  "image": {
+    "url": "images/recipes/grilled-cheese-with-roasted-vegetables-and-paprika-walnut-dip.webp",
+    "thumb_url": "images/recipes/thumbs/grilled-cheese-with-roasted-vegetables-and-paprika-walnut-dip.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "2 baking sheets with parchment paper",
+    "Large skillet",
+    "Medium pot",
+    "Immersion blender with tall vessel",
+    "Measuring cups and spoons",
+    "Microplane or box grater",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "carrots",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "peeled, thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggplants",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "halved lengthwise, cut into ~1cm strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bell peppers",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "quartered, seeds removed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onions",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "peeled, halved, half thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "untreated lemon",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "zested, cut into 4 wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic cloves",
+      "quantity": 4.0,
+      "unit": "clove",
+      "preparation": "1 unpeeled for roasting, 1 raw peeled and thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "walnut kernels",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "toasted",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "smoked paprika powder",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cannellini beans, canned",
+      "quantity": 4.0,
+      "unit": "cans",
+      "preparation": "drained and rinsed",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "za'atar spice mix",
+      "quantity": null,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "halloumi cheese",
+      "quantity": 800.0,
+      "unit": "g",
+      "preparation": "sliced thin",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 120.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 240.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "balsamic vinegar",
+      "quantity": 20.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables",
+      "instruction": "Preheat the oven to 220°C (200°C convection). Peel the carrots if needed and slice thinly. Halve the eggplants lengthwise and cut into approximately 1cm wide strips. Quarter the bell peppers and remove the seeds. Peel the red onions, halve them, and thinly slice half of each onion. Zest the lemon and halve it, then cut into 4 wedges.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Roast vegetables",
+      "instruction": "Distribute the sliced carrots, bell peppers, eggplant strips, and onion slices onto two baking sheets lined with parchment paper. Toss each sheet with 1 tablespoon olive oil and 1/2 teaspoon salt. Add one unpeeled garlic clove to the vegetables. Roast in the preheated oven for about 20 minutes. After 12 minutes, remove the peppers and garlic clove to cool.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 3,
+      "title": "Toast walnuts",
+      "instruction": "Heat the walnuts in a large skillet over medium heat without any added fat for 1-2 minutes, stirring occasionally. Be careful not to let them darken too much. Transfer to a plate to cool. Meanwhile, finely dice the remaining onion halves and peel and thinly slice the raw garlic clove.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare paprika-walnut dip",
+      "instruction": "Cut the cooled roasted peppers into chunks. Peel the roasted garlic clove. Combine the roasted peppers and garlic, the toasted walnuts, 1 teaspoon smoked paprika powder, 4 tablespoons olive oil, and 2 teaspoons balsamic vinegar in a tall vessel. Use an immersion blender to puree until smooth and creamy. Season with salt, a squeeze of lemon juice, and additional smoked paprika powder to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Cook beans",
+      "instruction": "Rinse the drained canned beans in a sieve under cold water and drain well. In a medium pot, heat 4 tablespoons butter over medium-high heat. Add the diced onion, sliced garlic, 1 teaspoon salt, and the Za'atar spice mix. Cook for about 2 minutes, stirring occasionally, until lightly browned. Add the drained beans and 150ml water. Reduce heat to low and simmer for 5-6 minutes. Season with salt, pepper, lemon zest, and lemon juice to taste.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 6,
+      "title": "Fry grilled cheese",
+      "instruction": "Pat the halloumi cheese dry with paper towels and slice thinly. Heat 2 tablespoons olive oil in the same large skillet (used for walnuts) over medium-high heat. Fry the cheese slices for 2-3 minutes on each side until golden brown.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 7,
+      "title": "Plate and serve",
+      "instruction": "Arrange the fried halloumi, roasted vegetables, and cooked beans on serving plates. Top with the paprika-walnut dip. Garnish with smoked paprika powder, freshly ground pepper, and lemon zest. Serve with the lemon wedges on the side.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 988,
+    "protein_g": 39.5,
+    "carbs_g": 40.4,
+    "fat_g": 73.0,
+    "fiber_g": 18.2,
+    "salt_g": 0.5
+  },
+  "tips": [
+    "Toast the walnuts just until fragrant and lightly golden—do not let them burn.",
+    "Remove the peppers and garlic from the oven a few minutes early so they cool enough to handle.",
+    "Pat the halloumi completely dry before frying to achieve a crispy golden crust.",
+    "Thin the dip with additional olive oil or thicken it with less, depending on your preference.",
+    "Halloumi cheese has a high melting point, making it ideal for frying—it will soften but keep its shape."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

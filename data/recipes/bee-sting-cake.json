@@ -1,0 +1,186 @@
+{
+  "id": "bee-sting-cake",
+  "slug": "bee-sting-cake",
+  "title": "Bee Sting Cake",
+  "original_title": "Bienenstich",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-02-27_231602_005.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A classic German cake featuring a soft yeast dough topped with a golden honey-almond layer. The name 'Bee Sting' refers to the almond garnish that covers the top. This cake is tender, lightly sweetened, and perfect served warm.",
+  "servings": 4,
+  "prep_time_min": 25,
+  "cook_time_min": 30,
+  "total_time_min": 115,
+  "difficulty": "medium",
+  "category": "dessert",
+  "cuisine": "German",
+  "tags": [
+    "cake",
+    "yeast",
+    "almonds",
+    "honey",
+    "German",
+    "dessert",
+    "baked"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "dairy",
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/bee-sting-cake.webp",
+    "thumb_url": "images/recipes/thumbs/bee-sting-cake.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Mixing bowl",
+    "Cake pan (9-inch round)",
+    "Small saucepan",
+    "Measuring cups and spoons",
+    "Whisk"
+  ],
+  "ingredients": [
+    {
+      "name": "fresh yeast cube",
+      "quantity": 0.25,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "flour",
+      "quantity": 175.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 45.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "milk",
+      "quantity": 90.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 57.5,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "egg",
+      "quantity": 0.5,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "acacia honey",
+      "quantity": 30.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "almond flakes",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "sliced",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Activate yeast",
+      "instruction": "Smooth the fresh yeast cube with some of the sugar in a small bowl.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare warm milk",
+      "instruction": "Warm the milk to hand temperature (about 37°C). Remove from heat and stir in the butter.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Mix dry ingredients",
+      "instruction": "Combine flour, salt, and remaining sugar. Make a well in the center and add the yeast mixture.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Knead dough",
+      "instruction": "Whisk the egg in the warm milk. Pour into the flour well, mix all ingredients, and knead into a smooth dough.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "First rise",
+      "instruction": "Transfer dough to a greased cake pan. Cover and let rise for 1 hour.",
+      "timer_min": 60
+    },
+    {
+      "step_number": 6,
+      "title": "Prepare honey-almond topping",
+      "instruction": "In a saucepan, boil the sugar, honey, butter, and milk together.",
+      "timer_min": null
+    },
+    {
+      "step_number": 7,
+      "title": "Add almonds",
+      "instruction": "Stir the sliced almond flakes into the hot topping and immediately spread over the risen dough.",
+      "timer_min": null
+    },
+    {
+      "step_number": 8,
+      "title": "Bake",
+      "instruction": "Bake at 180°C for approximately 30 minutes until golden brown.",
+      "timer_min": 30
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Use fresh yeast for best results",
+    "Hand-warm milk is essential for proper fermentation",
+    "The almond topping should be spread immediately while still hot",
+    "Best served warm, can be reheated before serving"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

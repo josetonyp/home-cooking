@@ -1,0 +1,187 @@
+{
+  "id": "turkish-yogurt-cake",
+  "slug": "turkish-yogurt-cake",
+  "title": "Turkish Yogurt Cake",
+  "original_title": "Türkischer Joghurtkuchen",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-02-27_231602_007.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A moist yogurt cake with coconut flakes and raisins. The yogurt provides a tender crumb while butter and eggs keep it rich and satisfying. Simple, rustic, and perfect with coffee or tea.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 35,
+  "total_time_min": 50,
+  "difficulty": "easy",
+  "category": "dessert",
+  "cuisine": "German",
+  "tags": [
+    "cake",
+    "yogurt",
+    "coconut",
+    "raisins",
+    "dessert",
+    "baking"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy",
+    "eggs"
+  ],
+  "image": {
+    "url": "images/recipes/turkish-yogurt-cake.webp",
+    "thumb_url": "images/recipes/thumbs/turkish-yogurt-cake.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Springform or loaf pan",
+    "Mixing bowl",
+    "Whisk"
+  ],
+  "ingredients": [
+    {
+      "name": "flour",
+      "quantity": 112.5,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "baking powder",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "butter",
+      "quantity": 87.5,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 75.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "eggs",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yogurt",
+      "quantity": 87.5,
+      "unit": "g",
+      "preparation": "firm, full-fat preferred",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vanilla sugar",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "coconut flakes",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "raisins",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare dry ingredients",
+      "instruction": "Mix flour with baking powder in a small bowl.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cream sugar and eggs",
+      "instruction": "Whisk sugar with eggs until light and creamy.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Cool butter",
+      "instruction": "Melt butter and let it cool to room temperature.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Combine butter and yogurt",
+      "instruction": "Mix cooled butter with yogurt until well combined.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Add egg mixture",
+      "instruction": "Fold the egg-sugar mixture into the butter-yogurt mixture until no streaks remain.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Add mix-ins",
+      "instruction": "Stir in vanilla sugar, coconut flakes, and raisins.",
+      "timer_min": null
+    },
+    {
+      "step_number": 7,
+      "title": "Incorporate flour",
+      "instruction": "Add the flour mixture in several stages, stirring gently after each addition until just combined.",
+      "timer_min": null
+    },
+    {
+      "step_number": 8,
+      "title": "Prepare pan",
+      "instruction": "Pour batter into a greased springform or loaf pan.",
+      "timer_min": null
+    },
+    {
+      "step_number": 9,
+      "title": "Bake",
+      "instruction": "Bake in a preheated 180°C (350°F) oven until golden brown and a skewer inserted in the center comes out clean.",
+      "timer_min": 35
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Use firm, full-fat yogurt rather than low-fat varieties for the best texture",
+    "Let the butter cool before mixing with yogurt to prevent the eggs from curdling",
+    "Fold in the flour gently to avoid overmixing"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

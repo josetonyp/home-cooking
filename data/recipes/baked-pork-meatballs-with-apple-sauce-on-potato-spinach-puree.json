@@ -1,0 +1,238 @@
+{
+  "id": "baked-pork-meatballs-with-apple-sauce-on-potato-spinach-puree",
+  "slug": "baked-pork-meatballs-with-apple-sauce-on-potato-spinach-puree",
+  "title": "Baked Pork Meatballs with Apple Sauce on Potato-Spinach Puree",
+  "original_title": "Gebackene Schweinehackbällchen mit Apfelsauce an Kartoffel-Spinat-Püree",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091138_002.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Tender baked pork meatballs served with a creamy mustard-apple sauce over a smooth potato and spinach puree, finished with fresh green onions. A classic German home-cooking dish that layers savory pork with sweet apples and earthy spinach.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 35,
+  "total_time_min": 55,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "pork",
+    "meatballs",
+    "potatoes",
+    "spinach",
+    "apple sauce",
+    "mustard",
+    "baked"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy",
+    "eggs",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/baked-pork-meatballs-with-apple-sauce-on-potato-spinach-puree.webp",
+    "thumb_url": "images/recipes/thumbs/baked-pork-meatballs-with-apple-sauce-on-potato-spinach-puree.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet with parchment paper",
+    "Large pot",
+    "Medium pan",
+    "Potato masher",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "egg",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "finely diced",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pork ground meat",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "breadcrumbs",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "floury potatoes",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "peeled, cut into 2-3cm pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "apples",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "green onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced into rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "milk",
+      "quantity": 150.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "mustard",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare the meatballs",
+      "instruction": "Preheat the oven to 240°C (220°C fan). Peel and finely dice the garlic. Mix the ground pork with the diced garlic, breadcrumbs, salt, and pepper. Form into about 16 walnut-sized meatballs.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Bake the meatballs",
+      "instruction": "Place the meatballs on a parchment-lined baking sheet and bake in the preheated oven for about 20 minutes until golden brown and cooked through. Meanwhile, bring a large pot of well-salted water to a boil for the potatoes.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 3,
+      "title": "Cook the potatoes",
+      "instruction": "Peel the potatoes and cut them into 2-3 cm pieces. Add to the boiling water and cook for 12-14 minutes until tender. Drain in a sieve and return to the pot, then remove from heat.",
+      "timer_min": 13
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare the apple sauce",
+      "instruction": "Peel the apples and dice them, removing the cores. Melt 2 tablespoons of butter in a medium pan over medium heat. Sauté the apples for about 2 minutes, then add 2 tablespoons of flour and stir constantly for about 1 minute. Stir in 300 ml of water, 2 tablespoons of mustard, and 1 teaspoon of sugar. Cook for 2-3 minutes, stirring frequently, until a creamy sauce forms.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 5,
+      "title": "Finish the sauce and slice green onions",
+      "instruction": "Slice the green onions into fine rings. Season the sauce with salt and pepper to taste, then remove from heat.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Prepare the puree and assemble",
+      "instruction": "Mash the potatoes with 100-150 ml of milk and 2 tablespoons of butter until creamy. Fold in the spinach and season with salt and pepper to taste. Arrange the meatballs on the puree, drizzle with the apple sauce, garnish with the sliced green onions, and serve.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 698,
+    "protein_g": 36.6,
+    "carbs_g": 70.3,
+    "fat_g": 29.4,
+    "fiber_g": 2.0,
+    "salt_g": 7.0
+  },
+  "tips": [
+    "Use floury potatoes (Mehligkochende) for the creamiest, smoothest puree.",
+    "Form meatballs to uniform size for even and consistent baking.",
+    "Fresh baby spinach can be substituted with frozen spinach if needed—just thaw and squeeze out excess water before folding into the puree.",
+    "The apple-mustard sauce can be prepared while the meatballs bake to save time."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

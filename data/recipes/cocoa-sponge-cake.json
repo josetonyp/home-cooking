@@ -1,0 +1,143 @@
+{
+  "id": "cocoa-sponge-cake",
+  "slug": "cocoa-sponge-cake",
+  "title": "Cocoa Sponge Cake",
+  "original_title": "Biskuit",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-02-27_231602_004.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A light and airy German sponge cake made with whipped egg whites and yolks, flavored with cocoa and vanilla. The careful folding technique ensures a tender, fluffy crumb. Baked on a sheet to a light golden brown.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 20,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "dessert",
+  "cuisine": "German",
+  "tags": [
+    "cake",
+    "sponge",
+    "cocoa",
+    "eggs",
+    "baked"
+  ],
+  "allergens": [
+    "eggs"
+  ],
+  "image": {
+    "url": "images/recipes/cocoa-sponge-cake.webp",
+    "thumb_url": "images/recipes/thumbs/cocoa-sponge-cake.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Two mixing bowls",
+    "Electric mixer or whisk",
+    "Baking sheet",
+    "Parchment paper",
+    "Rubber spatula"
+  ],
+  "ingredients": [
+    {
+      "name": "eggs",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "large, separated (or 6 small)",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sugar",
+      "quantity": 75.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vanilla",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "preparation": "ground",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cornstarch",
+      "quantity": 25.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cocoa",
+      "quantity": 12.5,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven",
+      "instruction": "Preheat oven to 160°C (convection) or 180°C (conventional).",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Beat egg whites",
+      "instruction": "Beat the egg whites until foamy, then add 50 g of the sugar and continue beating until stiff peaks form.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Beat egg yolks",
+      "instruction": "In a separate bowl, beat the egg yolks with the remaining 100 g sugar until pale, foamy, and thick.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Add flavorings to yolks",
+      "instruction": "Add the ground vanilla and cocoa to the yolk mixture and fold in gently until well distributed.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Combine mixtures",
+      "instruction": "Add a small portion of the beaten egg whites to the yolk mixture and fold in gently. Slowly add the remaining egg whites, folding carefully to avoid deflating the mixture.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Prepare and fill baking sheet",
+      "instruction": "Line a baking sheet with parchment paper. Spread the batter onto the sheet (it does not need to cover the entire sheet) and smooth the surface.",
+      "timer_min": null
+    },
+    {
+      "step_number": 7,
+      "title": "Bake",
+      "instruction": "Bake for approximately 20 minutes until golden and a toothpick inserted in the center comes out clean.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 8,
+      "title": "Cool",
+      "instruction": "Remove from the oven and let cool. Carefully peel the biscuit from the parchment paper; it may stick slightly.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "If you prefer a lighter (non-cocoa) sponge, omit the cocoa and use an additional 25 g of cornstarch instead.",
+    "The careful folding of the egg whites is essential to maintain the airiness of the cake."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

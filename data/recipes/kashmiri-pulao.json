@@ -1,0 +1,232 @@
+{
+  "id": "kashmiri-pulao",
+  "slug": "kashmiri-pulao",
+  "title": "Kashmiri Pulao",
+  "original_title": "Kashmiri Pulao",
+  "source_language": "en",
+  "source_file": "English_OCR_1_12023-02-27_233412_006.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A fragrant basmati rice dish from Kashmir featuring paneer, cashews, raisins, and aromatic spices like cardamom, cinnamon, and bay leaves. The rice is infused with a spiced stock and finished with crispy fried onions and dum cooking for a light, fluffy texture.",
+  "servings": 4,
+  "prep_time_min": 30,
+  "cook_time_min": 40,
+  "total_time_min": 70,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Indian",
+  "tags": [
+    "rice",
+    "kashmiri",
+    "paneer",
+    "vegetarian",
+    "aromatic",
+    "spiced"
+  ],
+  "allergens": [
+    "dairy",
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/kashmiri-pulao.webp",
+    "thumb_url": "images/recipes/thumbs/kashmiri-pulao.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Kadai or deep frying pan",
+    "Deep pan with lid",
+    "Strainer",
+    "Absorbent paper"
+  ],
+  "ingredients": [
+    {
+      "name": "basmati rice",
+      "quantity": null,
+      "unit": "cups",
+      "preparation": "soaked for 30 minutes then drained",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "paneer",
+      "quantity": null,
+      "unit": "pcs",
+      "preparation": "cut into small pieces",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion",
+      "quantity": null,
+      "unit": "pcs",
+      "preparation": "sliced for frying and decoration",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "for deep frying",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "ghee",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "just a little",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cashew",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "raisins",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "black cardamom",
+      "quantity": null,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bay leaf",
+      "quantity": null,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cinnamon",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "stick or powder",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "powder or raw",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fennel seeds",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "green cardamom",
+      "quantity": null,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cloves",
+      "quantity": null,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Soak rice",
+      "instruction": "Soak rice in three cups of water for half an hour. Drain.",
+      "timer_min": 30
+    },
+    {
+      "step_number": 2,
+      "title": "Deep fry onions",
+      "instruction": "Heat oil in a kadai and deep-fry the onions till golden and crisp. Drain on absorbent paper.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare akhni (spiced stock)",
+      "instruction": "Bring water, black cardamoms, bay leaves, cloves, cinnamon, dry ginger powder or raw ginger, fennel seeds, and salt to a boil. Lower heat and simmer for fifteen to twenty minutes until stock is reduced. Remove from heat and strain the stock, discarding the spices.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 4,
+      "title": "Cook rice in stock",
+      "instruction": "Heat ghee in a deep pan, add green cardamoms, then add soaked rice and the spiced stock. Bring to a boil, lower heat, cover and cook until the rice is almost done.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Add toppings",
+      "instruction": "Gently stir in the paneer cubes, raisins and cashew nuts. Sprinkle fried onions over the rice.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Final steam cooking",
+      "instruction": "Cook on dum for another eight to ten minutes. Serve hot.",
+      "timer_min": 10
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Dum pukht (steam cooking) gives the rice its characteristic light, fluffy texture.",
+    "Use high-quality basmati rice for best results.",
+    "Fresh paneer yields better texture than stale paneer."
+  ],
+  "needs_review": true,
+  "review_notes": "Recipe lacks all ingredient quantities in source document. Cloves are mentioned in preparation instructions but not listed in ingredients section. Servings not specified in source. Quantities set to null pending confirmation. Inferred to serve approximately 4-5 based on context (3 cups soaking water)."
+}

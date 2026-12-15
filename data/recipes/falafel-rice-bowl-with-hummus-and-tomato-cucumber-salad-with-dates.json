@@ -1,0 +1,242 @@
+{
+  "id": "falafel-rice-bowl-with-hummus-and-tomato-cucumber-salad-with-dates",
+  "slug": "falafel-rice-bowl-with-hummus-and-tomato-cucumber-salad-with-dates",
+  "title": "Falafel Rice Bowl with Hummus and Tomato-Cucumber Salad with Dates",
+  "original_title": "Falafel-Reis-Bowl mit Hummus und Tomaten-Gurken-Salat mit Datteln",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-03-07_151027_004.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A fusion of Indian and Arabic influences in one vibrant bowl. Brown rice is sautéed with Madras curry and paprika, then topped with crispy falafel, garam masala-spiced hummus, and a fresh salad of tomatoes, cucumbers, and sweet dates. Everything is finished with a fresh cilantro garnish and tangy vinaigrette.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 20,
+  "total_time_min": 30,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Mediterranean",
+  "tags": [
+    "falafel",
+    "rice",
+    "hummus",
+    "vegetarian",
+    "fusion",
+    "salad",
+    "dates",
+    "curry",
+    "quick"
+  ],
+  "allergens": [
+    "sesame",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/falafel-rice-bowl-with-hummus-and-tomato-cucumber-salad-with-dates.webp",
+    "thumb_url": "images/recipes/thumbs/falafel-rice-bowl-with-hummus-and-tomato-cucumber-salad-with-dates.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large skillet",
+    "Kettle",
+    "Measuring cup"
+  ],
+  "ingredients": [
+    {
+      "name": "red bell pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "brown rice",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cucumber",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomato",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "dried dates",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "falafel",
+      "quantity": 2.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "frozen",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cilantro",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "madras curry powder",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garam masala",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hummus",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mustard",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": 1.25,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "white vinegar",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prep peppers and garlic",
+      "instruction": "Bring 700ml water to boil in a kettle. Quarter red peppers, remove seeds, and cut into approximately 1cm pieces. Peel garlic and mince finely.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Sauté peppers and garlic",
+      "instruction": "Heat 2 tablespoons olive oil in a medium pot over medium heat with 1 teaspoon salt. Add peppers and sauté for about 1 minute. Add minced garlic and curry powder and sauté for another 30 seconds.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 3,
+      "title": "Cook rice",
+      "instruction": "Add rice and boiling water to the pot with peppers. Bring to boil, then cover and simmer on low heat for 8-10 minutes until water is absorbed. Remove from heat and let rest for 5 minutes covered.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 4,
+      "title": "Make vinaigrette and salad",
+      "instruction": "Cut cucumber and tomatoes into approximately 0.5cm dice. Mix 1 teaspoon mustard with 2 tablespoons olive oil, 1 tablespoon white vinegar, 1/2 teaspoon sugar, and a pinch of salt. Combine dressing with cucumber, tomatoes, and dates.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Fry falafel",
+      "instruction": "Heat 2 tablespoons olive oil in a large skillet over medium heat. Add falafel and fry for about 4 minutes, turning occasionally, until golden brown on all sides.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Finely chop cilantro with stems. Stir garam masala into hummus. Distribute rice and falafel onto deep plates or bowls, garnish generously with cilantro, and serve with hummus and salad on the side.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 843,
+    "protein_g": 19.3,
+    "carbs_g": 92.8,
+    "fat_g": 42.0,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wash all vegetables thoroughly before preparation, particularly leafy greens and salads.",
+    "While rice is cooking, you can prepare the salad and fry the falafel to save time.",
+    "For extra flavor, toast the curry powder briefly in the hot oil before adding it to the peppers."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

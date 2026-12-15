@@ -1,0 +1,232 @@
+{
+  "id": "pork-fillet-with-onion-sauce-sweet-potato-mash-and-tomato-salad",
+  "slug": "pork-fillet-with-onion-sauce-sweet-potato-mash-and-tomato-salad",
+  "title": "Pork Fillet with Onion Sauce, Sweet Potato Mash and Tomato Salad",
+  "original_title": "Schweinefilet mit Zwiebelsauce dazu Süßkartoffelstampf und Tomatensalat",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091239_004.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Pan-seared pork medallions in a creamy mustard onion sauce, served with mashed sweet potatoes and fresh tomato salad. A complete German weeknight dinner combining tender vegetables, juicy pork, and bright vinegar-dressed tomatoes.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 30,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "pork",
+    "onion sauce",
+    "sweet potato",
+    "tomato",
+    "pan-seared",
+    "weeknight"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/pork-fillet-with-onion-sauce-sweet-potato-mash-and-tomato-salad.webp",
+    "thumb_url": "images/recipes/thumbs/pork-fillet-with-onion-sauce-sweet-potato-mash-and-tomato-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot with lid",
+    "Large skillet",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Sieve or colander"
+  ],
+  "ingredients": [
+    {
+      "name": "sweet potatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "peeled and cut into 2cm chunks",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and cut into 2cm chunks",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "cut into bite-sized pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled, halved, and sliced into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pork fillet",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut into 6 equal medallions",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "beef broth seasoning packet",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "green onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut into thin rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "mustard",
+      "quantity": 4.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "honey",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook vegetables",
+      "instruction": "In a large pot, bring lightly salted water to a boil. Peel the sweet potatoes and cut into approximately 2cm chunks. Peel the carrots and cut into approximately 2cm chunks. Add vegetables to the pot and cook for 10-12 minutes until tender. Drain through a sieve, reserving the cooking water.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare tomato salad",
+      "instruction": "Whisk together 2 tablespoons olive oil, 4 tablespoons vinegar, and 1 teaspoon honey. Season with salt and pepper to taste. Cut tomatoes into bite-sized pieces. Peel the onions, halve, and slice into thin strips. Combine tomatoes and approximately one-third of the onion slices with the dressing, then season again to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Sear pork medallions",
+      "instruction": "Pat the pork fillet dry. Cut into 6 equal medallions and season each with a pinch of salt and pepper. Heat 2 tablespoons olive oil in a large skillet over high heat. Fry the medallions 2-3 minutes on each side. Remove to a plate and cover to keep warm.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 4,
+      "title": "Cook remaining onions",
+      "instruction": "In the same skillet, cook the remaining onion slices with 1 tablespoon butter and a generous pinch of salt over medium-high heat for 2-3 minutes, until softened and beginning to brown.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 5,
+      "title": "Make onion sauce",
+      "instruction": "Dust the cooked onions with 1 packet beef broth seasoning and 1 tablespoon wheat flour. Cook for another 1-2 minutes. Pour in 500ml of the reserved cooking water and stir in 4 teaspoons mustard. Simmer for 3-4 minutes, then season with salt and pepper. Place the pork medallions into the sauce to keep warm.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Prepare sweet potato mash",
+      "instruction": "Cut the green onions into thin rings. Melt 1 tablespoon butter in the pot over low heat, then remove from heat. Return the cooked sweet potatoes and carrots to the pot and mash into a rough puree. Add a little cooking water if needed for consistency. Stir in the green onions and season with salt and pepper. Serve the mash with the pork medallions and sauce, accompanied by the tomato salad.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 600,
+    "protein_g": 34.7,
+    "carbs_g": 49.2,
+    "fat_g": 27.0,
+    "fiber_g": null,
+    "salt_g": 1.2
+  },
+  "tips": [
+    "Wash vegetables thoroughly, especially leafy greens and salads",
+    "The mash is best served immediately after mashing for optimal texture",
+    "Let the pork rest in the warm sauce for a few minutes before serving for extra tenderness"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

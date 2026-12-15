@@ -1,0 +1,205 @@
+{
+  "id": "risotto-with-grilled-cheese-and-brussels-sprouts-with-parsley-and-lemon",
+  "slug": "risotto-with-grilled-cheese-and-brussels-sprouts-with-parsley-and-lemon",
+  "title": "Risotto with Grilled Cheese and Brussels Sprouts with Parsley and Lemon",
+  "original_title": "Risotto mit Grillkäse und Rosenkohl verfeinert mit Petersilie und Zitrone",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_090306.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A classic creamy risotto combined with roasted Brussels sprouts and cubed grilled cheese for an elegant vegetarian main course. The dish is finished with fresh parsley and bright lemon juice to brighten the rich, creamy rice. The combination of tender vegetables and melted cheese creates a comforting yet sophisticated dish.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 25,
+  "total_time_min": 35,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Italian",
+  "tags": [
+    "vegetarian",
+    "risotto",
+    "cheese",
+    "Brussels sprouts",
+    "lemon",
+    "parsley"
+  ],
+  "allergens": [
+    "dairy",
+    "gluten"
+  ],
+  "image": {
+    "url": "images/recipes/risotto-with-grilled-cheese-and-brussels-sprouts-with-parsley-and-lemon.webp",
+    "thumb_url": "images/recipes/thumbs/risotto-with-grilled-cheese-and-brussels-sprouts-with-parsley-and-lemon.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot",
+    "Medium pan with lid",
+    "Measuring cup",
+    "Box grater",
+    "Citrus press"
+  ],
+  "ingredients": [
+    {
+      "name": "leek",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved lengthwise and sliced into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsley",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "finely chopped with stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth powder",
+      "quantity": null,
+      "unit": "packet",
+      "preparation": "dissolved in 1L hot water",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "risotto rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "Italian spice blend",
+      "quantity": null,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "Brussels sprouts",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "trimmed at base and halved lengthwise, outer leaves removed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "zest removed, halved, one half juiced, other half cut into wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "grilled cheese",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "cut into 1cm cubes",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare leek and broth",
+      "instruction": "Halve the leek lengthwise and slice into thin strips. Finely chop parsley with stems. Dissolve the vegetable broth powder in 1 liter of hot water and keep warm.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cook risotto",
+      "instruction": "In a medium pot, lightly toast the leek and risotto rice with 1 tablespoon olive oil for 2 minutes until translucent. Add approximately 250ml warm broth and stir constantly to prevent sticking. Continue adding broth gradually and stirring for approximately 20 minutes total, until all broth is absorbed and rice is tender but still firm to the bite. Season with 1/4 of the Italian spice blend and salt.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare Brussels sprouts",
+      "instruction": "Trim Brussels sprouts at the base and halve them lengthwise. Carefully peel away and set aside the outer leaves. Zest the lemon and halve it; squeeze juice from one half and cut the other half into wedges.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Roast Brussels sprouts",
+      "instruction": "Heat Brussels sprout halves in a medium pan with 1 tablespoon olive oil, 1/2 teaspoon salt, and a pinch of sugar over medium heat for 2 minutes. Add approximately 4 tablespoons water, cover, and steam for 5 minutes. During the last 2 minutes, stir in the reserved outer leaves and continue cooking. Meanwhile, cut the grilled cheese into 1cm cubes.",
+      "timer_min": 9
+    },
+    {
+      "step_number": 5,
+      "title": "Pan-fry cheese",
+      "instruction": "Remove Brussels sprouts from the pan and set aside. Fry the cheese cubes in the same pan over medium heat for approximately 4 minutes, browning all sides until golden.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve risotto",
+      "instruction": "Stir the chopped parsley into the risotto, then season with 1-2 teaspoons lemon zest, lemon juice to taste, and additional salt and pepper. Arrange the roasted Brussels sprouts and pan-fried cheese on top of the risotto. Serve with lemon wedges on the side.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 908,
+    "protein_g": 37.9,
+    "carbs_g": 97.2,
+    "fat_g": 40.3,
+    "fiber_g": 6.0,
+    "salt_g": 1.4
+  },
+  "tips": [
+    "Stir the risotto constantly to release the rice's starch, creating the creamy texture",
+    "Keep the broth warm on a separate burner for best results",
+    "The Brussels sprouts and cheese can be prepared while the risotto cooks, as they can be kept warm",
+    "Optional: add 1 teaspoon butter at the end for extra richness"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

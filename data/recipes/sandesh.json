@@ -1,0 +1,127 @@
+{
+  "id": "sandesh",
+  "slug": "sandesh",
+  "title": "Sandesh",
+  "original_title": "Sandesh",
+  "source_language": "en",
+  "source_file": "English_OCR_1_12023-02-27_233412_005.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Sandesh is a traditional Bengali cottage cheese-based sweet made from curdled milk mixed with sugar or jaggery and dry fruits. The paneer is cooked until it separates cleanly from the pan, then shaped into balls or squares.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 30,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "dessert",
+  "cuisine": "Indian",
+  "tags": [
+    "bengali",
+    "sweet",
+    "vegetarian",
+    "paneer-based",
+    "traditional"
+  ],
+  "allergens": [
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/sandesh.webp",
+    "thumb_url": "images/recipes/thumbs/sandesh.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Large pot",
+    "Cloth for straining",
+    "Pan",
+    "Spoon for stirring"
+  ],
+  "ingredients": [
+    {
+      "name": "milk",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon juice or vinegar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar or jaggery",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "dry fruits",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "chopped",
+      "aisle": "pantry",
+      "optional": true,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Curdle the milk",
+      "instruction": "Boil milk and add lemon juice, vinegar, or citric acid powder to curdle it.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Strain the curds",
+      "instruction": "Strain the curdled milk through cloth to drain the whey.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Add sugar and mash",
+      "instruction": "Add a small amount of sugar to the strained paneer and mash it properly.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Heat in pan",
+      "instruction": "Place the paneer mixture in a pan and heat it, adding jaggery.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Stir until separated",
+      "instruction": "Continue stirring until the mixture separates cleanly from the sides of the pan.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Add dry fruits",
+      "instruction": "Add chopped dry fruits and mix well.",
+      "timer_min": null
+    },
+    {
+      "step_number": 7,
+      "title": "Shape and set",
+      "instruction": "Form the mixture into balls or cut into square pieces. Allow to cool before serving.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "This traditional Bengali sweet keeps well when stored in an airtight container at room temperature",
+    "Adjust sweetness by varying the ratio of sugar to jaggery based on preference"
+  ],
+  "needs_review": true,
+  "review_notes": "Source text contains OCR errors that affect clarity ('le-ion' for 'lemon', 'aining' for 'draining', 'suga' for 'sugar'). No ingredient quantities specified in original. Step 4 reference to 'oven' appears unclear—traditional sandesh is typically made entirely on stovetop. Recipe interpretation based on standard sandesh preparation methods."
+}

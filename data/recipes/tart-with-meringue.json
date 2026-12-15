@@ -1,0 +1,188 @@
+{
+  "id": "tart-with-meringue",
+  "slug": "tart-with-meringue",
+  "title": "Tart with Meringue",
+  "original_title": "Tarte mit Baiser",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-02-27_231602.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A German dessert pairing crispy, buttery pastry with sour fruit and jam, topped with glossy meringue. The sweet meringue perfectly balances tart berries like currants or rhubarb, and is briefly broiled until golden.",
+  "servings": 4,
+  "prep_time_min": 25,
+  "cook_time_min": 30,
+  "total_time_min": 75,
+  "difficulty": "medium",
+  "category": "dessert",
+  "cuisine": "German",
+  "tags": [
+    "tart",
+    "meringue",
+    "berries",
+    "dessert",
+    "pastry"
+  ],
+  "allergens": [
+    "eggs",
+    "gluten",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/tart-with-meringue.webp",
+    "thumb_url": "images/recipes/thumbs/tart-with-meringue.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Tart pan",
+    "Parchment paper",
+    "Pie weights or dried beans",
+    "Pot",
+    "Sieve (optional)",
+    "Whisk or mixer"
+  ],
+  "ingredients": [
+    {
+      "name": "flour",
+      "quantity": 133.33,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 0.67,
+      "unit": "tbsp",
+      "preparation": "for the dough",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "butter",
+      "quantity": 83.33,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "egg yolks",
+      "quantity": 1.33,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon zest",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "berries",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "jam",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "or made fresh from berries",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "egg whites",
+      "quantity": 1.33,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sugar",
+      "quantity": 66.67,
+      "unit": "g",
+      "preparation": "for meringue (40-60g per egg white)",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Make the pastry dough",
+      "instruction": "Rub butter into flour using your fingertips until it resembles breadcrumbs. Add sugar, salt, egg yolks, and lemon zest. Mix until combined, then chill.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Line the tart form",
+      "instruction": "Butter a tart form or pan. Roll out the chilled dough and line the form, using your hands to press it into place if needed.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Blind bake the crust",
+      "instruction": "Preheat oven to 175°C (347°F) with fan/convection. Cover the dough with parchment paper and weigh down with dried legumes or pie weights. Bake for 12 minutes.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 4,
+      "title": "Finish the crust",
+      "instruction": "Remove the weights and parchment paper. Bake for another 5 minutes until the crust is lightly golden. Remove and let cool completely.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare the berry filling",
+      "instruction": "If making jam fresh: take some berries, weigh them, add an equal weight of sugar, place in a pot and cook briefly until jam forms. Strain through a sieve if you prefer to remove seeds. Brush the cooled crust with jam and arrange fresh berries on top.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Make the meringue",
+      "instruction": "Beat egg whites until foamy. Gradually add sugar while continuing to beat until stiff, glossy peaks form.",
+      "timer_min": null
+    },
+    {
+      "step_number": 7,
+      "title": "Top and broil",
+      "instruction": "Spread the meringue over the berries. Place under the broiler for a very brief time (1-3 minutes) until the meringue is lightly browned. Watch carefully as it browns quickly.",
+      "timer_min": 2
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "The meringue must be broiled VERY BRIEFLY—watch carefully as it burns easily.",
+    "If you don't have suitable jam on hand, you can quickly make it from the berries themselves as described in step 5.",
+    "If you prefer berries without seeds in your jam, strain through a fine sieve before spreading.",
+    "Any tart fruit works well with the sweet meringue: currants, rhubarb, or even lemon curd are traditional pairings.",
+    "Make sure the crust is completely cooled before topping to prevent the jam from melting and the meringue from sliding."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -10,20 +10,36 @@ sys.path.insert(0, str(REPO_ROOT / "scripts"))
 import build_index  # noqa: E402
 
 
-def test_build_produces_index_with_five_recipes(tmp_path):
+SEED_SLUGS = {
+    "pissaladiere",
+    "fruity-curry-chicken",
+    "la-villa-country-bread",
+    "korean-bibimbap-beef-spinach",
+    "classic-cheesecake",
+}
+
+
+def test_build_enumerates_every_recipe_on_disk(tmp_path):
     index = build_index.build(
         recipes_dir=REPO_ROOT / "data" / "recipes",
         index_path=tmp_path / "index.json",
     )
-    assert index["recipe_count"] == 5
+    on_disk = len(list((REPO_ROOT / "data" / "recipes").glob("*.json")))
+    assert index["recipe_count"] == on_disk, (
+        f"index says {index['recipe_count']} but {on_disk} JSONs are on disk — "
+        "the pipeline silently skipped at least one file"
+    )
+    assert on_disk >= 5, f"only {on_disk} recipes on disk; the five seeds must survive"
+
+
+def test_the_five_seed_slugs_are_still_in_the_index(tmp_path):
+    index = build_index.build(
+        recipes_dir=REPO_ROOT / "data" / "recipes",
+        index_path=tmp_path / "index.json",
+    )
     slugs = {r["slug"] for r in index["recipes"]}
-    assert slugs == {
-        "pissaladiere",
-        "fruity-curry-chicken",
-        "la-villa-country-bread",
-        "korean-bibimbap-beef-spinach",
-        "classic-cheesecake",
-    }
+    missing = SEED_SLUGS - slugs
+    assert not missing, f"seed recipes missing from index: {missing}"
 
 
 def test_every_summary_has_a_thumb_url_and_ingredient_names():

@@ -1,0 +1,205 @@
+{
+  "id": "roasted-vegetables-with-lentils-and-feta-cheese",
+  "slug": "roasted-vegetables-with-lentils-and-feta-cheese",
+  "title": "Roasted Vegetables with Lentils and Feta Cheese",
+  "original_title": "Kichererbsen-Blumenkohl-Curry",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-03-07_151027_001.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A Mediterranean-inspired dish featuring roasted carrots, fennel, and onions served warm with lentils and a creamy feta and herb dressing, finished with pomegranate molasses.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 30,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Mediterranean",
+  "tags": [
+    "vegetarian",
+    "lentils",
+    "feta cheese",
+    "roasted vegetables"
+  ],
+  "allergens": [
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/roasted-vegetables-with-lentils-and-feta-cheese.webp",
+    "thumb_url": "images/recipes/thumbs/roasted-vegetables-with-lentils-and-feta-cheese.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet and baking paper",
+    "Medium pot",
+    "Grater",
+    "Citrus press",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "carrots",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "halved or quartered lengthwise",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fennel bulbs",
+      "quantity": 2.67,
+      "unit": "pcs",
+      "preparation": "halved lengthwise, cored, sliced 0.5-1 cm thin",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onions",
+      "quantity": 2.67,
+      "unit": "pcs",
+      "preparation": "one into wedges and separated, one finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "feta cheese",
+      "quantity": 133.33,
+      "unit": "g",
+      "preparation": "crumbled",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemons",
+      "quantity": 2.67,
+      "unit": "pcs",
+      "preparation": "untreated, zested and juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red chili pepper",
+      "quantity": 1.33,
+      "unit": "pcs",
+      "preparation": "sliced into thin rings, seeds removed for less heat",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tarragon and mint",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "leaves picked and roughly chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lentils",
+      "quantity": 2.67,
+      "unit": "cans",
+      "preparation": "drained and rinsed",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pomegranate molasses",
+      "quantity": 1.33,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "honey",
+      "quantity": 2.67,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare and roast vegetables",
+      "instruction": "Preheat oven to 220°C (200°C fan). Peel carrots if needed and halve or quarter lengthwise. Halve fennel lengthwise, remove core, slice 0.5-1 cm thin. Peel onions, slice one into wedges and separate layers, finely dice the other. Toss carrots, fennel, and onion wedges with 2 tbsp olive oil, 2 pinches salt, and 2 pinches pepper. Roast 25-30 minutes until tender and golden brown at edges, stirring halfway.",
+      "timer_min": 27
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare flavoring ingredients",
+      "instruction": "While vegetables roast, zest the lemons and halve them to juice. Slice red chili into thin rings, removing seeds for less heat if desired. Pick tarragon and mint leaves and roughly chop. Crumble feta cheese with your fingers or a fork.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Warm lentils",
+      "instruction": "Rinse lentils in a sieve with cold water and drain. In a medium pot, fry the diced onion with 1 tbsp olive oil and a pinch of salt over medium heat for 2-3 minutes until translucent. Add lentils with 2-3 tbsp water and warm over low to medium heat for 5-10 minutes until liquid evaporates, stirring occasionally.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 4,
+      "title": "Make herb and feta dressing",
+      "instruction": "Mix half the crumbled feta cheese with 2 tsp honey, lemon zest, 3-4 tbsp lemon juice, 2 tbsp olive oil, 1 pinch salt, and 1 pinch pepper until creamy. Fold in tarragon, about 2/3 of the mint, and sliced chili to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Assemble and serve",
+      "instruction": "Season warm lentils with 2 tsp pomegranate molasses (or more to taste) and adjust salt and pepper. Arrange lentils with roasted vegetables on plates, garnish with remaining feta cheese and remaining mint, and drizzle generously with herb dressing.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 486,
+    "protein_g": 16.2,
+    "carbs_g": 42.5,
+    "fat_g": 26.1,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wash all vegetables thoroughly before preparation.",
+    "Adjust chili heat level to preference.",
+    "Serve warm with pita bread as originally described."
+  ],
+  "needs_review": true,
+  "review_notes": "Title lists 'Kichererbsen' (chickpeas) and 'Blumenkohl' (cauliflower) but recipe uses 'Linsen' (lentils) with no cauliflower. Source product description mentions yogurt sauce and coconut flakes not present in ingredient list. Title may be outdated or variant mislabeling."
+}

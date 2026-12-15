@@ -1,0 +1,232 @@
+{
+  "id": "colorful-roasted-vegetable-salad-with-avocado-cream-and-pistachios",
+  "slug": "colorful-roasted-vegetable-salad-with-avocado-cream-and-pistachios",
+  "title": "Colorful roasted vegetable salad with avocado cream and pistachios",
+  "original_title": "Bunter Ofengemüse-Salat mit Avocadocreme und Pistazien",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091239_002.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A vibrant salad featuring roasted potatoes and beetroot seasoned with Ras el hanout spices, topped with smooth avocado cream, fresh mint and parsley, and roasted pistachios, served over peppery arugula.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 25,
+  "total_time_min": 45,
+  "difficulty": "easy",
+  "category": "salad",
+  "cuisine": "Mediterranean",
+  "tags": [
+    "vegetarian",
+    "roasted vegetables",
+    "avocado",
+    "pistachios",
+    "quick"
+  ],
+  "allergens": [
+    "gluten",
+    "soy",
+    "mustard",
+    "tree nuts"
+  ],
+  "image": {
+    "url": "images/recipes/colorful-roasted-vegetable-salad-with-avocado-cream-and-pistachios.webp",
+    "thumb_url": "images/recipes/thumbs/colorful-roasted-vegetable-salad-with-avocado-cream-and-pistachios.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking tray and parchment paper",
+    "Immersion blender with tall container",
+    "Vegetable peeler",
+    "Box grater",
+    "Citrus press"
+  ],
+  "ingredients": [
+    {
+      "name": "floury potatoes",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "cut into 2cm cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "beetroots",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "peeled, cut into 1.5cm cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ras el hanout spice mix",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "avocados",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "one blended for cream, one sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsley",
+      "quantity": 5.0,
+      "unit": "g",
+      "preparation": "leaves and stems separated, chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mint",
+      "quantity": 5.0,
+      "unit": "g",
+      "preparation": "leaves chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "unwaxed lemons",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "zested and juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 25.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pistachios",
+      "quantity": 60.0,
+      "unit": "g",
+      "preparation": "roughly chopped",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "arugula",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mustard",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables",
+      "instruction": "Preheat oven to 240°C (220°C convection). Cut potatoes with skin into approximately 2cm cubes. Peel beetroots and cut into approximately 1.5cm cubes. Wear kitchen gloves and an apron when handling beetroots as they stain heavily.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Roast vegetables",
+      "instruction": "Mix the spice blend with 2 tablespoons olive oil and a strong pinch each of salt and pepper. Toss potatoes and beetroots with the spiced oil on a parchment-lined baking tray. Roast in the oven for 20-30 minutes until vegetables are cooked through and crispy at the edges.",
+      "timer_min": 25
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare avocado cream components",
+      "instruction": "Halve one avocado, remove the pit, and scoop the flesh out with a large spoon. Separate parsley leaves from stems and roughly chop the stems; set leaves aside. Zest the lemons, then halve and juice them.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Blend avocado cream",
+      "instruction": "In a tall container, puree the avocado flesh with 2 teaspoons soy sauce, 2 tablespoons mustard, the lemon juice, lemon zest, parsley stems, and approximately 5 tablespoons water using an immersion blender until smooth. Season with salt and pepper. Add more water and soy sauce to taste if needed.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare salad components",
+      "instruction": "Roughly chop the pistachios. Halve the second avocado, remove the pit, scoop out the flesh, and slice into approximately 0.5cm thick slices. Toss arugula with 2 tablespoons olive oil, 1 tablespoon vinegar, and a strong pinch each of salt and pepper.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Assemble and serve",
+      "instruction": "Separate mint leaves from stems and roughly chop them along with the reserved parsley leaves. Arrange roasted vegetables with arugula, avocado slices, and avocado cream on a plate. Garnish with mint, parsley, and pistachios and serve.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 640,
+    "protein_g": 14.3,
+    "carbs_g": 67.5,
+    "fat_g": 35.1,
+    "fiber_g": 14.0,
+    "salt_g": 2.5
+  },
+  "tips": [
+    "Beetroot stains heavily, so wear kitchen gloves and an apron when handling and cutting it.",
+    "Make the avocado cream just before serving to prevent the avocado from browning."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

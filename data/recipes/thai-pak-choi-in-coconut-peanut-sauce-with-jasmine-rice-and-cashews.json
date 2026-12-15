@@ -1,0 +1,244 @@
+{
+  "id": "thai-pak-choi-in-coconut-peanut-sauce-with-jasmine-rice-and-cashews",
+  "slug": "thai-pak-choi-in-coconut-peanut-sauce-with-jasmine-rice-and-cashews",
+  "title": "Thai Pak Choi in Coconut Peanut Sauce with Jasmine Rice and Cashews",
+  "original_title": "Thailändisches Pak-Choi-Kokosmilch-Gemüse mit Jasminreis und gerösteten Cashewkernen",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-02-27_232827.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A Thai-inspired vegetable dish featuring tender pak choi and carrots in a creamy peanut and coconut milk sauce, served over aromatic jasmine rice and topped with toasted cashew nuts. This accessible Asian-style main course combines nutty flavors with the fresh notes of cilantro and lime.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "total_time_min": 40,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Thai",
+  "tags": [
+    "pak choi",
+    "coconut milk",
+    "peanut butter",
+    "vegetarian",
+    "asian",
+    "rice",
+    "stir-fry",
+    "quick"
+  ],
+  "allergens": [
+    "gluten",
+    "peanuts",
+    "soy",
+    "tree nuts"
+  ],
+  "image": {
+    "url": "images/recipes/thai-pak-choi-in-coconut-peanut-sauce-with-jasmine-rice-and-cashews.webp",
+    "thumb_url": "images/recipes/thumbs/thai-pak-choi-in-coconut-peanut-sauce-with-jasmine-rice-and-cashews.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Sieve",
+    "Small pot with lid",
+    "Whisk",
+    "Large pan or wok",
+    "Paper towels"
+  ],
+  "ingredients": [
+    {
+      "name": "pak choi",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut into 2cm pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrot",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red chili",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "minced, seeds removed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lime",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "minced",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cilantro",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "fresh leaves",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "jasmine rice",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "coconut milk",
+      "quantity": 500.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "peanut butter",
+      "quantity": 60.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 40.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cashew nuts",
+      "quantity": 40.0,
+      "unit": "g",
+      "preparation": "toasted",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "oil",
+      "quantity": 0.5,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare jasmine rice",
+      "instruction": "Rinse jasmine rice in a sieve with cold water until water runs clear. Bring 300ml water with salt to a boil in a small pot, stir in rice. Bring to a boil, cover, and simmer on low heat for about 10 minutes. Remove from heat and let stand covered for at least 10 minutes.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare vegetables and herbs",
+      "instruction": "Wash pak choi and cut into 2cm pieces. Wash carrot, peel, and slice. Wash chili, remove seeds, and mince finely. Peel ginger and mince very small. Peel garlic and mince finely. Juice the lime. Wash cilantro, shake dry, pluck leaves and chop roughly.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 3,
+      "title": "Make peanut-coconut sauce",
+      "instruction": "In a bowl, whisk together coconut milk, garlic, ginger, peanut butter, soy sauce, 1 tsp vinegar, 1 tbsp water, 1 tsp sugar, and a bit of chili until smooth.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Toast cashews",
+      "instruction": "In a large pan or wok, toast cashew nuts without fat until fragrant. Remove, let cool briefly, then chop roughly. Wipe the pan with paper towel.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Cook vegetables with sauce",
+      "instruction": "Heat 1/2 tbsp oil in the pan. Add carrot and sauté for about 3 minutes. Add pak choi and sauté for 2-3 minutes. Add lime juice and sauté briefly. Pour in the coconut milk sauce and simmer for about 5 minutes.",
+      "timer_min": 13
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Fluff jasmine rice with a fork. Distribute rice onto plates and arrange pak choi coconut vegetable on top. Sprinkle with cashews and cilantro.",
+      "timer_min": 5
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 725,
+    "protein_g": 16,
+    "carbs_g": 73,
+    "fat_g": 40,
+    "fiber_g": 5,
+    "salt_g": null
+  },
+  "tips": [
+    "Toast the cashews without oil to bring out their natural nutty flavor.",
+    "Fresh jasmine rice should rest for at least 10 minutes after cooking to absorb steam properly.",
+    "The peanut-coconut sauce can be prepared while the rice is resting to save active cooking time."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

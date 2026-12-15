@@ -1,7 +1,272 @@
 {
-  "generated_at": "2026-12-15T15:41:23+00:00",
-  "recipe_count": 5,
+  "generated_at": "2026-12-15T16:19:19+00:00",
+  "recipe_count": 57,
   "recipes": [
+    {
+      "id": "apple-crumble",
+      "slug": "apple-crumble",
+      "title": "Apple Crumble",
+      "original_title": "Apple Crumble",
+      "category": "dessert",
+      "cuisine": "German",
+      "total_time_min": 60,
+      "servings": 4,
+      "tags": [
+        "apple",
+        "crumble",
+        "baked",
+        "butter",
+        "comfort food",
+        "crowd-pleaser"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/apple-crumble.webp",
+      "ingredient_names": [
+        "apples",
+        "cornstarch",
+        "flour",
+        "butter",
+        "superfine sugar",
+        "salt"
+      ]
+    },
+    {
+      "id": "baked-pork-meatballs-with-apple-sauce-on-potato-spinach-puree",
+      "slug": "baked-pork-meatballs-with-apple-sauce-on-potato-spinach-puree",
+      "title": "Baked Pork Meatballs with Apple Sauce on Potato-Spinach Puree",
+      "original_title": "Gebackene Schweinehackbällchen mit Apfelsauce an Kartoffel-Spinat-Püree",
+      "category": "main",
+      "cuisine": "German",
+      "total_time_min": 55,
+      "servings": 4,
+      "tags": [
+        "pork",
+        "meatballs",
+        "potatoes",
+        "spinach",
+        "apple sauce",
+        "mustard",
+        "baked"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "eggs",
+        "mustard"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/baked-pork-meatballs-with-apple-sauce-on-potato-spinach-puree.webp",
+      "ingredient_names": [
+        "egg",
+        "garlic cloves",
+        "pork ground meat",
+        "breadcrumbs",
+        "floury potatoes",
+        "apples",
+        "green onions",
+        "baby spinach",
+        "milk",
+        "butter",
+        "mustard",
+        "wheat flour",
+        "salt",
+        "pepper",
+        "sugar"
+      ]
+    },
+    {
+      "id": "baked-potatoes-with-creamy-mushroom-sauce-and-green-salad",
+      "slug": "baked-potatoes-with-creamy-mushroom-sauce-and-green-salad",
+      "title": "Baked Potatoes with Creamy Mushroom Sauce and Green Salad",
+      "original_title": "Ofenkartoffeln mit cremiger Pilzsauce dazu grüner Salat mit Tomate",
+      "category": "main",
+      "cuisine": "European",
+      "total_time_min": 55,
+      "servings": 4,
+      "tags": [
+        "vegetarian",
+        "potatoes",
+        "mushroom",
+        "comfort food",
+        "creamy sauce",
+        "baked"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "milk",
+        "sulfites"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/baked-potatoes-with-creamy-mushroom-sauce-and-green-salad.webp",
+      "ingredient_names": [
+        "waxy potatoes",
+        "mushrooms",
+        "scallions (leeks)",
+        "garlic",
+        "hard cheese",
+        "tomatoes",
+        "vegetable broth seasoning",
+        "mixed salad greens",
+        "milk",
+        "butter",
+        "flour (wheat)",
+        "salt",
+        "pepper",
+        "balsamic vinegar"
+      ]
+    },
+    {
+      "id": "bee-sting-cake",
+      "slug": "bee-sting-cake",
+      "title": "Bee Sting Cake",
+      "original_title": "Bienenstich",
+      "category": "dessert",
+      "cuisine": "German",
+      "total_time_min": 115,
+      "servings": 4,
+      "tags": [
+        "cake",
+        "yeast",
+        "almonds",
+        "honey",
+        "German",
+        "dessert",
+        "baked"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "dairy",
+        "nuts"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/bee-sting-cake.webp",
+      "ingredient_names": [
+        "fresh yeast cube",
+        "flour",
+        "sugar",
+        "salt",
+        "milk",
+        "butter",
+        "egg",
+        "acacia honey",
+        "almond flakes"
+      ]
+    },
+    {
+      "id": "carrot-halwa",
+      "slug": "carrot-halwa",
+      "title": "Carrot Halwa",
+      "original_title": "Carrot HaLwa",
+      "category": "dessert",
+      "cuisine": "Indian",
+      "total_time_min": 40,
+      "servings": 4,
+      "tags": [
+        "carrot",
+        "halwa",
+        "sweet",
+        "vegetarian",
+        "slow-cooked",
+        "nuts"
+      ],
+      "allergens": [
+        "dairy",
+        "nuts"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/carrot-halwa.webp",
+      "ingredient_names": [
+        "carrot",
+        "milk",
+        "ghee",
+        "sugar",
+        "cashew",
+        "raisins",
+        "almonds",
+        "pistachio"
+      ]
+    },
+    {
+      "id": "chana-masala",
+      "slug": "chana-masala",
+      "title": "Chana Masala",
+      "original_title": "Ghana Masala",
+      "category": "main",
+      "cuisine": "Indian",
+      "total_time_min": 50,
+      "servings": 4,
+      "tags": [
+        "chickpea",
+        "vegetarian",
+        "spiced",
+        "comfort food",
+        "curry"
+      ],
+      "allergens": [],
+      "needs_review": true,
+      "thumb_url": "images/recipes/thumbs/chana-masala.webp",
+      "ingredient_names": [
+        "chickpeas",
+        "oil",
+        "onion",
+        "tomato",
+        "ginger garlic paste",
+        "turmeric powder",
+        "cumin powder",
+        "red chilly powder",
+        "garam masala",
+        "bay leaf",
+        "kasuri meethi",
+        "salt",
+        "sugar"
+      ]
+    },
+    {
+      "id": "chicken-stroganoff-with-mushrooms-and-carrots",
+      "slug": "chicken-stroganoff-with-mushrooms-and-carrots",
+      "title": "Chicken Stroganoff with Mushrooms and Carrots",
+      "original_title": "Feines Hähnchen-Stroganoff mit Champignons und Karotten",
+      "category": "main",
+      "cuisine": "German",
+      "total_time_min": 45,
+      "servings": 4,
+      "tags": [
+        "chicken",
+        "stroganoff",
+        "rice",
+        "mushrooms",
+        "cream",
+        "mustard"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "mustard"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/chicken-stroganoff-with-mushrooms-and-carrots.webp",
+      "ingredient_names": [
+        "basmati rice",
+        "chicken breast",
+        "brown mushrooms",
+        "carrots",
+        "onion",
+        "crème fraîche",
+        "wheat flour",
+        "mustard",
+        "olive oil",
+        "chicken broth seasoning",
+        "parsley",
+        "salt",
+        "pepper"
+      ]
+    },
     {
       "id": "classic-cheesecake",
       "slug": "classic-cheesecake",
@@ -36,6 +301,297 @@
         "sugar",
         "sour cream (Schmand)",
         "icing sugar"
+      ]
+    },
+    {
+      "id": "cocoa-sponge-cake",
+      "slug": "cocoa-sponge-cake",
+      "title": "Cocoa Sponge Cake",
+      "original_title": "Biskuit",
+      "category": "dessert",
+      "cuisine": "German",
+      "total_time_min": 40,
+      "servings": 4,
+      "tags": [
+        "cake",
+        "sponge",
+        "cocoa",
+        "eggs",
+        "baked"
+      ],
+      "allergens": [
+        "eggs"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/cocoa-sponge-cake.webp",
+      "ingredient_names": [
+        "eggs",
+        "sugar",
+        "vanilla",
+        "cornstarch",
+        "cocoa"
+      ]
+    },
+    {
+      "id": "colorful-roasted-vegetable-salad-with-avocado-cream-and-pistachios",
+      "slug": "colorful-roasted-vegetable-salad-with-avocado-cream-and-pistachios",
+      "title": "Colorful roasted vegetable salad with avocado cream and pistachios",
+      "original_title": "Bunter Ofengemüse-Salat mit Avocadocreme und Pistazien",
+      "category": "salad",
+      "cuisine": "Mediterranean",
+      "total_time_min": 45,
+      "servings": 4,
+      "tags": [
+        "vegetarian",
+        "roasted vegetables",
+        "avocado",
+        "pistachios",
+        "quick"
+      ],
+      "allergens": [
+        "gluten",
+        "soy",
+        "mustard",
+        "tree nuts"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/colorful-roasted-vegetable-salad-with-avocado-cream-and-pistachios.webp",
+      "ingredient_names": [
+        "floury potatoes",
+        "beetroots",
+        "ras el hanout spice mix",
+        "avocados",
+        "parsley",
+        "mint",
+        "unwaxed lemons",
+        "soy sauce",
+        "pistachios",
+        "arugula",
+        "mustard",
+        "salt",
+        "pepper",
+        "olive oil",
+        "vinegar"
+      ]
+    },
+    {
+      "id": "crispy-sweet-tofu-cubes-with-jasmine-rice-and-carrot-peanut-salad",
+      "slug": "crispy-sweet-tofu-cubes-with-jasmine-rice-and-carrot-peanut-salad",
+      "title": "Crispy-sweet tofu cubes with jasmine rice and carrot-peanut salad",
+      "original_title": "Knusprig-süße Tofuwürfel mit Jasminreis und Karotten-Erdnuss-Salat",
+      "category": "main",
+      "cuisine": "Asian",
+      "total_time_min": 40,
+      "servings": 4,
+      "tags": [
+        "tofu",
+        "vegetarian",
+        "rice",
+        "peanuts",
+        "quick",
+        "Asian"
+      ],
+      "allergens": [
+        "gluten",
+        "peanuts",
+        "soy",
+        "sesame"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/crispy-sweet-tofu-cubes-with-jasmine-rice-and-carrot-peanut-salad.webp",
+      "ingredient_names": [
+        "jasmine rice",
+        "carrots",
+        "green onion",
+        "garlic",
+        "chili flakes",
+        "peanuts",
+        "tofu",
+        "mushrooms",
+        "ginger",
+        "soy sauce",
+        "hoisin sauce",
+        "sweet chili sauce",
+        "salt",
+        "sugar",
+        "plant oil",
+        "vinegar",
+        "water"
+      ]
+    },
+    {
+      "id": "dum-aloo",
+      "slug": "dum-aloo",
+      "title": "Dum Aloo",
+      "original_title": "Dum Aloo",
+      "category": "main",
+      "cuisine": "Indian",
+      "total_time_min": 45,
+      "servings": 4,
+      "tags": [
+        "potatoes",
+        "Indian curry",
+        "vegetarian",
+        "braised",
+        "spiced",
+        "yogurt"
+      ],
+      "allergens": [
+        "nuts",
+        "dairy"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/dum-aloo.webp",
+      "ingredient_names": [
+        "baby potatoes",
+        "tomatoes",
+        "ginger paste",
+        "cashew paste",
+        "yogurt",
+        "oil",
+        "salt",
+        "turmeric powder",
+        "cumin powder",
+        "coriander powder",
+        "chilli powder",
+        "garam masala powder",
+        "cinnamon",
+        "cardamom pods",
+        "cloves",
+        "bay leaves",
+        "fresh coriander"
+      ]
+    },
+    {
+      "id": "eggplant-and-sweet-potato-tacos-with-guacamole-and-mole-beans",
+      "slug": "eggplant-and-sweet-potato-tacos-with-guacamole-and-mole-beans",
+      "title": "Eggplant and Sweet Potato Tacos with Guacamole and Mole Beans",
+      "original_title": "Auberginen-Süßkartoffel-Tacos mit Guacamole und Bohnen in Mole",
+      "category": "main",
+      "cuisine": "Mexican",
+      "total_time_min": 45,
+      "servings": 4,
+      "tags": [
+        "vegetarian",
+        "eggplant",
+        "sweet potato",
+        "tacos",
+        "mole",
+        "beans",
+        "guacamole"
+      ],
+      "allergens": [
+        "gluten",
+        "peanuts"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/eggplant-and-sweet-potato-tacos-with-guacamole-and-mole-beans.webp",
+      "ingredient_names": [
+        "sweet potatoes",
+        "tomatoes",
+        "garlic",
+        "lime",
+        "eggplants",
+        "Mexican spice blend",
+        "cocoa powder",
+        "peanut butter",
+        "mini corn tortillas",
+        "black beans, canned organic",
+        "guacamole",
+        "peanuts, roasted and salted",
+        "salt",
+        "pepper",
+        "sugar",
+        "vegetable oil"
+      ]
+    },
+    {
+      "id": "falafel-rice-bowl-with-hummus-and-tomato-cucumber-salad-with-dates",
+      "slug": "falafel-rice-bowl-with-hummus-and-tomato-cucumber-salad-with-dates",
+      "title": "Falafel Rice Bowl with Hummus and Tomato-Cucumber Salad with Dates",
+      "original_title": "Falafel-Reis-Bowl mit Hummus und Tomaten-Gurken-Salat mit Datteln",
+      "category": "main",
+      "cuisine": "Mediterranean",
+      "total_time_min": 30,
+      "servings": 4,
+      "tags": [
+        "falafel",
+        "rice",
+        "hummus",
+        "vegetarian",
+        "fusion",
+        "salad",
+        "dates",
+        "curry",
+        "quick"
+      ],
+      "allergens": [
+        "sesame",
+        "mustard"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/falafel-rice-bowl-with-hummus-and-tomato-cucumber-salad-with-dates.webp",
+      "ingredient_names": [
+        "red bell pepper",
+        "garlic",
+        "brown rice",
+        "cucumber",
+        "tomato",
+        "dried dates",
+        "falafel",
+        "cilantro",
+        "madras curry powder",
+        "garam masala",
+        "hummus",
+        "mustard",
+        "olive oil",
+        "salt",
+        "sugar",
+        "white vinegar"
+      ]
+    },
+    {
+      "id": "fennel-tart",
+      "slug": "fennel-tart",
+      "title": "Fennel Tart",
+      "original_title": "Fencheltarte",
+      "category": "main",
+      "cuisine": "German",
+      "total_time_min": 90,
+      "servings": 4,
+      "tags": [
+        "fennel",
+        "cheese",
+        "tart",
+        "custard",
+        "vegetable",
+        "savory"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "eggs"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/fennel-tart.webp",
+      "ingredient_names": [
+        "flour",
+        "butter",
+        "egg yolk",
+        "olive oil",
+        "salt",
+        "water",
+        "fennel",
+        "butter",
+        "water",
+        "Noilly Prat or dry vermouth",
+        "cardamom",
+        "eggs",
+        "egg yolk",
+        "cream",
+        "taleggio",
+        "salt",
+        "pepper"
       ]
     },
     {
@@ -79,6 +635,320 @@
       ]
     },
     {
+      "id": "fruity-thai-salad-with-tofu-and-colorful-orange-cashew-vegetables",
+      "slug": "fruity-thai-salad-with-tofu-and-colorful-orange-cashew-vegetables",
+      "title": "Fruity Thai Salad with Tofu and Colorful Orange-Cashew Vegetables",
+      "original_title": "Fruchtiger Thai-Salat mit Tofu und buntem Orangen-Cashew-Gemüse",
+      "category": "salad",
+      "cuisine": "Thai",
+      "total_time_min": 25,
+      "servings": 4,
+      "tags": [
+        "tofu",
+        "vegan",
+        "vegetarian",
+        "quick",
+        "citrus",
+        "cashews",
+        "oranges",
+        "lime"
+      ],
+      "allergens": [
+        "gluten",
+        "soy",
+        "nuts"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/fruity-thai-salad-with-tofu-and-colorful-orange-cashew-vegetables.webp",
+      "ingredient_names": [
+        "tofu",
+        "cashew kernels",
+        "soy sauce",
+        "carrots",
+        "red onion",
+        "red bell peppers",
+        "red mizuna salad",
+        "cilantro",
+        "limes",
+        "ginger",
+        "oranges",
+        "salt",
+        "pepper",
+        "sugar",
+        "plant oil",
+        "vinegar"
+      ]
+    },
+    {
+      "id": "fulkopir-daal-lentil-curry-with-cauliflower",
+      "slug": "fulkopir-daal-lentil-curry-with-cauliflower",
+      "title": "Fulkopir Daal (Lentil Curry with Cauliflower)",
+      "original_title": "Fulkopir Daal (Daal with Cauliflower)",
+      "category": "main",
+      "cuisine": "Indian",
+      "total_time_min": 50,
+      "servings": 4,
+      "tags": [
+        "lentils",
+        "vegetarian",
+        "Indian",
+        "cauliflower",
+        "dal",
+        "spiced"
+      ],
+      "allergens": [],
+      "needs_review": true,
+      "thumb_url": "images/recipes/thumbs/fulkopir-daal-lentil-curry-with-cauliflower.webp",
+      "ingredient_names": [
+        "moong daal",
+        "cauliflower",
+        "tomato",
+        "ginger paste",
+        "cumin powder",
+        "turmeric powder",
+        "chilly powder",
+        "cumin seeds",
+        "bay leaf",
+        "red chilly",
+        "oil",
+        "garam masala",
+        "salt",
+        "sugar"
+      ]
+    },
+    {
+      "id": "ginger-root-beer",
+      "slug": "ginger-root-beer",
+      "title": "Ginger Root Beer",
+      "original_title": "Gesundheitsgebende Ginger Root Beer Herstellung",
+      "category": "ferments",
+      "cuisine": "European",
+      "total_time_min": 15,
+      "servings": 4,
+      "tags": [
+        "fermented",
+        "ginger",
+        "beverage",
+        "water kefir",
+        "probiotic"
+      ],
+      "allergens": [],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/ginger-root-beer.webp",
+      "ingredient_names": [
+        "water",
+        "ginger root culture",
+        "sugar",
+        "molasses",
+        "dried fruits",
+        "ginger",
+        "lemon"
+      ]
+    },
+    {
+      "id": "greek-lemon-chicken-with-zucchini-gnocchi-and-tomato",
+      "slug": "greek-lemon-chicken-with-zucchini-gnocchi-and-tomato",
+      "title": "Greek Lemon Chicken with Zucchini Gnocchi and Tomato",
+      "original_title": "Griechisches Zitronenhähnchen mit Zucchini-Gnocchi und Tomaten",
+      "category": "main",
+      "cuisine": "Greek",
+      "total_time_min": 35,
+      "servings": 4,
+      "tags": [
+        "chicken",
+        "lemon",
+        "Mediterranean",
+        "gnocchi",
+        "tomato",
+        "quick"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/greek-lemon-chicken-with-zucchini-gnocchi-and-tomato.webp",
+      "ingredient_names": [
+        "chicken breast fillet",
+        "zucchini",
+        "cherry tomatoes",
+        "garlic",
+        "lemon",
+        "oregano",
+        "gnocchi",
+        "salt",
+        "pepper",
+        "olive oil"
+      ]
+    },
+    {
+      "id": "grilled-cheese-with-roasted-vegetables-and-paprika-walnut-dip",
+      "slug": "grilled-cheese-with-roasted-vegetables-and-paprika-walnut-dip",
+      "title": "Grilled Cheese with Roasted Vegetables and Paprika-Walnut Dip",
+      "original_title": "Grillkäse mit Bohnen und Ofengemüse dazu rauchiger Paprika-Walnuss-Dip",
+      "category": "main",
+      "cuisine": "Mediterranean",
+      "total_time_min": 45,
+      "servings": 4,
+      "tags": [
+        "vegetarian",
+        "cheese",
+        "beans",
+        "roasted vegetables",
+        "Mediterranean",
+        "dip"
+      ],
+      "allergens": [
+        "dairy",
+        "nuts",
+        "sesame",
+        "sulfites"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/grilled-cheese-with-roasted-vegetables-and-paprika-walnut-dip.webp",
+      "ingredient_names": [
+        "carrots",
+        "eggplants",
+        "bell peppers",
+        "red onions",
+        "untreated lemon",
+        "garlic cloves",
+        "walnut kernels",
+        "smoked paprika powder",
+        "cannellini beans, canned",
+        "za'atar spice mix",
+        "halloumi cheese",
+        "butter",
+        "salt",
+        "pepper",
+        "olive oil",
+        "balsamic vinegar"
+      ]
+    },
+    {
+      "id": "halloumi-with-beetroot-borani-and-pearl-couscous-with-dukkah",
+      "slug": "halloumi-with-beetroot-borani-and-pearl-couscous-with-dukkah",
+      "title": "Halloumi with Beetroot Borani and Pearl Couscous with Dukkah",
+      "original_title": "Halloumi auf Rote-Bete-Borani und Perlencouscous mit Dukkah",
+      "category": "main",
+      "cuisine": "Mediterranean",
+      "total_time_min": 25,
+      "servings": 4,
+      "tags": [
+        "halloumi",
+        "vegetarian",
+        "Mediterranean",
+        "quick",
+        "couscous",
+        "beetroot",
+        "grilled",
+        "spiced"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "sesame"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/halloumi-with-beetroot-borani-and-pearl-couscous-with-dukkah.webp",
+      "ingredient_names": [
+        "pearl couscous",
+        "beetroot",
+        "garlic",
+        "lemon",
+        "yogurt",
+        "baby spinach",
+        "halloumi",
+        "dill",
+        "dukkah spice mix",
+        "salt",
+        "pepper",
+        "olive oil"
+      ]
+    },
+    {
+      "id": "kashmiri-pulao",
+      "slug": "kashmiri-pulao",
+      "title": "Kashmiri Pulao",
+      "original_title": "Kashmiri Pulao",
+      "category": "main",
+      "cuisine": "Indian",
+      "total_time_min": 70,
+      "servings": 4,
+      "tags": [
+        "rice",
+        "kashmiri",
+        "paneer",
+        "vegetarian",
+        "aromatic",
+        "spiced"
+      ],
+      "allergens": [
+        "dairy",
+        "nuts"
+      ],
+      "needs_review": true,
+      "thumb_url": "images/recipes/thumbs/kashmiri-pulao.webp",
+      "ingredient_names": [
+        "basmati rice",
+        "paneer",
+        "onion",
+        "oil",
+        "ghee",
+        "salt",
+        "sugar",
+        "cashew",
+        "raisins",
+        "black cardamom",
+        "bay leaf",
+        "cinnamon",
+        "ginger",
+        "fennel seeds",
+        "green cardamom",
+        "cloves"
+      ]
+    },
+    {
+      "id": "kimchi",
+      "slug": "kimchi",
+      "title": "Kimchi",
+      "original_title": "KIMCHI",
+      "category": "ferments",
+      "cuisine": "Korean",
+      "total_time_min": 50,
+      "servings": 4,
+      "tags": [
+        "fermented",
+        "cabbage",
+        "spicy",
+        "Korean",
+        "vegetarian",
+        "probiotic",
+        "side dish"
+      ],
+      "allergens": [
+        "soy"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/kimchi.webp",
+      "ingredient_names": [
+        "chinese cabbage",
+        "water",
+        "salt",
+        "carrots",
+        "ginger",
+        "garlic cloves",
+        "chives",
+        "water",
+        "rice flour",
+        "sugar",
+        "apple",
+        "soy sauce",
+        "gochugaru",
+        "gochujang paste",
+        "salt"
+      ]
+    },
+    {
       "id": "korean-bibimbap-beef-spinach",
       "slug": "korean-bibimbap-beef-spinach",
       "title": "Korean Bibimbap with Ground Beef and Spinach",
@@ -97,6 +967,42 @@
       "needs_review": true,
       "thumb_url": "images/recipes/thumbs/korean-bibimbap-beef-spinach.webp",
       "ingredient_names": []
+    },
+    {
+      "id": "korma-chicken-thighs-with-coconut-sauce-and-basmati-rice",
+      "slug": "korma-chicken-thighs-with-coconut-sauce-and-basmati-rice",
+      "title": "Korma Chicken Thighs with Coconut Sauce and Basmati Rice",
+      "original_title": "Korma-Hähnchenschenkel mit Kokossauce und Basmatireis",
+      "category": "main",
+      "cuisine": "Indian",
+      "total_time_min": 50,
+      "servings": 4,
+      "tags": [
+        "chicken",
+        "curry",
+        "rice",
+        "coconut"
+      ],
+      "allergens": [
+        "gluten",
+        "sulfites"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/korma-chicken-thighs-with-coconut-sauce-and-basmati-rice.webp",
+      "ingredient_names": [
+        "chicken thighs",
+        "korma curry paste",
+        "basmati rice",
+        "bell peppers",
+        "tomatoes",
+        "onion",
+        "garlic cloves",
+        "coconut flakes",
+        "coconut milk",
+        "wheat flour",
+        "salt",
+        "plant oil"
+      ]
     },
     {
       "id": "la-villa-country-bread",
@@ -122,6 +1028,359 @@
         "whole wheat flour (atta)",
         "fresh yeast",
         "fine salt",
+        "water"
+      ]
+    },
+    {
+      "id": "lemon-blueberry-muffins",
+      "slug": "lemon-blueberry-muffins",
+      "title": "Lemon Blueberry Muffins",
+      "original_title": "Zitrone Blaubeermuffins",
+      "category": "dessert",
+      "cuisine": "German",
+      "total_time_min": 35,
+      "servings": 4,
+      "tags": [
+        "lemon",
+        "blueberry",
+        "muffins",
+        "baking"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "eggs"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/lemon-blueberry-muffins.webp",
+      "ingredient_names": [
+        "butter",
+        "baking soda",
+        "all-purpose flour",
+        "sugar",
+        "blueberries",
+        "lemon",
+        "egg",
+        "milk"
+      ]
+    },
+    {
+      "id": "loaded-fries-with-vegan-burger-meat",
+      "slug": "loaded-fries-with-vegan-burger-meat",
+      "title": "Loaded Fries with Vegan Burger Meat",
+      "original_title": "Loaded Fries mit veganem Burgerfleisch",
+      "category": "main",
+      "cuisine": "Contemporary",
+      "total_time_min": 45,
+      "servings": 4,
+      "tags": [
+        "vegan",
+        "potatoes",
+        "comfort food",
+        "quick",
+        "burger"
+      ],
+      "allergens": [
+        "soy"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/loaded-fries-with-vegan-burger-meat.webp",
+      "ingredient_names": [
+        "waxy potatoes",
+        "bell peppers",
+        "red onion",
+        "garlic",
+        "lemon",
+        "sweet paprika powder",
+        "vegan beef patties",
+        "fresh dill and parsley",
+        "tomatoes",
+        "vegan mayonnaise",
+        "vegetable oil",
+        "water",
+        "salt",
+        "pepper"
+      ]
+    },
+    {
+      "id": "mexican-bean-tortillas-with-guacamole-tomato-salsa",
+      "slug": "mexican-bean-tortillas-with-guacamole-tomato-salsa",
+      "title": "Mexican Bean Tortillas with Guacamole-Tomato Salsa",
+      "original_title": "Mexikanische Bohnen-Tortillas mit Guacamole-Tomaten-Salsa",
+      "category": "main",
+      "cuisine": "Mexican",
+      "total_time_min": 40,
+      "servings": 4,
+      "tags": [
+        "vegetarian",
+        "beans",
+        "quick",
+        "Mexican"
+      ],
+      "allergens": [
+        "gluten"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/mexican-bean-tortillas-with-guacamole-tomato-salsa.webp",
+      "ingredient_names": [
+        "garlic cloves",
+        "cilantro",
+        "Mexican spice mix",
+        "kidney beans",
+        "tomatoes",
+        "romaine lettuce",
+        "guacamole",
+        "tortillas",
+        "salt",
+        "black pepper",
+        "sugar",
+        "olive oil",
+        "vinegar"
+      ]
+    },
+    {
+      "id": "mexican-stew-with-vegan-chicken-red-beans-and-lime",
+      "slug": "mexican-stew-with-vegan-chicken-red-beans-and-lime",
+      "title": "Mexican Stew with Vegan Chicken, Red Beans, and Lime",
+      "original_title": "Mexikanischer Eintopf mit veganem Huhn mit roten Bohnen und Limette",
+      "category": "main",
+      "cuisine": "Mexican",
+      "total_time_min": 40,
+      "servings": 4,
+      "tags": [
+        "vegan",
+        "stew",
+        "kidney beans",
+        "quick",
+        "one-pot",
+        "dairy-free"
+      ],
+      "allergens": [
+        "soy"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/mexican-stew-with-vegan-chicken-red-beans-and-lime.webp",
+      "ingredient_names": [
+        "bell peppers",
+        "onions",
+        "garlic cloves",
+        "limes",
+        "chili peppers",
+        "vegetable broth powder",
+        "canned diced tomatoes",
+        "kidney beans",
+        "vegan chicken cutlets",
+        "cilantro",
+        "salt",
+        "pepper",
+        "olive oil",
+        "water"
+      ]
+    },
+    {
+      "id": "mushroom-porcini-risotto-with-tricolor-beet-salad",
+      "slug": "mushroom-porcini-risotto-with-tricolor-beet-salad",
+      "title": "Mushroom Porcini Risotto with Tricolor Beet Salad",
+      "original_title": "Champignon-Steinpilz-Risotto mit Salat von dreierlei Bete",
+      "category": "main",
+      "cuisine": "Italian",
+      "total_time_min": 40,
+      "servings": 4,
+      "tags": [
+        "risotto",
+        "mushrooms",
+        "porcini",
+        "beets",
+        "vegetarian",
+        "creamy"
+      ],
+      "allergens": [
+        "dairy",
+        "eggs"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/mushroom-porcini-risotto-with-tricolor-beet-salad.webp",
+      "ingredient_names": [
+        "brown mushrooms",
+        "onions",
+        "garlic cloves",
+        "parsley",
+        "vegetable broth seasoning",
+        "risotto rice",
+        "porcini powder",
+        "red beets",
+        "yellow beets",
+        "Chioggia beets",
+        "hard cheese",
+        "olive oil",
+        "butter",
+        "salt",
+        "pepper",
+        "sugar",
+        "vinegar"
+      ]
+    },
+    {
+      "id": "mushroom-risotto-with-spinach-pesto-and-fresh-cherry-tomatoes",
+      "slug": "mushroom-risotto-with-spinach-pesto-and-fresh-cherry-tomatoes",
+      "title": "Mushroom Risotto with Spinach Pesto and Fresh Cherry Tomatoes",
+      "original_title": "Pilzrisotto mit Spinatpesto und frischen Kirschtomaten",
+      "category": "main",
+      "cuisine": "Italian",
+      "total_time_min": 40,
+      "servings": 4,
+      "tags": [
+        "vegan",
+        "risotto",
+        "mushrooms",
+        "cherry tomatoes",
+        "spinach",
+        "walnut pesto"
+      ],
+      "allergens": [
+        "nuts"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/mushroom-risotto-with-spinach-pesto-and-fresh-cherry-tomatoes.webp",
+      "ingredient_names": [
+        "mushrooms",
+        "cherry tomatoes",
+        "onion",
+        "garlic",
+        "vegetable broth powder",
+        "risotto rice",
+        "walnut kernels",
+        "basil",
+        "baby spinach",
+        "salt",
+        "pepper",
+        "olive oil",
+        "vinegar"
+      ]
+    },
+    {
+      "id": "north-african-chicken-ragout-with-apricot-couscous",
+      "slug": "north-african-chicken-ragout-with-apricot-couscous",
+      "title": "North African Chicken Ragout with Apricot Couscous",
+      "original_title": "Nordafrikanisches Hähnchenragout dazu Couscous mit Aprikosen",
+      "category": "main",
+      "cuisine": "North African",
+      "total_time_min": 45,
+      "servings": 4,
+      "tags": [
+        "chicken",
+        "chickpeas",
+        "couscous",
+        "spiced",
+        "vegetables",
+        "ragout"
+      ],
+      "allergens": [
+        "gluten",
+        "sulfites"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/north-african-chicken-ragout-with-apricot-couscous.webp",
+      "ingredient_names": [
+        "chicken breast fillet",
+        "north african spice mix",
+        "chickpeas",
+        "carrots",
+        "bell peppers",
+        "chili pepper",
+        "canned chopped tomatoes",
+        "couscous",
+        "dried apricots",
+        "chicken broth powder",
+        "parsley",
+        "salt",
+        "pepper",
+        "olive oil"
+      ]
+    },
+    {
+      "id": "oat-lentil-burger-with-cheese-and-miso",
+      "slug": "oat-lentil-burger-with-cheese-and-miso",
+      "title": "Oat-Lentil Burger with Cheese and Miso",
+      "original_title": "Hafer-Linsen-Burger mit Käse und Miso",
+      "category": "main",
+      "cuisine": "German",
+      "total_time_min": 50,
+      "servings": 4,
+      "tags": [
+        "vegetarian",
+        "lentils",
+        "burger",
+        "cheese",
+        "miso",
+        "potatoes"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "soy",
+        "dairy"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/oat-lentil-burger-with-cheese-and-miso.webp",
+      "ingredient_names": [
+        "potatoes",
+        "garlic",
+        "lentils",
+        "oat flakes",
+        "miso paste",
+        "tomatoes",
+        "red onion",
+        "cucumber",
+        "brioche burger buns",
+        "cheddar",
+        "baby spinach",
+        "eggs",
+        "mayonnaise",
+        "tomato ketchup",
+        "salt",
+        "pepper",
+        "sugar",
+        "vegetable oil",
+        "vinegar"
+      ]
+    },
+    {
+      "id": "palak-paneer",
+      "slug": "palak-paneer",
+      "title": "Palak Paneer",
+      "original_title": "PaLaR Paneer",
+      "category": "main",
+      "cuisine": "Indian",
+      "total_time_min": 60,
+      "servings": 4,
+      "tags": [
+        "paneer",
+        "spinach",
+        "curry",
+        "vegetarian",
+        "cream",
+        "spiced"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "needs_review": true,
+      "thumb_url": "images/recipes/thumbs/palak-paneer.webp",
+      "ingredient_names": [
+        "spinach (palak)",
+        "paneer or cottage cheese",
+        "green chilly",
+        "ginger",
+        "garlic",
+        "onion",
+        "chilly powder",
+        "turmeric powder",
+        "salt",
+        "sugar",
+        "oil",
+        "butter",
+        "fresh cream",
         "water"
       ]
     },
@@ -158,6 +1417,807 @@
         "dried thyme",
         "black olives",
         "anchovy fillets"
+      ]
+    },
+    {
+      "id": "pork-fillet-with-onion-sauce-sweet-potato-mash-and-tomato-salad",
+      "slug": "pork-fillet-with-onion-sauce-sweet-potato-mash-and-tomato-salad",
+      "title": "Pork Fillet with Onion Sauce, Sweet Potato Mash and Tomato Salad",
+      "original_title": "Schweinefilet mit Zwiebelsauce dazu Süßkartoffelstampf und Tomatensalat",
+      "category": "main",
+      "cuisine": "German",
+      "total_time_min": 50,
+      "servings": 4,
+      "tags": [
+        "pork",
+        "onion sauce",
+        "sweet potato",
+        "tomato",
+        "pan-seared",
+        "weeknight"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "mustard"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/pork-fillet-with-onion-sauce-sweet-potato-mash-and-tomato-salad.webp",
+      "ingredient_names": [
+        "sweet potatoes",
+        "carrots",
+        "tomatoes",
+        "red onions",
+        "pork fillet",
+        "beef broth seasoning packet",
+        "green onions",
+        "butter",
+        "wheat flour",
+        "mustard",
+        "honey",
+        "salt",
+        "black pepper",
+        "olive oil",
+        "vinegar"
+      ]
+    },
+    {
+      "id": "portobello-mushrooms-with-porcini-sauce",
+      "slug": "portobello-mushrooms-with-porcini-sauce",
+      "title": "Portobello Mushrooms with Porcini Sauce",
+      "original_title": "Portobello-Pilze mit Steinpilzsauce dazu Ofenkartoffeln und bunter Spinatsalat",
+      "category": "main",
+      "cuisine": "European",
+      "total_time_min": 50,
+      "servings": 4,
+      "tags": [
+        "mushrooms",
+        "portobello",
+        "porcini",
+        "potatoes",
+        "vegetarian",
+        "baked"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "soy",
+        "dairy",
+        "sulfites"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/portobello-mushrooms-with-porcini-sauce.webp",
+      "ingredient_names": [
+        "waxy potatoes",
+        "portobello mushrooms",
+        "garlic",
+        "porcini powder",
+        "black peppercorns",
+        "cucumber",
+        "tomatoes",
+        "chives",
+        "baby spinach",
+        "soy sauce",
+        "olive oil",
+        "balsamic vinegar",
+        "mayonnaise",
+        "butter",
+        "wheat flour",
+        "salt",
+        "pepper"
+      ]
+    },
+    {
+      "id": "pre-christmas-fettucine-with-chestnut-sauce-and-wild-herb-salad",
+      "slug": "pre-christmas-fettucine-with-chestnut-sauce-and-wild-herb-salad",
+      "title": "Pre-Christmas Fettucine with Chestnut Sauce and Wild Herb Salad",
+      "original_title": "Vorweihnachtliche Fettucine mit Maronensoße und Wildkräutersalat",
+      "category": "main",
+      "cuisine": "German",
+      "total_time_min": 35,
+      "servings": 4,
+      "tags": [
+        "pasta",
+        "chestnuts",
+        "vegetarian",
+        "festive",
+        "herbs"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/pre-christmas-fettucine-with-chestnut-sauce-and-wild-herb-salad.webp",
+      "ingredient_names": [
+        "fettucine",
+        "chestnuts, cooked",
+        "rosemary",
+        "parsley",
+        "lemon",
+        "wild herb salad",
+        "fresh cheese",
+        "salt",
+        "vegetable broth",
+        "olive oil",
+        "pepper"
+      ]
+    },
+    {
+      "id": "pumpkin-lasagne-with-creamy-sage-sauce",
+      "slug": "pumpkin-lasagne-with-creamy-sage-sauce",
+      "title": "Pumpkin Lasagne with Creamy Sage Sauce",
+      "original_title": "Kürbislasagne mit cremiger Salbeisauce verfeinert mit Tomaten und Basilikumcreme",
+      "category": "main",
+      "cuisine": "European",
+      "total_time_min": 55,
+      "servings": 4,
+      "tags": [
+        "pumpkin",
+        "lasagne",
+        "vegetarian",
+        "cheese",
+        "sage",
+        "comfort food"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/pumpkin-lasagne-with-creamy-sage-sauce.webp",
+      "ingredient_names": [
+        "hokkaido pumpkin",
+        "onion",
+        "garlic",
+        "sage",
+        "vegetable broth seasoning",
+        "italian herb mix",
+        "crème fraîche",
+        "tomato",
+        "lasagne sheets",
+        "gouda cheese",
+        "basil cream",
+        "milk",
+        "butter",
+        "wheat flour",
+        "salt",
+        "pepper",
+        "water"
+      ]
+    },
+    {
+      "id": "raspberry-tart",
+      "slug": "raspberry-tart",
+      "title": "Raspberry Tart",
+      "original_title": "Himbeertorte",
+      "category": "dessert",
+      "cuisine": "German",
+      "total_time_min": 50,
+      "servings": 4,
+      "tags": [
+        "raspberries",
+        "cheese",
+        "no-bake",
+        "gelatin",
+        "tart"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "needs_review": true,
+      "thumb_url": "images/recipes/thumbs/raspberry-tart.webp",
+      "ingredient_names": [
+        "leaf gelatin",
+        "cream cheese",
+        "sour cream",
+        "heavy cream",
+        "lemon",
+        "raspberries",
+        "sugar",
+        "raspberries",
+        "cake glaze powder",
+        "water",
+        "sugar",
+        "whipped cream stiffener"
+      ]
+    },
+    {
+      "id": "red-chicken-curry-with-peanut-butter-on-glass-noodles-with-carrot-beetroot-salad",
+      "slug": "red-chicken-curry-with-peanut-butter-on-glass-noodles-with-carrot-beetroot-salad",
+      "title": "Red Chicken Curry with Peanut Butter on Glass Noodles with Carrot-Beetroot Salad",
+      "original_title": "Rotes Hähnchencurry mit Erdnussbutter auf Glasnudeln mit Karotten-Bete-Salat",
+      "category": "main",
+      "cuisine": "Thai",
+      "total_time_min": 35,
+      "servings": 4,
+      "tags": [
+        "chicken",
+        "curry",
+        "peanut",
+        "noodles",
+        "quick",
+        "asian",
+        "gluten-free",
+        "dairy-free"
+      ],
+      "allergens": [
+        "peanuts"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/red-chicken-curry-with-peanut-butter-on-glass-noodles-with-carrot-beetroot-salad.webp",
+      "ingredient_names": [
+        "glass noodles",
+        "chicken thigh fillets",
+        "red curry paste",
+        "coconut milk",
+        "peanut butter",
+        "beetroot",
+        "carrot",
+        "coriander",
+        "salt",
+        "pepper",
+        "sugar",
+        "vegetable oil",
+        "vinegar"
+      ]
+    },
+    {
+      "id": "risotto-with-grilled-cheese-and-brussels-sprouts-with-parsley-and-lemon",
+      "slug": "risotto-with-grilled-cheese-and-brussels-sprouts-with-parsley-and-lemon",
+      "title": "Risotto with Grilled Cheese and Brussels Sprouts with Parsley and Lemon",
+      "original_title": "Risotto mit Grillkäse und Rosenkohl verfeinert mit Petersilie und Zitrone",
+      "category": "main",
+      "cuisine": "Italian",
+      "total_time_min": 35,
+      "servings": 4,
+      "tags": [
+        "vegetarian",
+        "risotto",
+        "cheese",
+        "Brussels sprouts",
+        "lemon",
+        "parsley"
+      ],
+      "allergens": [
+        "dairy",
+        "gluten"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/risotto-with-grilled-cheese-and-brussels-sprouts-with-parsley-and-lemon.webp",
+      "ingredient_names": [
+        "leek",
+        "parsley",
+        "vegetable broth powder",
+        "risotto rice",
+        "Italian spice blend",
+        "Brussels sprouts",
+        "lemon",
+        "grilled cheese",
+        "salt",
+        "pepper",
+        "sugar",
+        "olive oil"
+      ]
+    },
+    {
+      "id": "roasted-vegetables-with-lentils-and-feta-cheese",
+      "slug": "roasted-vegetables-with-lentils-and-feta-cheese",
+      "title": "Roasted Vegetables with Lentils and Feta Cheese",
+      "original_title": "Kichererbsen-Blumenkohl-Curry",
+      "category": "main",
+      "cuisine": "Mediterranean",
+      "total_time_min": 50,
+      "servings": 4,
+      "tags": [
+        "vegetarian",
+        "lentils",
+        "feta cheese",
+        "roasted vegetables"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "needs_review": true,
+      "thumb_url": "images/recipes/thumbs/roasted-vegetables-with-lentils-and-feta-cheese.webp",
+      "ingredient_names": [
+        "carrots",
+        "fennel bulbs",
+        "red onions",
+        "feta cheese",
+        "lemons",
+        "red chili pepper",
+        "tarragon and mint",
+        "lentils",
+        "pomegranate molasses",
+        "honey",
+        "salt",
+        "pepper",
+        "olive oil"
+      ]
+    },
+    {
+      "id": "sandesh",
+      "slug": "sandesh",
+      "title": "Sandesh",
+      "original_title": "Sandesh",
+      "category": "dessert",
+      "cuisine": "Indian",
+      "total_time_min": 50,
+      "servings": 4,
+      "tags": [
+        "bengali",
+        "sweet",
+        "vegetarian",
+        "paneer-based",
+        "traditional"
+      ],
+      "allergens": [
+        "dairy"
+      ],
+      "needs_review": true,
+      "thumb_url": "images/recipes/thumbs/sandesh.webp",
+      "ingredient_names": [
+        "milk",
+        "lemon juice or vinegar",
+        "sugar or jaggery",
+        "dry fruits"
+      ]
+    },
+    {
+      "id": "shrimp-on-fennel-cucumber-bulgur-with-roasted-tomato-orange-dressing",
+      "slug": "shrimp-on-fennel-cucumber-bulgur-with-roasted-tomato-orange-dressing",
+      "title": "Shrimp on Fennel-Cucumber-Bulgur with Roasted Tomato-Orange Dressing",
+      "original_title": "Garnelen auf Fenchel-Gurken-Bulgur mit Rösttomaten-Orangen-Dressing",
+      "category": "main",
+      "cuisine": "Mediterranean",
+      "total_time_min": 60,
+      "servings": 4,
+      "tags": [
+        "shrimp",
+        "bulgur",
+        "fennel",
+        "curry",
+        "roasted vegetables",
+        "quick"
+      ],
+      "allergens": [
+        "gluten",
+        "shellfish",
+        "mustard"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/shrimp-on-fennel-cucumber-bulgur-with-roasted-tomato-orange-dressing.webp",
+      "ingredient_names": [
+        "bulgur",
+        "fennel bulb",
+        "tomatoes",
+        "garlic",
+        "Madras curry powder",
+        "vegetable broth seasoning",
+        "scallions",
+        "cucumber",
+        "orange",
+        "shrimp",
+        "salt",
+        "black pepper",
+        "olive oil",
+        "vinegar"
+      ]
+    },
+    {
+      "id": "spiced-roasted-vegetables-on-herb-bulgur-with-lemony-tahini-sauce",
+      "slug": "spiced-roasted-vegetables-on-herb-bulgur-with-lemony-tahini-sauce",
+      "title": "Spiced Roasted Vegetables on Herb Bulgur with Lemony Tahini Sauce",
+      "original_title": "Würziges Röstgemüse auf Kräuterbulgur mit zitroniger Tahini-Sauce",
+      "category": "main",
+      "cuisine": "Mediterranean",
+      "total_time_min": 55,
+      "servings": 4,
+      "tags": [
+        "vegetarian",
+        "vegan",
+        "roasted",
+        "bulgur",
+        "tahini",
+        "chickpeas",
+        "fennel",
+        "spiced"
+      ],
+      "allergens": [
+        "gluten",
+        "sesame"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/spiced-roasted-vegetables-on-herb-bulgur-with-lemony-tahini-sauce.webp",
+      "ingredient_names": [
+        "fennel bulbs",
+        "carrots",
+        "chickpeas",
+        "goulash seasoning",
+        "bulgur",
+        "garlic",
+        "lemons",
+        "tahini",
+        "coriander",
+        "mint",
+        "salt",
+        "pepper",
+        "olive oil",
+        "water"
+      ]
+    },
+    {
+      "id": "sukto-bengali-mixed-vegetable",
+      "slug": "sukto-bengali-mixed-vegetable",
+      "title": "Sukto (Bengali Mixed Vegetable)",
+      "original_title": "Sukto (Bengali Mixed Vegetable)",
+      "category": "side",
+      "cuisine": "Indian",
+      "total_time_min": 40,
+      "servings": 4,
+      "tags": [
+        "vegetable",
+        "Bengali",
+        "curry",
+        "Indian",
+        "spiced"
+      ],
+      "allergens": [
+        "mustard"
+      ],
+      "needs_review": true,
+      "thumb_url": "images/recipes/thumbs/sukto-bengali-mixed-vegetable.webp",
+      "ingredient_names": [
+        "bitter gourd",
+        "drumstick",
+        "brinjal (eggplant)",
+        "potato",
+        "squash",
+        "raw banana",
+        "ginger paste",
+        "mustard seeds",
+        "mustard paste",
+        "bay leaf",
+        "radhuni spice",
+        "turmeric",
+        "milk",
+        "oil",
+        "salt",
+        "sugar",
+        "water"
+      ]
+    },
+    {
+      "id": "surinamese-style-chicken-sandwich-with-baked-potatoes-and-salad",
+      "slug": "surinamese-style-chicken-sandwich-with-baked-potatoes-and-salad",
+      "title": "Surinamese-style chicken sandwich with baked potatoes and salad",
+      "original_title": "Hähnchensandwich surinamische Art mit Ofenkartoffeln und Salat",
+      "category": "main",
+      "cuisine": "Surinamese",
+      "total_time_min": 55,
+      "servings": 4,
+      "tags": [
+        "chicken",
+        "sandwich",
+        "baked potatoes",
+        "salad",
+        "lunch",
+        "dinner"
+      ],
+      "allergens": [
+        "gluten",
+        "soy",
+        "dairy"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/surinamese-style-chicken-sandwich-with-baked-potatoes-and-salad.webp",
+      "ingredient_names": [
+        "floury potatoes",
+        "ciabatta rolls",
+        "chicken breast fillets",
+        "cucumber",
+        "onion",
+        "bell peppers",
+        "garlic",
+        "chili pepper",
+        "sweet soy sauce",
+        "mixed salad greens",
+        "tomato ketchup",
+        "salt",
+        "black pepper",
+        "sugar",
+        "olive oil",
+        "vinegar"
+      ]
+    },
+    {
+      "id": "sweet-potato-and-mushroom-vegetables-laotian-style-on-iceberg-salad-with-peanuts-and-crispy-onions",
+      "slug": "sweet-potato-and-mushroom-vegetables-laotian-style-on-iceberg-salad-with-peanuts-and-crispy-onions",
+      "title": "Sweet Potato and Mushroom Vegetables Laotian Style on Iceberg Salad with Peanuts and Crispy Onions",
+      "original_title": "Süßkartoffel-Pilz-Gemüse laotische Art auf Eisbergsalat mit Erdnüssen & Röstzwiebeln",
+      "category": "main",
+      "cuisine": "Thai",
+      "total_time_min": 50,
+      "servings": 4,
+      "tags": [
+        "vegetarian",
+        "asian",
+        "sweet potato",
+        "mushroom",
+        "lemongrass",
+        "peanuts",
+        "lime",
+        "quick"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "peanuts",
+        "soy"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/sweet-potato-and-mushroom-vegetables-laotian-style-on-iceberg-salad-with-peanuts-and-crispy-onions.webp",
+      "ingredient_names": [
+        "mushrooms",
+        "sweet potatoes",
+        "lime",
+        "lemongrass stalk",
+        "garlic",
+        "peanuts, roasted and salted",
+        "soy sauce",
+        "eggs",
+        "mint",
+        "iceberg lettuce",
+        "crispy onions (fried shallots)",
+        "salt",
+        "sugar",
+        "vegetable oil"
+      ]
+    },
+    {
+      "id": "sweet-potato-curry-soup-with-coconut-milk-and-udon-noodles",
+      "slug": "sweet-potato-curry-soup-with-coconut-milk-and-udon-noodles",
+      "title": "Sweet Potato Curry Soup with Coconut Milk and Udon Noodles",
+      "original_title": "Süßkartoffel-Curry-Suppe mit Kokosmilch und Udon-Nudeln",
+      "category": "soup",
+      "cuisine": "Thai",
+      "total_time_min": 45,
+      "servings": 4,
+      "tags": [
+        "sweet potato",
+        "curry",
+        "coconut",
+        "udon",
+        "noodles",
+        "vegetarian"
+      ],
+      "allergens": [
+        "gluten",
+        "peanuts",
+        "soy",
+        "tree nuts"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/sweet-potato-curry-soup-with-coconut-milk-and-udon-noodles.webp",
+      "ingredient_names": [
+        "bell pepper",
+        "sweet potato",
+        "lime",
+        "ginger",
+        "udon noodles",
+        "yellow curry paste",
+        "coconut milk",
+        "vegetable broth spice powder",
+        "soy sauce",
+        "cilantro",
+        "cashews",
+        "salt",
+        "vegetable oil"
+      ]
+    },
+    {
+      "id": "tart-with-meringue",
+      "slug": "tart-with-meringue",
+      "title": "Tart with Meringue",
+      "original_title": "Tarte mit Baiser",
+      "category": "dessert",
+      "cuisine": "German",
+      "total_time_min": 75,
+      "servings": 4,
+      "tags": [
+        "tart",
+        "meringue",
+        "berries",
+        "dessert",
+        "pastry"
+      ],
+      "allergens": [
+        "eggs",
+        "gluten",
+        "dairy"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/tart-with-meringue.webp",
+      "ingredient_names": [
+        "flour",
+        "sugar",
+        "butter",
+        "salt",
+        "egg yolks",
+        "lemon zest",
+        "berries",
+        "jam",
+        "egg whites",
+        "sugar"
+      ]
+    },
+    {
+      "id": "thai-oyster-mushroom-pan-with-lemongrass-on-coconut-rice",
+      "slug": "thai-oyster-mushroom-pan-with-lemongrass-on-coconut-rice",
+      "title": "Thai Oyster Mushroom Pan with Lemongrass on Coconut Rice",
+      "original_title": "Thailändische Austernpilzpfanne vegan mit Zitronengras auf Kokosreis",
+      "category": "main",
+      "cuisine": "Thai",
+      "total_time_min": 45,
+      "servings": 4,
+      "tags": [
+        "vegan",
+        "mushroom",
+        "coconut",
+        "lemongrass",
+        "asian",
+        "quick"
+      ],
+      "allergens": [
+        "gluten",
+        "peanuts",
+        "soy"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/thai-oyster-mushroom-pan-with-lemongrass-on-coconut-rice.webp",
+      "ingredient_names": [
+        "sushi rice",
+        "coconut milk",
+        "carrots",
+        "oyster mushrooms",
+        "lemongrass",
+        "shallots",
+        "mint",
+        "limes",
+        "soy sauce",
+        "chili flakes",
+        "peanuts, roasted and salted",
+        "salt",
+        "pepper",
+        "sugar",
+        "vegetable oil"
+      ]
+    },
+    {
+      "id": "thai-pak-choi-in-coconut-peanut-sauce-with-jasmine-rice-and-cashews",
+      "slug": "thai-pak-choi-in-coconut-peanut-sauce-with-jasmine-rice-and-cashews",
+      "title": "Thai Pak Choi in Coconut Peanut Sauce with Jasmine Rice and Cashews",
+      "original_title": "Thailändisches Pak-Choi-Kokosmilch-Gemüse mit Jasminreis und gerösteten Cashewkernen",
+      "category": "main",
+      "cuisine": "Thai",
+      "total_time_min": 40,
+      "servings": 4,
+      "tags": [
+        "pak choi",
+        "coconut milk",
+        "peanut butter",
+        "vegetarian",
+        "asian",
+        "rice",
+        "stir-fry",
+        "quick"
+      ],
+      "allergens": [
+        "gluten",
+        "peanuts",
+        "soy",
+        "tree nuts"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/thai-pak-choi-in-coconut-peanut-sauce-with-jasmine-rice-and-cashews.webp",
+      "ingredient_names": [
+        "pak choi",
+        "carrot",
+        "red chili",
+        "lime",
+        "ginger",
+        "garlic",
+        "cilantro",
+        "jasmine rice",
+        "coconut milk",
+        "peanut butter",
+        "soy sauce",
+        "cashew nuts",
+        "salt",
+        "vinegar",
+        "sugar",
+        "oil"
+      ]
+    },
+    {
+      "id": "turkish-yogurt-cake",
+      "slug": "turkish-yogurt-cake",
+      "title": "Turkish Yogurt Cake",
+      "original_title": "Türkischer Joghurtkuchen",
+      "category": "dessert",
+      "cuisine": "German",
+      "total_time_min": 50,
+      "servings": 4,
+      "tags": [
+        "cake",
+        "yogurt",
+        "coconut",
+        "raisins",
+        "dessert",
+        "baking"
+      ],
+      "allergens": [
+        "gluten",
+        "dairy",
+        "eggs"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/turkish-yogurt-cake.webp",
+      "ingredient_names": [
+        "flour",
+        "baking powder",
+        "butter",
+        "sugar",
+        "eggs",
+        "yogurt",
+        "vanilla sugar",
+        "coconut flakes",
+        "raisins"
+      ]
+    },
+    {
+      "id": "veggie-burger-with-mushroom-cheese-patty-and-crispy-potato-wedges",
+      "slug": "veggie-burger-with-mushroom-cheese-patty-and-crispy-potato-wedges",
+      "title": "Veggie-Burger with Mushroom-Cheese Patty and Crispy Potato Wedges",
+      "original_title": "Veggie-Burger mit Champignon-Käse-Patty dazu knusprige Kartoffelwedges",
+      "category": "main",
+      "cuisine": "European",
+      "total_time_min": 50,
+      "servings": 4,
+      "tags": [
+        "vegetarian",
+        "burger",
+        "quick",
+        "potato",
+        "mushroom",
+        "cheese"
+      ],
+      "allergens": [
+        "gluten",
+        "eggs",
+        "dairy",
+        "mustard",
+        "sulfites"
+      ],
+      "needs_review": false,
+      "thumb_url": "images/recipes/thumbs/veggie-burger-with-mushroom-cheese-patty-and-crispy-potato-wedges.webp",
+      "ingredient_names": [
+        "red beet",
+        "baby potatoes",
+        "onions",
+        "tomatoes",
+        "baby spinach",
+        "grilling spice mix",
+        "mushroom-cheese patties",
+        "onion marmalade",
+        "brioche burger buns",
+        "mayonnaise",
+        "mustard",
+        "wheat flour",
+        "olive oil",
+        "salt",
+        "black pepper"
       ]
     }
   ]

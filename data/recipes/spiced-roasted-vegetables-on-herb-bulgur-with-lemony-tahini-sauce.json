@@ -1,0 +1,228 @@
+{
+  "id": "spiced-roasted-vegetables-on-herb-bulgur-with-lemony-tahini-sauce",
+  "slug": "spiced-roasted-vegetables-on-herb-bulgur-with-lemony-tahini-sauce",
+  "title": "Spiced Roasted Vegetables on Herb Bulgur with Lemony Tahini Sauce",
+  "original_title": "Würziges Röstgemüse auf Kräuterbulgur mit zitroniger Tahini-Sauce",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_090306_003.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A vibrant vegetarian dish featuring fennel, carrots, and chickpeas roasted with goulash spices, served over herb-infused bulgur with a smooth, tangy tahini sauce.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 35,
+  "total_time_min": 55,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Mediterranean",
+  "tags": [
+    "vegetarian",
+    "vegan",
+    "roasted",
+    "bulgur",
+    "tahini",
+    "chickpeas",
+    "fennel",
+    "spiced"
+  ],
+  "allergens": [
+    "gluten",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/spiced-roasted-vegetables-on-herb-bulgur-with-lemony-tahini-sauce.webp",
+    "thumb_url": "images/recipes/thumbs/spiced-roasted-vegetables-on-herb-bulgur-with-lemony-tahini-sauce.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "2 baking sheets with parchment paper",
+    "Medium pot with lid",
+    "Measuring cup",
+    "Grater",
+    "Citrus press",
+    "Whisk",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "fennel bulbs",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved and sliced into 1-2cm strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled if needed, sliced into ~1cm rounds",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chickpeas",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "canned, rinsed, drained, pat dried",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "goulash seasoning",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bulgur",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "peeled and minced or pressed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemons",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "zest and juice",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tahini",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coriander",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "fresh, finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mint",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "fresh, leaves stripped and finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 600.0,
+      "unit": "ml",
+      "preparation": "lightly salted",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat and prepare vegetables",
+      "instruction": "Preheat oven to 240°C (220°C convection). Halve fennel bulbs and cut into 1-2cm wide strips. Peel carrots if needed and cut into approximately 1cm wide slices. Rinse chickpeas in a sieve with cold water, drain, and pat dry with paper towels.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Roast vegetables",
+      "instruction": "Distribute chickpeas, fennel, and carrots onto 2 parchment-lined baking sheets. Toss each with 2 tablespoons olive oil, the goulash seasoning, and a generous pinch of salt and pepper. Spread evenly and roast until golden brown.",
+      "timer_min": 23
+    },
+    {
+      "step_number": 3,
+      "title": "Cook bulgur",
+      "instruction": "Meanwhile, bring 600ml lightly salted water to a boil in a medium pot with lid. Stir in the bulgur, cover, and simmer over low heat until the water is absorbed and bulgur is cooked through. Remove from heat and let rest, covered, for about 5 minutes.",
+      "timer_min": 13
+    },
+    {
+      "step_number": 4,
+      "title": "Make tahini sauce",
+      "instruction": "Peel garlic and mince very finely or press through a garlic press. Zest 1 lemon, then halve both lemons and squeeze the juice. Stir together the garlic and 1 tablespoon lemon juice with the tahini. Gradually add 4-6 tablespoons water until sauce reaches desired consistency. Season with salt and pepper.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare herbs",
+      "instruction": "Finely chop the coriander. Strip mint leaves from the stems and finely chop them as well.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Mix the lemon zest, 2 tablespoons lemon juice, 2 tablespoons olive oil, half of the chopped herbs, and a generous pinch of salt and pepper into the cooked bulgur. Arrange the roasted vegetables on top of the bulgur and serve with remaining fresh herbs and a generous dollop of tahini sauce.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 806,
+    "protein_g": 21.3,
+    "carbs_g": 92.5,
+    "fat_g": 34.8,
+    "fiber_g": 24.6,
+    "salt_g": 1.8
+  },
+  "tips": [
+    "Thoroughly wash all vegetables, especially leafy greens and salads",
+    "The goulash seasoning provides warmth and depth of flavor",
+    "Tahini sauce can be prepared in advance",
+    "Roast vegetables at the correct temperature for a golden, crispy exterior"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

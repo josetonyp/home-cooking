@@ -1,0 +1,205 @@
+{
+  "id": "chana-masala",
+  "slug": "chana-masala",
+  "title": "Chana Masala",
+  "original_title": "Ghana Masala",
+  "source_language": "en",
+  "source_file": "English_OCR_1_12023-02-27_233412.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A classic Indian spiced chickpea curry made with aromatic spices, tomatoes, and onions. Chana masala is a vegetarian protein-rich dish that's flavorful and satisfying, commonly served with rice or bread.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 40,
+  "total_time_min": 50,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Indian",
+  "tags": [
+    "chickpea",
+    "vegetarian",
+    "spiced",
+    "comfort food",
+    "curry"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/chana-masala.webp",
+    "thumb_url": "images/recipes/thumbs/chana-masala.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Kadhai or large pot",
+    "Spoon"
+  ],
+  "ingredients": [
+    {
+      "name": "chickpeas",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "soaked and boiled",
+      "aisle": "canned",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "onion",
+      "quantity": 1.0,
+      "unit": "medium",
+      "preparation": "finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomato",
+      "quantity": 2.0,
+      "unit": "medium",
+      "preparation": "chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger garlic paste",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "turmeric powder",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cumin powder",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red chilly powder",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garam masala",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bay leaf",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "kasuri meethi",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Soak and boil chickpeas",
+      "instruction": "Soak the chana for at least six hours. Then boil the chickpeas with a little salt until tender.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare base",
+      "instruction": "Heat oil in a kadhai. Add bay leaf and a pinch of sugar for color. Add all the chopped onion.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Cook onion and tomato",
+      "instruction": "Fry the onion until golden brown. Add chopped tomatoes and fry until all the pulp comes out.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 4,
+      "title": "Add spices",
+      "instruction": "Add ginger garlic paste, cumin powder, chilly powder, salt, sugar, turmeric powder and some water to the mixture.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Cook masala",
+      "instruction": "Fry the masala for 3-4 minutes. Add the boiled chickpeas and mix well.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 6,
+      "title": "Simmer curry",
+      "instruction": "Stir for 8-10 minutes. Add more water and keep simmering until the curry reaches the desired consistency.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 7,
+      "title": "Finish",
+      "instruction": "Taste and adjust salt. Add garam masala and kasuri meethi. Serve hot.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Soak dried chickpeas overnight for faster cooking",
+    "Use fresh ginger garlic paste for best flavor",
+    "Adjust spice levels to preference"
+  ],
+  "needs_review": true,
+  "review_notes": "Source document has poor OCR quality with illegible ingredient quantities. Recipe constructed using standard Chana Masala proportions. Verify quantities match intended servings."
+}

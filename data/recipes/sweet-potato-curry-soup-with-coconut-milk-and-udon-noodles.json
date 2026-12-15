@@ -1,0 +1,217 @@
+{
+  "id": "sweet-potato-curry-soup-with-coconut-milk-and-udon-noodles",
+  "slug": "sweet-potato-curry-soup-with-coconut-milk-and-udon-noodles",
+  "title": "Sweet Potato Curry Soup with Coconut Milk and Udon Noodles",
+  "original_title": "Süßkartoffel-Curry-Suppe mit Kokosmilch und Udon-Nudeln",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_090306_002.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A fragrant Thai-inspired soup combining sweet potatoes, ginger, and curry paste with creamy coconut milk. Served over tender udon noodles and garnished with roasted cashews and cilantro for a complete, satisfying meal.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 25,
+  "total_time_min": 45,
+  "difficulty": "medium",
+  "category": "soup",
+  "cuisine": "Thai",
+  "tags": [
+    "sweet potato",
+    "curry",
+    "coconut",
+    "udon",
+    "noodles",
+    "vegetarian"
+  ],
+  "allergens": [
+    "gluten",
+    "peanuts",
+    "soy",
+    "tree nuts"
+  ],
+  "image": {
+    "url": "images/recipes/sweet-potato-curry-soup-with-coconut-milk-and-udon-noodles.webp",
+    "thumb_url": "images/recipes/thumbs/sweet-potato-curry-soup-with-coconut-milk-and-udon-noodles.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "2 large pots",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Grater or microplane",
+    "Citrus press",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "bell pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved, seeded, and cubed (1-2 cm)",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sweet potato",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "peeled, halved lengthwise, and cubed (1-2 cm)",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lime",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "unsprayed, zested and halved",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "peeled and very finely minced or grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "udon noodles",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yellow curry paste",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "2-3 tsp",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut milk",
+      "quantity": 400.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth spice powder",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cilantro",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "roughly chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cashews",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "roasted and salted",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables",
+      "instruction": "Halve and seed the bell peppers, then cut into 1-2 cm cubes. Peel the sweet potatoes, halve lengthwise, and cut into 1-2 cm cubes.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare aromatics and start water",
+      "instruction": "Zest the unsprayed limes and halve them. Squeeze juice from one to two halves and cut the remaining halves into wedges. Peel the ginger and mince very finely or grate. In a large pot, bring sufficiently salted water to a boil for the noodles.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Begin the soup",
+      "instruction": "In a second pot, heat the oil over high heat. Depending on desired heat level, fry 2-3 tsp of curry paste in the hot oil for about 1 minute until fragrant. Deglaze with the coconut milk and 1.1 L water and bring to a boil. Add the sweet potatoes, ginger, and broth spice, and return to a boil.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Cook the noodles",
+      "instruction": "Add the noodles to the boiling water and cook for 5-6 minutes until al dente. Drain into a sieve and rinse with cold water.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Finish the soup",
+      "instruction": "Once the soup has simmered for 2-3 minutes, add the bell peppers and simmer for about 10 minutes until the vegetables are soft. Season with soy sauce, lime juice, lime zest, and salt. Adjust with additional curry paste if desired.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 6,
+      "title": "Serve",
+      "instruction": "Roughly chop the cilantro. Distribute the noodles among soup bowls and ladle the soup over them. Garnish with roasted cashews and cilantro, and serve with the lime wedges.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 788,
+    "protein_g": 18.1,
+    "carbs_g": 100.4,
+    "fat_g": 33.3,
+    "fiber_g": 10.8,
+    "salt_g": 6.0
+  },
+  "tips": [
+    "Adjust the amount of curry paste to your preferred heat level.",
+    "The lime wedges add fresh acidity that beautifully balances the richness of the coconut milk.",
+    "Shocking the noodles with cold water stops them from continuing to cook.",
+    "For extra creaminess, stir in an additional splash of coconut milk just before serving."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

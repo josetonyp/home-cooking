@@ -1,0 +1,225 @@
+{
+  "id": "sweet-potato-and-mushroom-vegetables-laotian-style-on-iceberg-salad-with-peanuts-and-crispy-onions",
+  "slug": "sweet-potato-and-mushroom-vegetables-laotian-style-on-iceberg-salad-with-peanuts-and-crispy-onions",
+  "title": "Sweet Potato and Mushroom Vegetables Laotian Style on Iceberg Salad with Peanuts and Crispy Onions",
+  "original_title": "Süßkartoffel-Pilz-Gemüse laotische Art auf Eisbergsalat mit Erdnüssen & Röstzwiebeln",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12023-07-01_213754.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A Laotian-inspired vegetable dish featuring roasted sweet potatoes and mushrooms tossed with a tangy lime and lemongrass dressing, served on crispy iceberg lettuce leaves with a folded omelet, and topped with crushed peanuts and crispy fried onions.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 30,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Thai",
+  "tags": [
+    "vegetarian",
+    "asian",
+    "sweet potato",
+    "mushroom",
+    "lemongrass",
+    "peanuts",
+    "lime",
+    "quick"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "peanuts",
+    "soy"
+  ],
+  "image": {
+    "url": "images/recipes/sweet-potato-and-mushroom-vegetables-laotian-style-on-iceberg-salad-with-peanuts-and-crispy-onions.webp",
+    "thumb_url": "images/recipes/thumbs/sweet-potato-and-mushroom-vegetables-laotian-style-on-iceberg-salad-with-peanuts-and-crispy-onions.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "oven",
+    "baking sheet",
+    "parchment paper",
+    "small pan",
+    "citrus press",
+    "large bowl"
+  ],
+  "ingredients": [
+    {
+      "name": "mushrooms",
+      "quantity": 250.0,
+      "unit": "g",
+      "preparation": "halved or quartered depending on size",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sweet potatoes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut with skin into ~2cm cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lime",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "halved, one half squeezed for juice",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemongrass stalk",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "bottom 1/2cm and hard outer leaves removed, sliced thinly",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "peanuts, roasted and salted",
+      "quantity": 25.0,
+      "unit": "g",
+      "preparation": "coarsely chopped",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 25.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggs",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "beaten",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mint",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "leaves plucked and coarsely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "iceberg lettuce",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "leaves separated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "crispy onions (fried shallots)",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 40.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and prepare vegetables",
+      "instruction": "Preheat oven to 240°C (220°C convection). Halve or quarter mushrooms depending on size. Cut sweet potatoes with skin into approximately 2cm cubes.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Roast vegetables",
+      "instruction": "Mix mushrooms and sweet potatoes with 2 tablespoons vegetable oil and 1 pinch of salt on a parchment paper-lined baking sheet. Distribute evenly and roast for 20-24 minutes until golden brown, turning the sheet halfway through.",
+      "timer_min": 22
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare aromatics and ingredients",
+      "instruction": "Halve the lime and squeeze one half for juice; cut the other half into wedges. Remove the bottom 1/2cm and any hard outer leaves of lemongrass, then slice it thinly. Peel garlic and finely dice. Coarsely chop peanuts.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Make dressing",
+      "instruction": "Warm lime juice, soy sauce, lemongrass, garlic, and 2 teaspoons sugar in a small pan over medium heat for 1-2 minutes until sugar dissolves. Transfer dressing to a large bowl and stir in 2 tablespoons water. Wipe the pan clean.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 5,
+      "title": "Cook omelet",
+      "instruction": "Beat eggs with 1 strong pinch of salt. Warm 2 teaspoons vegetable oil in the same pan over medium heat. Pour in egg mixture, tilting pan slightly for an even omelet. Fry without stirring for 2-3 minutes, then flip and fry for approximately 1 minute until golden brown and cooked through. Remove from pan.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 6,
+      "title": "Assemble and serve",
+      "instruction": "Pluck off half the mint leaves or more and coarsely chop. Slice omelet into thin strips. Separate iceberg lettuce leaves. Toss sweet potatoes and mushrooms with the dressing. Distribute vegetables and omelet strips onto lettuce leaves. Garnish with mint, crushed peanuts, and crispy onions. Serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 636,
+    "protein_g": 20.1,
+    "carbs_g": 60.5,
+    "fat_g": 34.6,
+    "fiber_g": 11.6,
+    "salt_g": 3.0
+  },
+  "tips": [
+    "Coarsely chop any remaining iceberg lettuce and use as garnish for the lettuce cups"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

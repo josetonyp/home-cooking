@@ -1,0 +1,233 @@
+{
+  "id": "thai-oyster-mushroom-pan-with-lemongrass-on-coconut-rice",
+  "slug": "thai-oyster-mushroom-pan-with-lemongrass-on-coconut-rice",
+  "title": "Thai Oyster Mushroom Pan with Lemongrass on Coconut Rice",
+  "original_title": "Thailändische Austernpilzpfanne vegan mit Zitronengras auf Kokosreis",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_090306_004.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A vegan Thai stir-fry of oyster mushrooms and carrots infused with lemongrass and soy sauce, served over creamy coconut rice and topped with roasted peanuts, fresh mint, and lime zest.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 30,
+  "total_time_min": 45,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Thai",
+  "tags": [
+    "vegan",
+    "mushroom",
+    "coconut",
+    "lemongrass",
+    "asian",
+    "quick"
+  ],
+  "allergens": [
+    "gluten",
+    "peanuts",
+    "soy"
+  ],
+  "image": {
+    "url": "images/recipes/thai-oyster-mushroom-pan-with-lemongrass-on-coconut-rice.webp",
+    "thumb_url": "images/recipes/thumbs/thai-oyster-mushroom-pan-with-lemongrass-on-coconut-rice.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large pan",
+    "Measuring cup",
+    "Grater",
+    "Citrus press",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "sushi rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut milk",
+      "quantity": 400.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved crosswise and cut into thin sticks",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "oyster mushrooms",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "torn into bite-sized pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemongrass",
+      "quantity": 2.0,
+      "unit": "stalks",
+      "preparation": "top 3cm removed, sliced finely",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "shallots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled, halved, and sliced into fine strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mint",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "leaves plucked and torn roughly",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "limes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "zest removed, then halved and juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chili flakes",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "peanuts, roasted and salted",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "roughly chopped",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook the rice",
+      "instruction": "Rinse rice in a sieve with cold water until the water runs clear. In a medium pot, bring coconut milk and 400ml water with 1/2 tsp salt to a boil. Add rice, cover, and cook on lowest heat for 18-20 minutes until liquid is absorbed and rice is tender. Let rest 5 minutes without heat.",
+      "timer_min": 25
+    },
+    {
+      "step_number": 2,
+      "title": "Season carrots and mushrooms",
+      "instruction": "Peel carrots if needed, halve crosswise, and cut into thin sticks. Tear mushrooms into bite-sized pieces and mix with carrots, 2 tbsp vegetable oil, and 1/2 tsp each of salt and pepper.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Fry carrots and mushrooms",
+      "instruction": "Heat mixture in a large pan over medium-high heat for 5-8 minutes until golden brown and cooked through, stirring occasionally. If pan becomes too crowded, work in multiple batches. Remove to a plate to cool, keeping the pan.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare aromatics",
+      "instruction": "Remove top 3cm of lemongrass and slice remaining stalk finely. Peel and halve shallots, then slice into fine strips. Pluck mint leaves from stems and tear roughly. Zest limes, then halve and juice them.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Warm the sauce",
+      "instruction": "In the reserved pan, combine lime juice, soy sauce, chili flakes to desired heat level, and sliced lemongrass with 2 tsp sugar. Warm over medium heat for about 1 minute. Remove from heat.",
+      "timer_min": 1
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Return cooked carrots, mushrooms, and shallots to pan and mix gently with sauce. Roughly chop peanuts. Distribute coconut rice on plates and top with mushroom mixture. Garnish with lime zest, mint leaves, and peanuts, then serve.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 811,
+    "protein_g": 18.8,
+    "carbs_g": 107.0,
+    "fat_g": 32.8,
+    "fiber_g": 11.7,
+    "salt_g": 2.5
+  },
+  "tips": [
+    "If the pan becomes too crowded when frying, work in multiple batches to ensure vegetables brown properly.",
+    "Adjust chili flakes to your preferred heat level.",
+    "Wash all vegetables thoroughly before use."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,245 @@
+{
+  "id": "fulkopir-daal-lentil-curry-with-cauliflower",
+  "slug": "fulkopir-daal-lentil-curry-with-cauliflower",
+  "title": "Fulkopir Daal (Lentil Curry with Cauliflower)",
+  "original_title": "Fulkopir Daal (Daal with Cauliflower)",
+  "source_language": "en",
+  "source_file": "English_OCR_1_12023-02-27_233412_004.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A warming Indian lentil curry enriched with tender cauliflower florets and aromatic spices. This vegetarian main combines the earthy flavor of moong dal with cumin, turmeric, ginger, and a finishing touch of garam masala.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 40,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Indian",
+  "tags": [
+    "lentils",
+    "vegetarian",
+    "Indian",
+    "cauliflower",
+    "dal",
+    "spiced"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/fulkopir-daal-lentil-curry-with-cauliflower.webp",
+    "thumb_url": "images/recipes/thumbs/fulkopir-daal-lentil-curry-with-cauliflower.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Pan",
+    "Pot"
+  ],
+  "ingredients": [
+    {
+      "name": "moong daal",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cauliflower",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "cut into small pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomato",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger paste",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cumin powder",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "turmeric powder",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "chilly powder",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cumin seeds",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "bay leaf",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "red chilly",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "garam masala",
+      "quantity": null,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Dry fry the lentils",
+      "instruction": "Put a pan and dry fry the daal first.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 2,
+      "title": "Boil the lentils",
+      "instruction": "Boil the daal properly.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 3,
+      "title": "Rest the daal",
+      "instruction": "Keep the cooked daal aside.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare cauliflower",
+      "instruction": "Cut cauliflower into small pieces, boil, then fry for five minutes.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 5,
+      "title": "Heat oil",
+      "instruction": "Put oil in the pan.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Temper spices",
+      "instruction": "Put cumin seeds, red chilly and bay leaf for seasoning and let them splatter.",
+      "timer_min": 1
+    },
+    {
+      "step_number": 7,
+      "title": "Add tomato",
+      "instruction": "Put chopped tomato and stir for two minutes.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 8,
+      "title": "Add spices and ginger",
+      "instruction": "Add ginger paste, cumin powder, turmeric powder and stir fry for five minutes.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 9,
+      "title": "Combine",
+      "instruction": "Add boiled moong daal and fried cauliflower to the pan.",
+      "timer_min": null
+    },
+    {
+      "step_number": 10,
+      "title": "Simmer",
+      "instruction": "Boil everything for ten minutes.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 11,
+      "title": "Season",
+      "instruction": "Add salt and sugar as per your taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 12,
+      "title": "Finish and serve",
+      "instruction": "Add a pinch of garam masala and serve with white rice.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Serve hot with steamed white rice.",
+    "Adjust chilly powder to taste.",
+    "Can be made a day ahead and reheated."
+  ],
+  "needs_review": true,
+  "review_notes": "Source lacks specific quantities for moong daal, cauliflower, ginger paste, cumin powder, turmeric powder, chilly powder, cumin seeds, red chilly, and final garam masala. Servings estimated at 4 based on oil quantity and typical dal proportions. Confirm ingredient amounts before publication."
+}
