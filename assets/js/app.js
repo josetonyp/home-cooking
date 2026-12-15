@@ -6,7 +6,6 @@ import { renderSupermarketScreen } from "./ui/supermarket-screen.mjs";
 import { createSupermarketStore } from "./sim/supermarket-state.mjs";
 
 const root = document.getElementById("app");
-const LAST_COOKED_KEY = "home_cooking:last_cooked";
 
 async function loadJson(url) {
   const res = await fetch(url, { cache: "no-store" });
@@ -26,7 +25,6 @@ async function main() {
     index,
     recipeCache: new Map(),
     supermarket: createSupermarketStore({ storage: window.localStorage }),
-    lastCookedSlug: window.localStorage.getItem(LAST_COOKED_KEY) || null,
   };
 
   async function loadRecipe(slug) {
@@ -39,7 +37,6 @@ async function main() {
   function selectTab(tab) {
     if (tab === "search") showSearch();
     else if (tab === "supermarket") showSupermarket();
-    else if (tab === "cook") showCook();
   }
 
   function showSearch() {
@@ -68,8 +65,6 @@ async function main() {
 
   async function showCooking(slug) {
     const recipe = await loadRecipe(slug);
-    state.lastCookedSlug = slug;
-    try { window.localStorage.setItem(LAST_COOKED_KEY, slug); } catch {}
     renderCookingScreen(
       root,
       { recipe },
@@ -83,11 +78,6 @@ async function main() {
       { store: state.supermarket, loadRecipe },
       { onSelectTab: selectTab, onOpenRecipe: (slug) => showRecipe(slug) },
     );
-  }
-
-  function showCook() {
-    if (state.lastCookedSlug) return showCooking(state.lastCookedSlug);
-    return showSearch();
   }
 
   renderPinScreen(root, { configuredPin: config.pin }, showSearch);

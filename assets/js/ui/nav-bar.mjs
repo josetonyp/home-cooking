@@ -1,7 +1,10 @@
 import { el } from "./dom.mjs";
 
-// Bottom tab bar per MISSION §6.1 — three tabs, always visible after PIN.
-// `active` is one of "search" | "supermarket" | "cook".
+// Bottom tab bar — two tabs: Search and Supermarket. Cooking Mode is reached
+// through the 'Start Cooking' button on each recipe (deliberate: a 'Cook' tab
+// without a staged recipe is just another route to Search, which Jose asked
+// us to drop as redundant).
+// `active` is one of "search" | "supermarket".
 // The supermarket tab carries a badge of outstanding items (null hides it).
 
 export function navBar(active, { outstanding = 0, onSelect }) {
@@ -30,6 +33,5 @@ export function navBar(active, { outstanding = 0, onSelect }) {
   return el("nav", { class: "nav-bar", "aria-label": "Main navigation" }, [
     tab("search", "Search"),
     tab("supermarket", "Supermarket"),
-    tab("cook", "Cook"),
   ]);
 }
