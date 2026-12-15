@@ -1,0 +1,140 @@
+{
+  "id": "oats-with-apple-juice-and-cinnamon",
+  "slug": "oats-with-apple-juice-and-cinnamon",
+  "title": "Oats with Apple Juice and Cinnamon",
+  "original_title": "Oats_ T6rri*",
+  "source_language": "en",
+  "source_file": "ShambhaviMahamudraProgramme-Allrecipes.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A warm breakfast porridge made with rolled oats, soya milk, and water, sweetened with brown sugar and fresh apple juice, and spiced with cinnamon. This recipe is designed to serve 5 people.",
+  "servings": 4,
+  "prep_time_min": 3,
+  "cook_time_min": 7,
+  "total_time_min": 10,
+  "difficulty": "easy",
+  "category": "breakfast",
+  "cuisine": "Indian",
+  "tags": [
+    "oats",
+    "breakfast",
+    "vegetarian",
+    "quick",
+    "dairy-free option"
+  ],
+  "allergens": [
+    "soy"
+  ],
+  "image": {
+    "url": "images/recipes/oats-with-apple-juice-and-cinnamon.webp",
+    "thumb_url": "images/recipes/thumbs/oats-with-apple-juice-and-cinnamon.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "pot",
+    "spoon"
+  ],
+  "ingredients": [
+    {
+      "name": "oats",
+      "quantity": 160.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 320.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "soya milk",
+      "quantity": 320.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "apple juice",
+      "quantity": 48.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "brown sugar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cinnamon",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "powder",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "honey",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Boil liquids",
+      "instruction": "Boil the water and the soya milk together in a pot.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cook oats",
+      "instruction": "Stir in oats and cook for 5-6 minutes, stirring continuously until the mixture thickens.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 3,
+      "title": "Add spices and sweetener",
+      "instruction": "Add cinnamon powder and brown sugar to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Add apple juice",
+      "instruction": "Add apple juice at room temperature just before serving.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Finish with honey",
+      "instruction": "Add honey to taste just before serving.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Add the apple juice just before serving to preserve its fresh flavor",
+    "Stir continuously to prevent lumps from forming"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

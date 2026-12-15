@@ -1,0 +1,233 @@
+{
+  "id": "tofu-and-quinoa-bowl-with-broccoli-and-pickled-carrots",
+  "slug": "tofu-and-quinoa-bowl-with-broccoli-and-pickled-carrots",
+  "title": "Tofu and Quinoa Bowl with Broccoli and Pickled Carrots",
+  "original_title": "Tofu-Quinoa-Bowl mit Brokkoli und eingelegter Karotte",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_164041_007.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A nourishing bowl packed with quinoa, crispy tofu, broccoli, and pickled carrots topped with a creamy peanut-lemongrass sauce. Rich in fiber and plant-based protein, this dish supports immune health while remaining quick to prepare. Full of warming Asian-inspired flavors.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 15,
+  "total_time_min": 30,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Asian fusion",
+  "tags": [
+    "tofu",
+    "vegan",
+    "quinoa",
+    "broccoli",
+    "quick",
+    "peanut sauce",
+    "asian"
+  ],
+  "allergens": [
+    "peanuts",
+    "soy"
+  ],
+  "image": {
+    "url": "images/recipes/tofu-and-quinoa-bowl-with-broccoli-and-pickled-carrots.webp",
+    "thumb_url": "images/recipes/thumbs/tofu-and-quinoa-bowl-with-broccoli-and-pickled-carrots.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pan with lid",
+    "Large pan",
+    "Whisk",
+    "Vegetable peeler",
+    "Grater",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "tofu",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "dried and cubed",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "madras curry powder",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "broccoli",
+      "quantity": 1.0,
+      "unit": "head",
+      "preparation": "cut into florets",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemongrass",
+      "quantity": 1.0,
+      "unit": "stalk",
+      "preparation": "finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and julienned",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger",
+      "quantity": 1.0,
+      "unit": "piece",
+      "preparation": "peeled, 1/2 finely minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "peanut butter",
+      "quantity": 3,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ketjap manis",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "quinoa",
+      "quantity": 500.0,
+      "unit": "g",
+      "preparation": "express whole grain",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "honey",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "or sugar",
+      "aisle": "pantry",
+      "optional": true,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "light vinegar",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Pat tofu dry, cut into 1-2 cm cubes, and toss with curry powder, 1 teaspoon honey or sugar, and salt. Cut broccoli into bite-sized florets, removing outer leaves. Finely chop lemongrass.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Fry tofu",
+      "instruction": "Heat 2 tablespoons oil in a large pan over medium heat. Add tofu cubes and fry for 5-8 minutes until golden brown on all sides. Transfer to a plate. Add lemongrass with 1 teaspoon oil to the same pan and fry for about 1 minute, then set aside.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 3,
+      "title": "Pickle carrots and fry broccoli",
+      "instruction": "Using a vegetable peeler, cut carrots into thin strips. Toss with 1-2 tablespoons light vinegar, 1/2 teaspoon salt, and 1 pinch sugar; set aside. In the same pan, fry broccoli with 1 tablespoon oil over medium heat for about 1 minute.",
+      "timer_min": 1
+    },
+    {
+      "step_number": 4,
+      "title": "Finish cooking broccoli",
+      "instruction": "Add 150 ml hot water to the broccoli and cover. Cook for 2-3 minutes until tender-crisp, or 1-2 minutes longer if you prefer softer broccoli. Peel and mince garlic, add to broccoli with salt and pepper to taste, and fry for 1-2 minutes until the liquid evaporates.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 5,
+      "title": "Make peanut sauce",
+      "instruction": "Finely grate or mince 1/2 of the ginger. In a bowl, whisk together peanut butter, ketjap manis, 2 tablespoons light vinegar, 6-8 tablespoons hot water, reserved lemongrass, and ginger. Season with salt, pepper, and additional vinegar to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Warm quinoa and assemble",
+      "instruction": "Heat quinoa in a second pan with 1 tablespoon oil and a pinch of salt over medium-high heat for 2-3 minutes. Arrange quinoa on plates, then top with broccoli, tofu, and pickled carrots. Drizzle peanut sauce over the bowls and serve.",
+      "timer_min": 3
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 666,
+    "protein_g": 30.3,
+    "carbs_g": 52.8,
+    "fat_g": 35.3,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "For softer broccoli, extend cooking time by 1-2 minutes in step 4.",
+    "Use more ginger if you prefer a stronger ginger flavor.",
+    "Wash all vegetables thoroughly before preparation."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

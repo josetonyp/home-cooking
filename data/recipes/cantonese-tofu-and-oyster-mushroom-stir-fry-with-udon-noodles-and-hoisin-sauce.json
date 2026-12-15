@@ -1,0 +1,232 @@
+{
+  "id": "cantonese-tofu-and-oyster-mushroom-stir-fry-with-udon-noodles-and-hoisin-sauce",
+  "slug": "cantonese-tofu-and-oyster-mushroom-stir-fry-with-udon-noodles-and-hoisin-sauce",
+  "title": "Cantonese Tofu and Oyster Mushroom Stir-Fry with Udon Noodles and Hoisin Sauce",
+  "original_title": "Kantonesische Tofu-Austernpilz-Pfanne mit Udon-Nudeln und Hoisinsauce",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_170005_006.pdf",
+  "source_type": "meal_kit_card",
+  "description": "Udon noodles are crisped in a pan after cooking to create a delicious nest. Tofu seasoned with hoisin sauce and a quick wok vegetable mixture with oyster mushrooms, carrots, and leeks are arranged on top. This beloved Asian dish appeals to both children and adults.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 15,
+  "total_time_min": 30,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Chinese",
+  "tags": [
+    "tofu",
+    "udon",
+    "oyster mushrooms",
+    "hoisin",
+    "stir-fry",
+    "quick",
+    "vegetarian"
+  ],
+  "allergens": [
+    "gluten",
+    "soy",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/cantonese-tofu-and-oyster-mushroom-stir-fry-with-udon-noodles-and-hoisin-sauce.webp",
+    "thumb_url": "images/recipes/thumbs/cantonese-tofu-and-oyster-mushroom-stir-fry-with-udon-noodles-and-hoisin-sauce.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot",
+    "Large pan or wok",
+    "Large skillet",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "udon noodles",
+      "quantity": 600.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tofu",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "pressed dry, halved horizontally, cut into 2cm thick slices",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hoisin sauce",
+      "quantity": 100.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled, halved lengthwise, cut into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "leeks",
+      "quantity": 2.0,
+      "unit": "stalks",
+      "preparation": "halved lengthwise, cut into 5cm pieces, cut into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "oyster mushrooms",
+      "quantity": 350.0,
+      "unit": "g",
+      "preparation": "cleaned, halved or quartered lengthwise",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "peeled, minced or pressed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cornstarch",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "roasted sesame oil",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sesame seeds",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "toasted",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 3.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 200.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook noodles",
+      "instruction": "Bring a large pot of lightly salted water to boil. Add about 2/3 of the noodles (approximately 400g) and cook until al dente, about 4 minutes. Drain in a strainer and rinse with cold water. Pat the tofu dry, halve it horizontally, then cut into approximately 16 slices about 2cm thick. Mix the tofu with half of the hoisin sauce.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare vegetables",
+      "instruction": "Peel the carrots, halve them, and cut into thin strips. Halve the leeks lengthwise, cut into about 5cm pieces, then cut into very thin strips. Clean the mushrooms if needed and halve or quarter them lengthwise depending on size. Peel the garlic and mince finely or press through a garlic press.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Fry tofu and vegetables",
+      "instruction": "Heat 1-2 tbsp of vegetable oil in a large pan or wok over medium heat. Fry the tofu until crispy, about 5 minutes. Add the carrots and garlic, cook for 1 minute, then add the leeks and mushrooms.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 4,
+      "title": "Finish sauce",
+      "instruction": "Deglaze the vegetables and tofu with the remaining hoisin sauce, soy sauce, and 200ml water. Mix the cornstarch with 6 tbsp water until smooth, stir into the vegetables, and bring to a boil. Keep warm on low heat. Season with black pepper to taste.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 5,
+      "title": "Crisp remaining noodles",
+      "instruction": "Heat 2 tbsp vegetable oil and the sesame oil in a large skillet over medium heat. Fry the remaining noodles (about 1/3 of the original amount) until crispy, 4-6 minutes.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Arrange the crispy noodles as nests on plates. Top with the vegetable and tofu mixture. Garnish with sesame seeds and serve immediately.",
+      "timer_min": 2
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 855,
+    "protein_g": 34.5,
+    "carbs_g": 118.4,
+    "fat_g": 27.0,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Those with big appetites can use more noodles."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

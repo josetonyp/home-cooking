@@ -1,0 +1,214 @@
+{
+  "id": "yellow-curry-with-saithe-and-hokkaido-squash",
+  "slug": "yellow-curry-with-saithe-and-hokkaido-squash",
+  "title": "Yellow Curry with Saithe and Hokkaido Squash",
+  "original_title": "Gelbes Curry mit Seelachs und Kürbis",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_164209_003.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A vibrant, low-carb Thai curry featuring tender saithe in creamy coconut broth, brightened with fresh lime. Hokkaido squash brings natural sweetness and color, while Thai basil and fresh spinach add aromatic complexity. This quick, exotic dish balances rich coconut creaminess with citrus and spice.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Thai",
+  "tags": [
+    "fish",
+    "curry",
+    "thai",
+    "low carb",
+    "coconut",
+    "quick",
+    "pumpkin",
+    "spinach"
+  ],
+  "allergens": [
+    "fish"
+  ],
+  "image": {
+    "url": "images/recipes/yellow-curry-with-saithe-and-hokkaido-squash.webp",
+    "thumb_url": "images/recipes/thumbs/yellow-curry-with-saithe-and-hokkaido-squash.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot with lid",
+    "Measuring cup",
+    "Grater",
+    "Citrus press"
+  ],
+  "ingredients": [
+    {
+      "name": "hokkaido squash",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved, cored, and diced into 2cm cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomato",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cored, quartered, and thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "ginger",
+      "quantity": 1.0,
+      "unit": "piece",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut milk",
+      "quantity": 500.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yellow curry paste",
+      "quantity": null,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lime",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "zested and juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "saithe fillet",
+      "quantity": null,
+      "unit": "package",
+      "preparation": "cleaned, boned, and cut into 2cm pieces",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "thai basil",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "leaves picked from stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": null,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Halve and core the hokkaido squashes, then cut into 2cm cubes. Quarter the tomatoes, remove and reserve the seeds, and thinly slice the quarters. Peel and finely dice the garlic and ginger. Set aside 4 tablespoons of coconut milk in a small bowl for garnish later.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 2,
+      "title": "Build curry base",
+      "instruction": "Heat 2 tablespoons of vegetable oil in a large pot over medium heat. Add the curry paste, diced garlic, and ginger, stirring constantly for 1-2 minutes. Add the reserved tomato seeds and fry for another 1-2 minutes until the liquid evaporates. Deglaze the pot with the coconut milk and stir until smooth.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Simmer pumpkin",
+      "instruction": "Add the diced hokkaido squash and 150ml of hot water to the curry, then bring to a boil. Reduce heat to low, cover, and simmer gently for 12-15 minutes until the squash is tender. Add more hot water if needed to keep the vegetables covered. While simmering, zest the lime and juice it, setting both aside.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare fish and herbs",
+      "instruction": "Rinse the saithe fillet under cold water, pat dry, and carefully remove any small bones. Cut into 2cm pieces. Pick the Thai basil leaves from their stems, discarding the stems.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Cook fish",
+      "instruction": "Season the curry with salt, pepper, 1-2 tablespoons of lime juice, and 1 tablespoon of lime zest. Add the saithe pieces, tomato slices, baby spinach, and about two-thirds of the Thai basil leaves to the pot. Simmer gently on low heat for 3-4 minutes until the fish is cooked through. Adjust seasoning to taste.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Distribute the curry into deep bowls or plates. Garnish with the remaining Thai basil leaves, the reserved coconut milk, and additional lime zest if desired. Serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 563,
+    "protein_g": 28.5,
+    "carbs_g": 33.7,
+    "fat_g": 34.5,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wash vegetables thoroughly before cooking, especially leafy greens like spinach.",
+    "Fresh, untreated lime works best for the bright citrus notes that balance the rich coconut curry.",
+    "Thai basil is essential for authenticity; regular basil will not provide the same distinctive anise-forward flavor.",
+    "Handle the delicate saithe fillet gently when adding it to avoid breaking it apart during cooking."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

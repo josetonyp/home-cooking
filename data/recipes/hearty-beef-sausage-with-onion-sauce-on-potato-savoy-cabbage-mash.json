@@ -1,0 +1,211 @@
+{
+  "id": "hearty-beef-sausage-with-onion-sauce-on-potato-savoy-cabbage-mash",
+  "slug": "hearty-beef-sausage-with-onion-sauce-on-potato-savoy-cabbage-mash",
+  "title": "Hearty Beef Sausage with Onion Sauce on Potato Savoy Cabbage Mash",
+  "original_title": "Herzhafte Rindswurst mit Zwiebelsauce auf Kartoffel-Wirsing-Stampf",
+  "source_language": "de",
+  "source_file": "MarleySpoon_Recipe_HerzhafteRindswurstmit_Zwiebelsauce.pdf",
+  "source_type": "meal_kit_card",
+  "description": "An Irish Colcannon-inspired comfort dish featuring a creamy mash of potatoes, savoy cabbage, and leeks topped with crispy beef sausages and a rich onion sauce. Perfect for hearty, warming meals.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 15,
+  "total_time_min": 30,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "beef",
+    "sausage",
+    "potato",
+    "cabbage",
+    "comfort food",
+    "quick"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/hearty-beef-sausage-with-onion-sauce-on-potato-savoy-cabbage-mash.webp",
+    "thumb_url": "images/recipes/thumbs/hearty-beef-sausage-with-onion-sauce-on-potato-savoy-cabbage-mash.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot",
+    "Large pan",
+    "Potato masher",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "floury potatoes",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "savoy cabbage",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "small",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "leeks",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "stalks",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced into rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "beef sausages",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chicken stock seasoning",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "parsley",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "finely chopped with stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mustard",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "for dusting",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables",
+      "instruction": "Peel the potatoes and halve or quarter them depending on size. Halve the savoy cabbage, remove the core, and cut into fine strips. Halve the leeks lengthwise and cut crosswise into fine strips.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cook vegetables",
+      "instruction": "Cover the potatoes, savoy cabbage and leeks in a large pot with enough salted water. Bring to a boil and cook the vegetables until tender, 12-15 minutes. Reserve 1 cup of cooking water, then drain the vegetables in a sieve and let them drip dry.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 3,
+      "title": "Slice onions",
+      "instruction": "Peel the onions and cut into thin rings.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Fry sausages",
+      "instruction": "Fry the sausages and onion rings in a large pan with 2 tbsp vegetable oil over high heat for 3-4 minutes, turning occasionally.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 5,
+      "title": "Make onion sauce",
+      "instruction": "Dust the onion rings with 1 tbsp flour and fry for about 1 minute, stirring. Add 450 ml warm water and stir in the stock seasoning, 2 tbsp mustard and 1 pinch of pepper. Simmer over medium heat for 4-5 minutes until the sauce has thickened and the sausages are cooked through.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Mash and serve",
+      "instruction": "Finely chop the parsley including stems. Return the vegetables to the pot and mash with 2 tbsp butter until creamy, adding some cooking water as needed. Stir in the parsley, season the mash with salt and pepper, and distribute among plates. Arrange the sausages with sauce on top and serve.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 716,
+    "protein_g": 35.2,
+    "carbs_g": 56.6,
+    "fat_g": 24.5,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,219 @@
+{
+  "id": "smoked-mackerel-on-warm-lentil-salad-with-roasted-vegetables-walnuts-and-cranberries",
+  "slug": "smoked-mackerel-on-warm-lentil-salad-with-roasted-vegetables-walnuts-and-cranberries",
+  "title": "Smoked Mackerel on Warm Lentil Salad with Roasted Vegetables, Walnuts and Cranberries",
+  "original_title": "Räuchermakrele auf warmem Linsensalat mit Ofengemüse, Walnüssen und Cranberrys",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_164209_008.pdf",
+  "source_type": "meal_kit_card",
+  "description": "This warm lentil salad is packed with omega-3 rich smoked mackerel, roasted celeriac and carrots, toasted walnuts, and tart cranberries, finished with a fresh parsley salsa. A satisfying Nordic-inspired main course that balances hearty root vegetables, protein-rich lentils, and bright flavors.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Nordic",
+  "tags": [
+    "mackerel",
+    "lentils",
+    "fish",
+    "roasted vegetables",
+    "salad",
+    "healthy",
+    "omega-3",
+    "quick"
+  ],
+  "allergens": [
+    "fish",
+    "celery",
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/smoked-mackerel-on-warm-lentil-salad-with-roasted-vegetables-walnuts-and-cranberries.webp",
+    "thumb_url": "images/recipes/thumbs/smoked-mackerel-on-warm-lentil-salad-with-roasted-vegetables-walnuts-and-cranberries.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking tray",
+    "Baking paper",
+    "Small frying pan",
+    "Immersion blender with tall container",
+    "Vegetable peeler",
+    "Colander"
+  ],
+  "ingredients": [
+    {
+      "name": "celeriac root",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled, cut into bite-sized cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled, cut into equal-sized cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "dried cranberries",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "soaked in warm water",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "peeled, roughly chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh parsley",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "leaves picked, roughly chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "walnut kernels",
+      "quantity": 150.0,
+      "unit": "g",
+      "preparation": "roughly chopped",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "spring onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "white part finely chopped, green part thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "smoked mackerel fillets",
+      "quantity": 320.0,
+      "unit": "g",
+      "preparation": "skin and any bones removed, cut into bite-sized pieces",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "canned lentils",
+      "quantity": 2.0,
+      "unit": "cans",
+      "preparation": "rinsed in cold water, drained",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and prep vegetables",
+      "instruction": "Preheat oven to 220°C with fan circulation (240°C conventional). Quarter the celeriac, peel, and cut into bite-sized cubes. Peel carrots and cut into equal-sized cubes. Soak the dried cranberries in a little warm water.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 2,
+      "title": "Roast vegetables",
+      "instruction": "Toss celeriac and carrots on a baking tray lined with baking paper with 1-2 tablespoons olive oil, 1/2 teaspoon salt and a generous pinch of pepper. Distribute evenly and roast for 20-25 minutes until golden brown and tender, stirring halfway through. Use two trays if needed to avoid crowding.",
+      "timer_min": 25
+    },
+    {
+      "step_number": 3,
+      "title": "Make parsley salsa",
+      "instruction": "Peel garlic and roughly chop. Pick and roughly chop parsley leaves. Blend garlic, parsley, 2 tablespoons olive oil, 3 tablespoons water, 1-2 tablespoons vinegar, salt and pepper in a tall container with an immersion blender until smooth. Add more water if needed and adjust seasoning to taste.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Toast walnuts",
+      "instruction": "Roughly chop walnuts and toast in a small frying pan without added fat over medium heat for 2-3 minutes until golden brown. Watch carefully as they burn easily. Transfer to a plate to cool.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare remaining ingredients",
+      "instruction": "Finely chop the white parts of spring onions and thinly slice the green parts. Remove skin and any bones from mackerel fillets and cut into bite-sized pieces. Rinse canned lentils in a colander under cold water and drain. Drain the soaked cranberries.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 6,
+      "title": "Assemble and serve",
+      "instruction": "Combine lentils, roasted vegetables, cranberries, toasted walnuts, chopped spring onion whites and 1-2 tablespoons olive oil. Season to taste with salt and pepper. Divide among plates, drizzle with parsley salsa, top with mackerel pieces, garnish with sliced spring onion greens and serve.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 572,
+    "protein_g": 16.5,
+    "carbs_g": 43.0,
+    "fat_g": 33.5,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Watch the walnuts closely during toasting—they burn quickly",
+    "Use two baking trays if your oven space is limited to ensure vegetables roast evenly",
+    "This salad is best served warm or at room temperature",
+    "Adjust seasoning at the end to your preference"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

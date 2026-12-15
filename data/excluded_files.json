@@ -35,6 +35,36 @@
       "source_file": "English_OCR_1_12023-02-27_232727.pdf",
       "reason": "unreadable",
       "notes": "OCR failed: source text is severely corrupted with unintelligible character sequences, no legible recipe content detected"
+    },
+    {
+      "source_file": "Recipe_2023-02-05_165610_002.pdf",
+      "reason": "unreadable",
+      "notes": "OCR corruption or severe scan quality degradation — no coherent recipe text identifiable in any language"
+    },
+    {
+      "source_file": "DE_OCR_1_12024-05-10_091423_003.pdf",
+      "reason": "pipeline_json_parse_error",
+      "notes": "Model emitted JSON with an unescaped quote mid-string on 3+ consecutive retries. Add manually or improve the parser later."
+    },
+    {
+      "source_file": "DE_OCR_1_12024-05-10_091632_010.pdf",
+      "reason": "pipeline_json_parse_error",
+      "notes": "Model emitted JSON with an unescaped quote mid-string on 3+ consecutive retries. Add manually or improve the parser later."
+    },
+    {
+      "source_file": "DE_OCR_1_12024-05-10_094857_004.pdf",
+      "reason": "pipeline_json_parse_error",
+      "notes": "Model emitted JSON with an unescaped quote mid-string on 3+ consecutive retries. Add manually or improve the parser later."
+    },
+    {
+      "source_file": "MarleySpon_Recipe_2023-02-05_164041_006.pdf",
+      "reason": "pipeline_json_parse_error",
+      "notes": "Model emitted JSON with an unescaped quote mid-string on 3+ consecutive retries. Add manually or improve the parser later."
+    },
+    {
+      "source_file": "MarleySpon_Recipe_2023-02-05_164209_001.pdf",
+      "reason": "pipeline_json_parse_error",
+      "notes": "Model emitted JSON with an unescaped quote mid-string on 3+ consecutive retries. Add manually or improve the parser later."
     }
   ]
 }

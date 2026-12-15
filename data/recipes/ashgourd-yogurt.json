@@ -1,0 +1,183 @@
+{
+  "id": "ashgourd-yogurt",
+  "slug": "ashgourd-yogurt",
+  "title": "Ashgourd Yogurt",
+  "original_title": "-A-41,04 *ova $gurt",
+  "source_language": "en",
+  "source_file": "ShambhaviMahamudraProgramme-Allrecipes.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A light and cooling Indian yogurt-based side dish made with grated ashgourd (winter melon), cucumber, or cabbage, seasoned with a traditional tempering of mustard seeds and curry leaves. Serves 5 people.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 10,
+  "total_time_min": 25,
+  "difficulty": "easy",
+  "category": "side",
+  "cuisine": "Indian",
+  "tags": [
+    "side dish",
+    "yogurt",
+    "vegetarian",
+    "Indian",
+    "cooling",
+    "gluten-free"
+  ],
+  "allergens": [
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/ashgourd-yogurt.webp",
+    "thumb_url": "images/recipes/thumbs/ashgourd-yogurt.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "pan",
+    "grater",
+    "mixing bowl",
+    "colander"
+  ],
+  "ingredients": [
+    {
+      "name": "ashgourd",
+      "quantity": 0.8,
+      "unit": "pcs",
+      "preparation": "small",
+      "aisle": "produce",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "cucumber",
+      "quantity": 0.8,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "cabbage",
+      "quantity": 0.4,
+      "unit": "pcs",
+      "preparation": "medium",
+      "aisle": "produce",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "yogurt (set)",
+      "quantity": 240.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy yogurt",
+      "quantity": 240.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh coriander",
+      "quantity": null,
+      "unit": "handful",
+      "preparation": "chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sunflower oil",
+      "quantity": 0.8,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "mustard seeds",
+      "quantity": 0.4,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "urad dhal (black gram)",
+      "quantity": 0.8,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "curry leaves",
+      "quantity": 0.5,
+      "unit": "handful",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare base vegetable",
+      "instruction": "Peel the ashgourd or cucumber and grate it finely; squeeze out excess water. Alternatively, if using cabbage, wash and grate it finely.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 2,
+      "title": "Make seasoning tempering",
+      "instruction": "Pour the sunflower oil in a pan over medium heat. Add the mustard seeds and let them pop. Lower the heat and add the urad dhal, stirring on medium heat until golden. Add the curry leaves and stir for 1 minute.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Combine ingredients",
+      "instruction": "Mix the grated vegetable with the yogurt, seasoning, salt, and pepper to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Garnish and serve",
+      "instruction": "Decorate with the chopped fresh coriander and serve chilled or at room temperature.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Choose whichever base vegetable you prefer or have available",
+    "Squeeze out excess moisture from the grated vegetable for the best texture",
+    "This dish is naturally cooling and pairs well with spiced curries"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

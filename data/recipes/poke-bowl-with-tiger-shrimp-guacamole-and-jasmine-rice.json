@@ -1,0 +1,227 @@
+{
+  "id": "poke-bowl-with-tiger-shrimp-guacamole-and-jasmine-rice",
+  "slug": "poke-bowl-with-tiger-shrimp-guacamole-and-jasmine-rice",
+  "title": "Poke Bowl with Tiger Shrimp, Guacamole, and Jasmine Rice",
+  "original_title": "Poké Bowl mit Tigergarnelen und Guacamole auf Jasminreis",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_164041_003.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A Hawaiian-inspired poke bowl featuring tender tiger shrimp, crisp fresh vegetables, and creamy guacamole on aromatic jasmine rice, tied together with a zesty sesame-soy dressing. This colorful and flavorful dish comes together quickly with simple preparation and fresh ingredients.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 15,
+  "total_time_min": 25,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Hawaiian",
+  "tags": [
+    "shrimp",
+    "poke",
+    "rice",
+    "quick",
+    "sesame",
+    "soy",
+    "fresh"
+  ],
+  "allergens": [
+    "gluten",
+    "shellfish",
+    "soy",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/poke-bowl-with-tiger-shrimp-guacamole-and-jasmine-rice.webp",
+    "thumb_url": "images/recipes/thumbs/poke-bowl-with-tiger-shrimp-guacamole-and-jasmine-rice.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large frying pan",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Box grater",
+    "Citrus juicer",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "jasmine rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lime",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "zested and squeezed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tiger shrimp",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "rinsed",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sesame oil, roasted",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrot",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "peeled and grated coarsely",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cucumber",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "quartered lengthwise and cut into 0.5cm pieces",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "scallion",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced diagonally into thin rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "guacamole",
+      "quantity": 200.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sesame seeds",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 1.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook rice",
+      "instruction": "In a medium pot, bring 800ml lightly salted water to a boil. Rinse the rice in a sieve under running water until the water runs clear. When the water is boiling, add the rice and cook covered over low heat for 10–12 minutes until the water is absorbed and the rice is cooked through. Remove from heat and let rest 5 minutes without heat.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare shrimp and dressing",
+      "instruction": "Zest the limes, then halve and squeeze them. Rinse the shrimp and mix in a small bowl with 1–2 tsp lime zest, 1–2 tsp vegetable oil, salt, and pepper. In a separate bowl, whisk together the lime juice, soy sauce, sesame oil, 1–2 tsp vegetable oil, 1/2–1 tsp sugar, salt, and pepper to make the dressing.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Cut vegetables",
+      "instruction": "Peel the carrot and grate it coarsely. Halve the cucumber lengthwise and cut into approximately 0.5cm pieces. Slice the scallions diagonally into thin rings.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare salad",
+      "instruction": "Toss the grated carrot, cucumber pieces, and sliced scallions with half of the dressing. Season with salt and pepper to taste.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 5,
+      "title": "Cook shrimp",
+      "instruction": "Heat 1–2 tbsp vegetable oil in a large pan over medium heat. Fry the shrimp for 3–4 minutes, turning occasionally, until cooked through and pink.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Distribute the cooked rice among serving bowls or deep plates. Arrange the dressed salad, cooked shrimp, and guacamole on top of the rice. Drizzle with the remaining dressing, garnish with sesame seeds, and serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 709,
+    "protein_g": 23.8,
+    "carbs_g": 93.3,
+    "fat_g": 27.4,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Rinse shrimp gently and avoid overcooking; they should turn pink and cook through in just 3–4 minutes.",
+    "Prepare vegetables while the rice cooks to minimize total time.",
+    "Wash all fresh vegetables thoroughly before preparation."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

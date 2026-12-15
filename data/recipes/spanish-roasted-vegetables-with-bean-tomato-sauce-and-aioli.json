@@ -1,0 +1,225 @@
+{
+  "id": "spanish-roasted-vegetables-with-bean-tomato-sauce-and-aioli",
+  "slug": "spanish-roasted-vegetables-with-bean-tomato-sauce-and-aioli",
+  "title": "Spanish Roasted Vegetables with Bean-Tomato Sauce and Aioli",
+  "original_title": "Spanisches Ofengemüse mit Bohnen-Tomaten-Sauce und Aioli",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_165749_005.pdf",
+  "source_type": "meal_kit_card",
+  "description": "This Spanish twist on Shakshuka combines roasted vegetables (potatoes, peppers, and onions) with a spiced bean-tomato sauce, all baked together on a single pan and topped with baked eggs and garlicky lime aioli. The vibrant one-pan meal brings Mediterranean flavors to the table with minimal cleanup.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 30,
+  "total_time_min": 45,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Spanish",
+  "tags": [
+    "Spanish",
+    "Mediterranean",
+    "vegetables",
+    "beans",
+    "eggs",
+    "one-pan",
+    "baked",
+    "vegetarian"
+  ],
+  "allergens": [
+    "eggs",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/spanish-roasted-vegetables-with-bean-tomato-sauce-and-aioli.webp",
+    "thumb_url": "images/recipes/thumbs/spanish-roasted-vegetables-with-bean-tomato-sauce-and-aioli.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet",
+    "Parchment paper",
+    "Box grater or Microplane",
+    "Citrus press",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "floury potatoes",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yellow bell pepper",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "quartered, deseeded, cut into 1cm cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved and diced into 1cm cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "Cajun seasoning mix",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "canned beans",
+      "quantity": 2.0,
+      "unit": "cans",
+      "preparation": "drained and rinsed",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh parsley",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "cloves",
+      "preparation": "minced finely",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lime",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mayonnaise",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "crushed tomatoes",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "egg",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 3.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Preheat oven and prepare vegetables",
+      "instruction": "Preheat oven to 200°C convection (or 220°C conventional top and bottom heat). Cut potatoes (with skin) into 1.5cm cubes. Quarter bell peppers, remove seeds, and cut into 1cm cubes. Peel and halve onions, then dice into 1cm cubes.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 2,
+      "title": "Roast vegetables",
+      "instruction": "Spread prepared vegetables on a parchment-lined baking sheet. Toss with 2-3 tablespoons olive oil, half the Cajun seasoning mix, salt and pepper to taste. Roast in preheated oven until vegetables are golden, 15-25 minutes.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare beans and herbs",
+      "instruction": "Drain canned beans in a sieve, rinse briefly under running water and let drain completely. Finely chop fresh parsley including the stems.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 4,
+      "title": "Make garlic-lime aioli",
+      "instruction": "Peel garlic cloves and mince very finely (or use a Microplane grater). Halve the lime and squeeze the juice. In a small bowl, whisk minced garlic with half the lime juice and mayonnaise. Add more lime juice to taste if desired.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Combine with bean-tomato sauce",
+      "instruction": "In a bowl, mix drained beans with crushed tomatoes, three-quarters of the chopped parsley, remaining Cajun seasoning mix, salt, and pepper to taste. Add this sauce to the roasted vegetables on the baking sheet and gently toss to combine. Return to oven and roast until beans are heated through, 5-8 minutes.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 6,
+      "title": "Bake eggs and serve",
+      "instruction": "Carefully crack each egg into a small cup first to check for shell pieces, then gently slide onto the vegetables. Bake until egg whites are set but yolks remain runny, 2-3 minutes. Eggs will continue cooking from residual heat. Garnish with remaining parsley and serve with garlic-lime aioli on the side.",
+      "timer_min": 3
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 649,
+    "protein_g": 26.1,
+    "carbs_g": 81.3,
+    "fat_g": 22.2,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Crack eggs into a small cup first to easily remove any eggshell pieces",
+    "Eggs continue cooking on the hot vegetables after removal from the oven—do not overbake",
+    "Add more lime juice to the aioli for extra brightness if desired"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

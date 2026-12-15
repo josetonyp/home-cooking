@@ -1,0 +1,222 @@
+{
+  "id": "cauliflower-steak-mexicana-with-sweet-potato-puree-and-pico-de-gallo",
+  "slug": "cauliflower-steak-mexicana-with-sweet-potato-puree-and-pico-de-gallo",
+  "title": "Cauliflower Steak Mexicana with Sweet Potato Puree and Pico de Gallo",
+  "original_title": "Blumenkohlsteak mexicana mit Süßkartoffelpüree und Pico de gallo",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_164041_008.pdf",
+  "source_type": "meal_kit_card",
+  "description": "This vibrant vegan dish features roasted cauliflower steaks with a spicy-sweet maple and smoked paprika marinade. It's served with a creamy sweet potato and cannellini bean puree, topped with fresh pico de gallo made with cilantro and lime.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 30,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Mexican",
+  "tags": [
+    "vegan",
+    "Mexican",
+    "cauliflower",
+    "sweet potato",
+    "quick",
+    "meatless"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/cauliflower-steak-mexicana-with-sweet-potato-puree-and-pico-de-gallo.webp",
+    "thumb_url": "images/recipes/thumbs/cauliflower-steak-mexicana-with-sweet-potato-puree-and-pico-de-gallo.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "2 baking sheets",
+    "Parchment paper",
+    "Medium pot",
+    "Potato masher",
+    "Vegetable peeler",
+    "Citrus juicer",
+    "Strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "cauliflower",
+      "quantity": 2.0,
+      "unit": "head",
+      "preparation": "sliced 1-2 cm thick",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sweet potatoes",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "peeled and cubed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 3.0,
+      "unit": "clove",
+      "preparation": "minced (2 cloves), 1 clove roasted whole",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "maple syrup",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "smoked paprika powder",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cannellini beans",
+      "quantity": 2.0,
+      "unit": "can",
+      "preparation": "drained",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red bell peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh cilantro",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "chopped with stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "limes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "juiced and wedged for serving",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegan margarine",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare and preheat",
+      "instruction": "Preheat oven to 220°C with convection (or 240°C with conventional heat). In a medium pot, bring enough salted water to boil for the sweet potatoes. Cut the cauliflower into 1-2 cm thick slices. Peel and mince 2 garlic cloves.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 2,
+      "title": "Roast cauliflower",
+      "instruction": "Mix 6 tbsp vegan margarine with the minced garlic, maple syrup, smoked paprika powder, 1/2 tsp salt, and 1 pinch black pepper. Coat the cauliflower slices on two parchment-lined baking sheets with this marinade. Roast for 25-30 minutes, turning halfway through and swapping sheets if needed. Add the remaining whole garlic clove (unpeeled) in the last 10 minutes.",
+      "timer_min": 28
+    },
+    {
+      "step_number": 3,
+      "title": "Cook sweet potatoes and beans",
+      "instruction": "Peel and cube the sweet potatoes. Add them to the boiling water and cook for about 10 minutes. Drain the canned cannellini beans and add them to the sweet potatoes. Cook together for 5 more minutes. Reserve a cup of cooking water, then drain well.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 4,
+      "title": "Make the puree",
+      "instruction": "Press the roasted garlic from its skin. Mash it together with the sweet potatoes and drained beans into a smooth puree, adding reserved cooking water as needed. Season with salt and black pepper to taste. For a smoother consistency, use an immersion blender.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare pico de gallo",
+      "instruction": "Halve the red peppers and remove the seeds, then finely dice. Peel and halve the red onion, then finely dice as well. Roughly chop the fresh cilantro (including stems). Squeeze the juice from 1 lime. Combine the diced peppers, onion, and 3/4 of the cilantro with the lime juice and 2 tbsp olive oil. Season with salt and black pepper.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Arrange the roasted cauliflower steaks on a plate with the sweet potato puree. Garnish with the pico de gallo and remaining fresh cilantro. Serve with lime wedges on the side.",
+      "timer_min": 5
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 483,
+    "protein_g": 16.4,
+    "carbs_g": 58.6,
+    "fat_g": 16.8,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Use an immersion blender for a smoother sweet potato puree.",
+    "Thoroughly wash all vegetables, especially leafy greens, before preparation.",
+    "Have all ingredients prepared (mise en place) before starting to cook for a smoother workflow."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,235 @@
+{
+  "id": "fruity-curry-chicken-with-broccoli-and-sesame-basmati-rice",
+  "slug": "fruity-curry-chicken-with-broccoli-and-sesame-basmati-rice",
+  "title": "Fruity Curry Chicken with Broccoli and Sesame Basmati Rice",
+  "original_title": "Frugtig karrykylling med broccoli og basmatiris med sesam",
+  "source_language": "da",
+  "source_file": "MarleySpoon_Frugtig_karrykylling.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A creamy curry chicken dish that appeals to even the most critical palate. This recipe combines tender chicken and fruity apple pieces in a rich curry sauce with crispy broccoli and a hint of ginger, all served over fragrant basmati rice topped with black sesame seeds.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Scandinavian",
+  "tags": [
+    "chicken",
+    "curry",
+    "rice",
+    "broccoli",
+    "apple",
+    "ginger",
+    "sesame",
+    "creamy"
+  ],
+  "allergens": [
+    "dairy",
+    "mustard",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/fruity-curry-chicken-with-broccoli-and-sesame-basmati-rice.webp",
+    "thumb_url": "images/recipes/thumbs/fruity-curry-chicken-with-broccoli-and-sesame-basmati-rice.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Medium pot",
+    "Immersion blender",
+    "Strainer or colander"
+  ],
+  "ingredients": [
+    {
+      "name": "onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "finely minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh ginger",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "finely minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "apple",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "peeled, cored, and diced small",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "broccoli",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "cut into 3 cm florets",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chicken breast fillet",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut into 2-3 cm cubes",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "basmati rice",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "madras curry powder",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable bouillon powder",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "creme fraiche",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "black sesame seeds",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables",
+      "instruction": "Peel and halve the onions, then slice them into thin strips. Mince the garlic clove finely. Peel the ginger and mince it finely as well. Peel the apple, cut it into quarters, remove the core, and dice the quarters into small pieces. Cut the broccoli into approximately 3 cm florets.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Brown the chicken",
+      "instruction": "Pat the chicken dry with paper towels, cut it into 2-3 cm cubes, and fry these in a medium pot with 2 tbsp vegetable oil over medium heat for 2-3 minutes. Season the meat with salt and pepper, remove it from the pot, and set it aside. Heat 600 ml of lightly salted water in a new medium pot for the rice.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 3,
+      "title": "Make the sauce",
+      "instruction": "In the same pot where you cooked the chicken, fry the onions, garlic, ginger, and apple pieces with 1 tbsp butter over medium heat for 2-3 minutes. Stir in the madras curry powder, then add 500-600 ml of water. Add the vegetable bouillon powder and let the sauce simmer gently for approximately 5 minutes.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Cook the rice",
+      "instruction": "Rinse the rice under running water using a strainer until the water runs clear. Add the rinsed rice to the pot of boiling salted water as soon as it boils. Cover the pot and cook on low heat for 10-12 minutes until the water is absorbed and the rice is cooked. Turn off the heat and let the rice rest, covered, for approximately 5 more minutes.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 5,
+      "title": "Cook the broccoli and finish sauce",
+      "instruction": "Heat an appropriate amount of lightly salted water in a third medium pot for the broccoli. Add the florets to the boiling water and cook for approximately 3 minutes until they still have a bit of bite. Drain the broccoli in a strainer or colander and let it drip dry. Meanwhile, stir the creme fraiche into the sauce and blend it with an immersion blender until it has a lovely creamy consistency.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 6,
+      "title": "Final assembly and seasoning",
+      "instruction": "Add the cooked chicken back into the sauce and warm it for 3-4 minutes until it is completely heated through. Taste the sauce and adjust the seasoning with salt and pepper as needed. Plate the curry chicken with rice and broccoli, and garnish with the black sesame seeds.",
+      "timer_min": 4
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 719,
+    "protein_g": 39.3,
+    "carbs_g": 75.8,
+    "fat_g": 27.0,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "This creamy curry dish appeals to even the most critical palates.",
+    "Make sure to wash vegetables thoroughly, especially leafy greens which may contain small stones.",
+    "The apple adds fruity sweetness that beautifully balances the spice of the curry.",
+    "Cooking the broccoli for only 3 minutes keeps it crispy rather than mushy.",
+    "If you prefer a thinner sauce, you can add more water while simmering."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

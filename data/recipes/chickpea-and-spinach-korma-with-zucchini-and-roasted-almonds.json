@@ -1,0 +1,204 @@
+{
+  "id": "chickpea-and-spinach-korma-with-zucchini-and-roasted-almonds",
+  "slug": "chickpea-and-spinach-korma-with-zucchini-and-roasted-almonds",
+  "title": "Chickpea and Spinach Korma with Zucchini and Roasted Almonds",
+  "original_title": "Kichererbsen-Spinat-Korma mit Zucchini und gerösteten Mandeln, dazu Reis",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_164209_002.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A creamy Indian korma made with chickpeas, spinach, and zucchini, enriched with aromatic spices and topped with roasted almond flakes. This protein-rich vegetarian curry is served with fragrant jasmine rice.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 30,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Indian",
+  "tags": [
+    "chickpea",
+    "spinach",
+    "rice",
+    "curry",
+    "korma",
+    "vegetarian",
+    "creamy",
+    "quick"
+  ],
+  "allergens": [
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/chickpea-and-spinach-korma-with-zucchini-and-roasted-almonds.webp",
+    "thumb_url": "images/recipes/thumbs/chickpea-and-spinach-korma-with-zucchini-and-roasted-almonds.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large pan",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "coconut milk",
+      "quantity": 500.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "jasmine rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "chickpeas",
+      "quantity": 2.0,
+      "unit": "cans",
+      "preparation": "drained and rinsed",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "zucchini",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved lengthwise and sliced into 1cm rounds",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "almond flakes",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tandoori spice mix",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "korma curry paste",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "use about half",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook the rice",
+      "instruction": "Bring 100ml coconut milk, 700ml water, and a pinch of salt to a boil in a medium pot with lid. Rinse the rice in a sieve until the water runs clear. Add the rice to boiling liquid, reduce heat to low, cover, and simmer for 10-12 minutes. Remove from heat and let rest covered for 5 minutes.",
+      "timer_min": 17
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare the vegetables",
+      "instruction": "Drain and rinse the chickpeas in a sieve. Halve the zucchini lengthwise and cut into 1cm thick slices. Peel the garlic and finely dice it.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Toast the almonds",
+      "instruction": "Add the almond flakes and tandoori spice mix to a large pan over medium heat. Toast for 2-3 minutes, stirring occasionally to prevent burning. Transfer to a plate and set aside.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 4,
+      "title": "Sauté the vegetables",
+      "instruction": "In the same pan, sauté the garlic with 1 tablespoon olive oil over medium heat for about 30 seconds. Add zucchini slices, season generously with salt and pepper, and sauté until lightly browned, 4-5 minutes. Stir in the chickpeas and cook for another 1-2 minutes.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare the curry sauce",
+      "instruction": "Add half of the korma curry paste (or more to taste) to the vegetables and stir over heat for 1-2 minutes. Pour in the remaining 400ml coconut milk, bring to a gentle boil, then reduce heat to low and simmer gently for 8-10 minutes, stirring occasionally. Season with salt and pepper to taste.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 6,
+      "title": "Finish with spinach and serve",
+      "instruction": "Gradually stir the baby spinach into the curry until wilted. Remove from heat and fold in about half of the toasted almond mixture. Divide rice among serving plates, top with curry, and garnish with remaining roasted almonds.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 935,
+    "protein_g": 21.4,
+    "carbs_g": 120.3,
+    "fat_g": 38.7,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Watch the almond flakes closely while toasting—they can burn quickly.",
+    "If the curry seems too thick, adjust the consistency with additional water or coconut milk.",
+    "Wash all vegetables thoroughly before use, especially the baby spinach."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,179 @@
+{
+  "id": "lemon-poha",
+  "slug": "lemon-poha",
+  "title": "Lemon Poha",
+  "original_title": "\\/elhOltv",
+  "source_language": "en",
+  "source_file": "ShambhaviMahamudraProgramme-Allrecipes.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A light, tangy Indian breakfast or side dish made with flattened rice (poha) that absorbs a refreshing lemon juice dressing, topped with peanuts, served with a traditional tempering. Serves 5 people.",
+  "servings": 4,
+  "prep_time_min": 25,
+  "cook_time_min": 5,
+  "total_time_min": 30,
+  "difficulty": "easy",
+  "category": "breakfast",
+  "cuisine": "Indian",
+  "tags": [
+    "breakfast",
+    "Indian",
+    "rice",
+    "quick",
+    "vegetarian",
+    "gluten-free"
+  ],
+  "allergens": [
+    "peanuts"
+  ],
+  "image": {
+    "url": "images/recipes/lemon-poha.webp",
+    "thumb_url": "images/recipes/thumbs/lemon-poha.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "colander",
+    "mixing bowl",
+    "pan"
+  ],
+  "ingredients": [
+    {
+      "name": "poha (flattened rice)",
+      "quantity": 52.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh coriander",
+      "quantity": null,
+      "unit": "handful",
+      "preparation": "chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon juice",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salted peanuts",
+      "quantity": null,
+      "unit": "handful",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sunflower oil",
+      "quantity": 0.8,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "mustard seeds",
+      "quantity": 0.4,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "urad dhal (black gram)",
+      "quantity": 0.8,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "curry leaves",
+      "quantity": 0.5,
+      "unit": "handful",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "turmeric powder",
+      "quantity": 0.2,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare poha",
+      "instruction": "Wash the poha 3 times with cold water and drain thoroughly. Allow it to swell for 20 minutes.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 2,
+      "title": "Make seasoning tempering",
+      "instruction": "Pour the sunflower oil in a pan over medium heat. Add the mustard seeds and let them pop. Lower the heat and add the urad dhal, stirring on medium heat until golden. Add the turmeric powder, then the curry leaves and stir for 1 minute.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Soften poha",
+      "instruction": "Sprinkle water and lemon juice over the poha until it becomes soft.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Combine ingredients",
+      "instruction": "Add the seasoning, salt, and pepper to the poha.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Garnish and serve",
+      "instruction": "Decorate with chopped coriander. Add the salted peanuts just before serving, otherwise they will become soggy.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Add peanuts only just before serving to keep them crispy",
+    "The poha must be washed and drained well to avoid sogginess",
+    "This dish comes together very quickly once the poha is prepped"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

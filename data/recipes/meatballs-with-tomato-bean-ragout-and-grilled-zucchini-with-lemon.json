@@ -1,0 +1,222 @@
+{
+  "id": "meatballs-with-tomato-bean-ragout-and-grilled-zucchini-with-lemon",
+  "slug": "meatballs-with-tomato-bean-ragout-and-grilled-zucchini-with-lemon",
+  "title": "Meatballs with Tomato-Bean Ragout and Grilled Zucchini with Lemon",
+  "original_title": "Albondigas mit Tomaten-Bohnen-Ragout und gegrillter Zucchini mit Zitrone",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_170005_002.pdf",
+  "source_type": "meal_kit_card",
+  "description": "Spanish-inspired Albondigas (meatballs) cooked in an aromatic tomato sauce with white beans and finished in the oven. Served with grilled zucchini slices brightened with fresh lemon juice. A healthy, low-carb main course ready in under 40 minutes.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 30,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Spanish",
+  "tags": [
+    "beef",
+    "meatballs",
+    "low-carb",
+    "quick",
+    "tomato",
+    "zucchini",
+    "beans"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/meatballs-with-tomato-bean-ragout-and-grilled-zucchini-with-lemon.webp",
+    "thumb_url": "images/recipes/thumbs/meatballs-with-tomato-bean-ragout-and-grilled-zucchini-with-lemon.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven and baking dish",
+    "Large skillet",
+    "Grill pan",
+    "Colander or sieve",
+    "Measuring cup",
+    "Knife and cutting board"
+  ],
+  "ingredients": [
+    {
+      "name": "cannellini beans",
+      "quantity": 800.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 3.0,
+      "unit": "clove",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "passata",
+      "quantity": 500.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "beef stock powder",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "smoked paprika powder",
+      "quantity": 2,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ground beef",
+      "quantity": 600.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "zucchini",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "untreated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "water",
+      "quantity": 200.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables and preheat oven",
+      "instruction": "Preheat oven to 200°C (fan mode/convection) or 220°C (conventional heat). Drain canned beans in a colander. Roughly dice tomatoes, removing the core. Peel and finely dice the red onions. Peel garlic cloves and mince finely or press through a garlic press.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Make the tomato sauce",
+      "instruction": "Heat 1 tablespoon olive oil in a large skillet over medium heat. Sauté the diced onions and minced garlic for approximately 1 minute. Stir in the diced tomatoes, passata, 200 ml water, beef stock powder, and half of the smoked paprika powder. Bring to a simmer and cook for approximately 5 minutes.",
+      "timer_min": 6
+    },
+    {
+      "step_number": 3,
+      "title": "Form the meatballs",
+      "instruction": "In a bowl, combine the ground beef with the remaining smoked paprika powder and 1-2 generous pinches of salt. Using damp hands, form 20-24 walnut-sized balls.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Bake the meatballs",
+      "instruction": "Transfer the tomato sauce and drained beans to a baking dish and stir well. Carefully place the formed meatballs into the sauce so that they are at least half-covered. Place the baking dish in the preheated oven and bake for 12-15 minutes until the meat is cooked through.",
+      "timer_min": 13
+    },
+    {
+      "step_number": 5,
+      "title": "Grill the zucchini and lemon",
+      "instruction": "Cut the zucchini in half crosswise, then slice each half lengthwise into the thinnest slices possible. Cut the lemon in half. Heat a grill pan until very hot. Grill the zucchini slices on each side for 3-4 minutes until clear grill marks appear (you may need to work in 2 batches). Place the lemon halves cut-side down in the pan and grill for approximately 2 minutes.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 6,
+      "title": "Season and serve",
+      "instruction": "Season the grilled zucchini slices with lemon juice (squeezed from the grilled lemon halves) to taste, plus salt and pepper to taste. Arrange the meatballs with the tomato-bean ragout and grilled zucchini slices on serving plates and serve immediately.",
+      "timer_min": 2
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 563,
+    "protein_g": 42.8,
+    "carbs_g": 36.4,
+    "fat_g": 28.0,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Use the grilled lemon halves to squeeze fresh juice over the finished zucchini",
+    "For extra tender meatballs, ensure they are at least half-submerged in the sauce while baking",
+    "Pat zucchini slices dry before grilling for better browning and grill marks",
+    "If meatball mixture is too wet to handle, refrigerate for 15 minutes before forming"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

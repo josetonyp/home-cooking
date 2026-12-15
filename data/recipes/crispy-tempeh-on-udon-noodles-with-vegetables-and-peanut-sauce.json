@@ -1,0 +1,53 @@
+{
+  "id": "crispy-tempeh-on-udon-noodles-with-vegetables-and-peanut-sauce",
+  "slug": "crispy-tempeh-on-udon-noodles-with-vegetables-and-peanut-sauce",
+  "title": "Crispy Tempeh on Udon Noodles with Vegetables and Peanut Sauce",
+  "original_title": "Knusper-Tempeh auf Udon-Nudeln mit Gemüse und Erdnusssauce",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_164209.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A vibrant vegan bowl featuring crispy tempeh served on udon noodles with fresh vegetables and a rich peanut butter and ginger sauce. Topped with scallions and roasted peanuts.",
+  "servings": 4,
+  "prep_time_min": null,
+  "cook_time_min": null,
+  "total_time_min": 25,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Asian",
+  "tags": [
+    "vegan",
+    "quick",
+    "noodles",
+    "peanut"
+  ],
+  "allergens": [
+    "gluten",
+    "soy",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/crispy-tempeh-on-udon-noodles-with-vegetables-and-peanut-sauce.webp",
+    "thumb_url": "images/recipes/thumbs/crispy-tempeh-on-udon-noodles-with-vegetables-and-peanut-sauce.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot",
+    "Large pan with lid",
+    "Grater",
+    "Citrus press",
+    "Sieve"
+  ],
+  "ingredients": [],
+  "steps": [],
+  "nutrition_per_serving": {
+    "kcal": 470,
+    "protein_g": 17.4,
+    "carbs_g": 77.8,
+    "fat_g": 10.0,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [],
+  "needs_review": true,
+  "review_notes": "Title and description reference tempeh, peanut sauce, udon noodles, ginger, and roasted peanuts, but recipe ingredients and instructions contain soba noodles, mushrooms, sesame oil, and no tempeh, peanuts, peanut butter, or ginger. Clear cross-scan mismatch between title/description and actual recipe content."
+}

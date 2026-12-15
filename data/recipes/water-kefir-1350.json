@@ -1,0 +1,136 @@
+{
+  "id": "water-kefir-1350",
+  "slug": "water-kefir-1350",
+  "title": "Water Kefir",
+  "original_title": "Kefir ReZept",
+  "source_language": "de",
+  "source_file": "Recipe_Kefir.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Water kefir is a fermented beverage made by culturing water kefir grains in sugar water with dried fruit. The fermentation process creates a naturally carbonated, slightly sour drink with minimal alcohol content and probiotic benefits. Customize the flavor with second fermentation using herbs, juices, or additional fruit.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 1440,
+  "total_time_min": 4320,
+  "difficulty": "easy",
+  "category": "ferments",
+  "cuisine": "European",
+  "tags": [
+    "fermented",
+    "kefir",
+    "probiotic",
+    "beverage",
+    "vegan"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/water-kefir-1350.webp",
+    "thumb_url": "images/recipes/thumbs/water-kefir-1350.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "1-liter fermentation vessel",
+    "plastic sieve",
+    "funnel",
+    "sealed bottles for second fermentation"
+  ],
+  "ingredients": [
+    {
+      "name": "water",
+      "quantity": 1000.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 80.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water kefir grains",
+      "quantity": 30.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "dried fruit",
+      "quantity": 30.0,
+      "unit": "g",
+      "preparation": "raisins, goji berries, or dates",
+      "aisle": "pantry",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced or squeezed for juice",
+      "aisle": "produce",
+      "optional": true,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare sugar solution",
+      "instruction": "Add 1 liter of water to your fermentation vessel and stir in 80g of sugar until completely dissolved.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Add fruit and flavoring",
+      "instruction": "Add approximately 30g of dried fruit to the sugar solution. Optionally, add 2 lemon slices or juice from half a fresh lemon for additional flavor.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Add culture and seal vessel",
+      "instruction": "Add 30g (about 2-3 tablespoons) of water kefir culture to the mixture and seal the vessel airtight, but ensure carbon dioxide produced during fermentation can escape.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Ferment at room temperature",
+      "instruction": "Place the sealed vessel at room temperature and allow to ferment for 1 to 3 days. Taste after 1-2 days to determine your preferred level of sourness - longer fermentation produces a more sour drink.",
+      "timer_min": 1440
+    },
+    {
+      "step_number": 5,
+      "title": "Strain and bottle",
+      "instruction": "Pour the fermented kefir through a plastic sieve into a second bottle, removing dried fruit pieces, lemon slices, and kefir grains. Rinse the kefir crystals under cold water and immediately prepare them for the next batch if desired.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Optional second fermentation",
+      "instruction": "For more carbonation and flavor development, pour the strained kefir into sealed bottles with optional herbs, fruit, or tea. Seal tightly and ferment 1-3 days at room temperature. Release pressure from bottles daily to prevent explosion. Refrigerate once sufficiently carbonated.",
+      "timer_min": 1440
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Taste your kefir after each fermentation to find your preferred balance of sweetness and sourness",
+    "Fermentation speed depends on temperature - warmer temperatures speed up the process",
+    "More kefir culture in the batch will ferment faster; crystals grow with each batch",
+    "Use only high-quality organic dried fruits without sulfites, preservatives, or added oil",
+    "During second fermentation, fill bottles only 3/4 full and open over a sink daily to safely release gas",
+    "If traveling, slow fermentation by keeping the vessel chilled for 3-4 weeks in the refrigerator",
+    "The finished beverage contains 0.1-2.5% alcohol depending on fermentation duration and sugar content",
+    "Sugar types that work: white sugar, cane sugar, unrefined sugar, honey, agave, coconut sugar, or maple syrup",
+    "Never use sugar substitutes like erythritol or xylitol - they lack nutrients needed for fermentation",
+    "Reuse kefir grains indefinitely by rinsing and starting fresh batches immediately after each fermentation"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

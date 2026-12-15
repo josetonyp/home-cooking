@@ -1,0 +1,46 @@
+{
+  "id": "saffron-shrimp-risotto-with-zucchini-and-lemon",
+  "slug": "saffron-shrimp-risotto-with-zucchini-and-lemon",
+  "title": "Saffron Shrimp Risotto with Zucchini and Lemon",
+  "original_title": "Safran-Garnelen-Risotto mit Zucchini und Zitrone",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_170005.pdf",
+  "source_type": "meal_kit_card",
+  "description": "After a long day, want something truly special? We have a wonderful risotto with juicy shrimp and zucchini for you today. Thanks to saffron, the risotto not only has a beautiful color but also a fine, subtle flavor note. Buon appetito!",
+  "servings": 4,
+  "prep_time_min": null,
+  "cook_time_min": null,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Italian",
+  "tags": [
+    "salmon",
+    "quick",
+    "seafood"
+  ],
+  "allergens": [
+    "fish",
+    "dairy",
+    "celery"
+  ],
+  "image": {
+    "url": "images/recipes/saffron-shrimp-risotto-with-zucchini-and-lemon.webp",
+    "thumb_url": "images/recipes/thumbs/saffron-shrimp-risotto-with-zucchini-and-lemon.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [],
+  "ingredients": [],
+  "steps": [],
+  "nutrition_per_serving": {
+    "kcal": 546,
+    "protein_g": 31.9,
+    "carbs_g": 27.7,
+    "fat_g": 31.4,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [],
+  "needs_review": true,
+  "review_notes": "Title indicates saffron, shrimp, zucchini, and lemon risotto, but actual recipe specifies fresh salmon (not shrimp), celery root, parsnips, and tomato sauce (not saffron). No rice mentioned, so not a risotto. Title does not match the ingredient list or cooking instructions."
+}

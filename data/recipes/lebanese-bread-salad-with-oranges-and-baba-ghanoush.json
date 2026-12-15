@@ -1,0 +1,244 @@
+{
+  "id": "lebanese-bread-salad-with-oranges-and-baba-ghanoush",
+  "slug": "lebanese-bread-salad-with-oranges-and-baba-ghanoush",
+  "title": "Lebanese Bread Salad with Oranges and Baba Ghanoush",
+  "original_title": "Libanesischer Brotsalat mit Orangen und Baba Ghanoush",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_164041_004.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A fruity and aromatic salad combining juicy orange, crunchy carrots, onions, and tomatoes with green olives, roasted chickpeas, crispy bread, and a creamy eggplant-tahini dip with lemon.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 22,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "salad",
+  "cuisine": "Lebanese",
+  "tags": [
+    "salad",
+    "bread",
+    "chickpeas",
+    "eggplant",
+    "tahini",
+    "orange",
+    "vegetarian"
+  ],
+  "allergens": [
+    "gluten",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/lebanese-bread-salad-with-oranges-and-baba-ghanoush.webp",
+    "thumb_url": "images/recipes/thumbs/lebanese-bread-salad-with-oranges-and-baba-ghanoush.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven with grill function",
+    "2 baking sheets",
+    "Parchment paper",
+    "Garlic press",
+    "Vegetable peeler",
+    "Grater",
+    "Lemon juicer",
+    "Sieve or strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "eggplant",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut into 2-2.5cm cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tortillas",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "cut into 1.5cm squares",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chickpeas",
+      "quantity": 1.0,
+      "unit": "can",
+      "preparation": "drained",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "harissa spice mix",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrot",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "orange",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "zested and cut into 0.5cm cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "deseeded and sliced into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "green olives",
+      "quantity": 2.0,
+      "unit": "package",
+      "preparation": "drained",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomato",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "halved, cored and quartered",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "pressed or minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "halved and juice squeezed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tahini",
+      "quantity": 2,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 5.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare eggplant",
+      "instruction": "Preheat oven with grill function to 250°C. Quarter or sixthly eggplants lengthwise depending on size, then cut each piece crosswise into 2-2.5cm cubes.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 2,
+      "title": "Grill eggplant",
+      "instruction": "Mix eggplant cubes on parchment-lined baking sheet with 2 tablespoons olive oil and 1-2 good pinches of salt, distribute evenly, and grill in oven until soft and evenly brown.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 3,
+      "title": "Toast chickpeas and tortillas",
+      "instruction": "Cut tortillas into approximately 1.5cm strips, then into 1.5cm squares. Drain chickpeas in sieve and mix with tortilla pieces, harissa spice mix, 2-3 tablespoons olive oil, 1 good pinch of salt and pepper. Place on second parchment-lined baking sheet and toast in oven.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare vegetables",
+      "instruction": "Peel carrots and grate coarsely. Peel red onion, halve and dice finely. Zest orange, remove white pith and cut flesh into approximately 0.5cm cubes. Deseed red peppers and cut into fine strips. Drain green olives on paper towels. Halve tomatoes, remove core and quarter the halves.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 5,
+      "title": "Assemble salad",
+      "instruction": "Mix carrots, red onion, orange pieces, red peppers to taste, green olives and tomatoes. Fold in chickpeas and tortilla pieces. Refine salad with orange zest to taste.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 6,
+      "title": "Prepare tahini dip and serve",
+      "instruction": "Peel garlic and press through garlic press or dice finely. Halve lemon and squeeze juice. Stir eggplant, tahini, 1/2 of lemon juice and garlic to a cream with a fork. Season with salt, pepper and remaining lemon juice. Serve salad garnished with eggplant cream.",
+      "timer_min": 5
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 707,
+    "protein_g": 17.8,
+    "carbs_g": 88.0,
+    "fat_g": 31.1,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wash vegetables thoroughly before preparation, especially leafy greens and salads.",
+    "Drain olives on paper towels to remove excess brine.",
+    "Components can be prepared in advance and assembled just before serving for best texture."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

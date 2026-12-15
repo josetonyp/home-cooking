@@ -1,0 +1,281 @@
+{
+  "id": "sweet-potato-and-parsnip-rosti-with-cheese",
+  "slug": "sweet-potato-and-parsnip-rosti-with-cheese",
+  "title": "Sweet Potato and Parsnip Rösti with Cheese",
+  "original_title": "Süßkartoffel-Pastinaken-Rösti mit Käse",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_165749_001.pdf",
+  "source_type": "meal_kit_card",
+  "description": "Golden pan-fried sweet potato and parsnip rösti with melted cheese, finished in the oven until crispy. Served with creamy sautéed mushrooms and spinach, fresh spinach salad with toasted pine nuts, and a quick apricot chutney with a hint of chili.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 20,
+  "total_time_min": 30,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "vegetarian",
+    "cheese",
+    "baked",
+    "roasted vegetables",
+    "quick"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "dairy",
+    "nuts",
+    "sulfites"
+  ],
+  "image": {
+    "url": "images/recipes/sweet-potato-and-parsnip-rosti-with-cheese.webp",
+    "thumb_url": "images/recipes/thumbs/sweet-potato-and-parsnip-rosti-with-cheese.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet with parchment paper",
+    "Large pan",
+    "Small pot",
+    "Vegetable peeler",
+    "Grater",
+    "Kitchen towel"
+  ],
+  "ingredients": [
+    {
+      "name": "sweet potato",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "peeled and grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "parsnips",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mushrooms",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "quartered",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hard cheese",
+      "quantity": 2.0,
+      "unit": "pieces",
+      "preparation": "finely grated",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "crème fraîche",
+      "quantity": 1.0,
+      "unit": "container",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "egg",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 5.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": null,
+      "unit": "as needed",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pine nuts",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "toasted",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "dried apricots",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "finely chopped",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chili flakes",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "bratkartoffel spice mix",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Preheat oven to 190°C convection (210°C conventional). Peel sweet potato and parsnips, grate them coarsely, and squeeze dry in a kitchen towel. Clean mushrooms if needed and quarter them. Peel and finely dice onions and garlic. Sort spinach if needed. Grate cheese finely.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 2,
+      "title": "Form and pan-fry rösti",
+      "instruction": "Toast pine nuts in large pan without oil for about 2 minutes. Mix grated sweet potato and parsnips with cheese, egg, flour, 2/3 of the spice mix, salt and pepper. Divide into 8 equal portions and pan-fry each portion for 3-4 minutes per side in 1 tbsp olive oil over medium heat until crispy.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Bake rösti",
+      "instruction": "Transfer pan-fried rösti to a parchment-lined baking sheet and bake for 12-15 minutes, flipping halfway through.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare apricot chutney",
+      "instruction": "Finely chop dried apricots. Toast them with half of the diced onions, garlic, and chili flakes in a small pot with 1 tsp olive oil over medium heat for 2-3 minutes until translucent. Sprinkle with 1 tsp sugar, deglaze with 1-2 tsp vinegar and 100 ml water, and gently simmer for 10 minutes, stirring often.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 5,
+      "title": "Make creamy mushroom sauce",
+      "instruction": "In the same large pan, sear mushrooms and remaining diced onions with 1-2 tsp olive oil over high heat for 3 minutes. Reduce heat, stir in 2 tsp flour, deglaze with 200-250 ml water. Add half of the spinach and crème fraîche, stir until spinach wilts. Season with salt and pepper and simmer gently until serving.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 6,
+      "title": "Make salad and assemble",
+      "instruction": "Make dressing by mixing 1 tbsp olive oil, 1 tbsp vinegar, and 1 tbsp water with salt, pepper, and sugar to taste. Toss with remaining spinach. Plate rösti with creamy mushroom sauce and salad, garnish with toasted pine nuts, and serve with apricot chutney.",
+      "timer_min": 5
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 571,
+    "protein_g": 14.4,
+    "carbs_g": 58.0,
+    "fat_g": 32.7,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Squeeze the grated sweet potato and parsnips dry to ensure the rösti is crispy, not soggy",
+    "Toast the pine nuts first to bring out their flavor and make them a garnish, not an afterthought",
+    "This recipe coordinates multiple components that finish around the same time — read through all steps before starting",
+    "The apricot chutney can be made ahead and reheated gently if desired"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

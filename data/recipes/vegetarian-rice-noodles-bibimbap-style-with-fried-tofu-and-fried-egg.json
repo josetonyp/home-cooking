@@ -1,0 +1,36 @@
+{
+  "id": "vegetarian-rice-noodles-bibimbap-style-with-fried-tofu-and-fried-egg",
+  "slug": "vegetarian-rice-noodles-bibimbap-style-with-fried-tofu-and-fried-egg",
+  "title": "Vegetarian Rice Noodles Bibimbap-Style with Fried Tofu and Fried Egg",
+  "original_title": "Vegetarische Reisnudeln Bibimbap-Style mit gebratenem Tofu und Spiegelei",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_165749.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A colorful bowl that delivers satisfaction. Fried bell peppers and bok choy, crispy tofu, and fried egg are served on a bed of rice noodles, seasoned with Korean chili paste, roasted sesame oil, and black sesame for authentic Asian flavor.",
+  "servings": 4,
+  "prep_time_min": null,
+  "cook_time_min": null,
+  "total_time_min": 25,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Korean",
+  "tags": [
+    "asian",
+    "vegetarian",
+    "rice",
+    "quick"
+  ],
+  "allergens": [],
+  "image": {
+    "url": "images/recipes/vegetarian-rice-noodles-bibimbap-style-with-fried-tofu-and-fried-egg.webp",
+    "thumb_url": "images/recipes/thumbs/vegetarian-rice-noodles-bibimbap-style-with-fried-tofu-and-fried-egg.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [],
+  "ingredients": [],
+  "steps": [],
+  "nutrition_per_serving": null,
+  "tips": [],
+  "needs_review": true,
+  "review_notes": "Cross-scan mismatch detected. Page 1 title describes bibimbap-style dish with rice noodles, tofu, and fried egg; Page 2 contains a mushroom stroganoff recipe with basmati rice (no tofu, noodles, or eggs mentioned in ingredients or steps). Title and description do not match the actual recipe content. Requires manual verification to determine which recipe is intended."
+}

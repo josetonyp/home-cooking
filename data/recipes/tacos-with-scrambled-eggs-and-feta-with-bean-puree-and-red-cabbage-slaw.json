@@ -1,0 +1,241 @@
+{
+  "id": "tacos-with-scrambled-eggs-and-feta-with-bean-puree-and-red-cabbage-slaw",
+  "slug": "tacos-with-scrambled-eggs-and-feta-with-bean-puree-and-red-cabbage-slaw",
+  "title": "Tacos with Scrambled Eggs and Feta with Bean Puree and Red Cabbage Slaw",
+  "original_title": "Tacos mit \"Huevos Tirados\" und Feta mit Bohnenpüree und Rotkohlsalat",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_094543_008.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A vibrant Mexican-inspired taco featuring creamy bean puree, scrambled eggs with lime zest and tomato, topped with tangy lime-dressed red cabbage slaw, and crumbled feta cheese on warm corn tortillas. The combination of creamy beans, fluffy eggs, fresh lime, and crisp cabbage creates a balanced and flavorful meal.",
+  "servings": 4,
+  "prep_time_min": 25,
+  "cook_time_min": 20,
+  "total_time_min": 45,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Mexican",
+  "tags": [
+    "tacos",
+    "eggs",
+    "beans",
+    "feta",
+    "red cabbage",
+    "quick",
+    "vegetarian",
+    "lime"
+  ],
+  "allergens": [
+    "gluten",
+    "eggs",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/tacos-with-scrambled-eggs-and-feta-with-bean-puree-and-red-cabbage-slaw.webp",
+    "thumb_url": "images/recipes/thumbs/tacos-with-scrambled-eggs-and-feta-with-bean-puree-and-red-cabbage-slaw.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "2 large pans",
+    "Microplane or zester",
+    "Citrus press"
+  ],
+  "ingredients": [
+    {
+      "name": "beans, canned",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "with liquid",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mexican spice mix",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "jalapeño chili",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lime",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red cabbage",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cilantro",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "fresh",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggs",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "corn tortillas, mini",
+      "quantity": 16.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "feta cheese",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 45.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 30.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "milk",
+      "quantity": 45.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Simmer the bean puree",
+      "instruction": "Bring the canned beans with their liquid and Mexican spice mix to a boil in a medium pot over medium heat. Reduce to low heat and simmer for 8-10 minutes until approximately half the liquid has evaporated, stirring occasionally. Roughly mash the beans in the pot and season with salt and pepper.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 2,
+      "title": "Cook the vegetables",
+      "instruction": "Peel and halve the onion, then coarsely dice it. Halve the jalapeño lengthwise and cut into fine dice; remove seeds for less heat if desired. Fry the onion and jalapeño in a large pan with 2 tbsp olive oil over medium heat for 5-7 minutes until softened. Cut the tomatoes into large chunks.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare the red cabbage slaw",
+      "instruction": "Zest the limes, then halve and juice them. Cut the red cabbage into fine strips and toss with the lime juice, half the lime zest, 1 tbsp olive oil, 2 tbsp vinegar, and 1 tsp salt. Roughly chop the cilantro and mix half of it into the slaw. Season to taste with salt and pepper.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Cook the eggs",
+      "instruction": "Add the tomato chunks to the pan with the onions and fry for 3-4 minutes. Whisk together the eggs, 3 tbsp milk, and remaining lime zest, then pour into the pan, combine with the tomatoes, and cook for approximately 3 minutes. Season with salt and pepper.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 5,
+      "title": "Warm the tortillas",
+      "instruction": "Warm the tortillas one at a time in a second large pan over medium heat, about 15 seconds per side. Alternatively, stack 4 tortillas and microwave at 800W for 25-30 seconds.",
+      "timer_min": 1
+    },
+    {
+      "step_number": 6,
+      "title": "Assemble and serve",
+      "instruction": "Divide the bean puree among the tortillas, then top with the egg and tomato mixture, followed by the red cabbage slaw. Crumble the feta cheese over the tacos with your fingers. Garnish with the remaining cilantro and serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 783,
+    "protein_g": 32.7,
+    "carbs_g": 93.5,
+    "fat_g": 28.9,
+    "fiber_g": 12.3,
+    "salt_g": 2.5
+  },
+  "tips": [
+    "Remove the jalapeño seeds if you prefer a milder heat level",
+    "You can microwave the tortillas instead of warming them in a pan for faster preparation"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

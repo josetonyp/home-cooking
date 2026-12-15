@@ -1,0 +1,202 @@
+{
+  "id": "mushroom-risotto-with-spinach-walnut-pesto-and-cherry-tomatoes",
+  "slug": "mushroom-risotto-with-spinach-walnut-pesto-and-cherry-tomatoes",
+  "title": "Mushroom Risotto with Spinach-Walnut Pesto and Cherry Tomatoes",
+  "original_title": "Pilzrisotto mit Spinatpesto und frischen Kirschtomaten",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_165749_007.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A vegan mushroom risotto that combines creamy risotto rice with sautéed brown mushrooms, fresh cherry tomatoes, and a silky spinach-walnut pesto, served with a fresh spinach salad. This comforting Italian dish requires gentle attention during cooking but rewards you with a restaurant-quality meal.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 30,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Italian",
+  "tags": [
+    "risotto",
+    "vegan",
+    "vegetarian",
+    "mushrooms",
+    "spinach",
+    "pesto",
+    "cherry tomatoes",
+    "comfort food",
+    "Italian",
+    "quick"
+  ],
+  "allergens": [
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/mushroom-risotto-with-spinach-walnut-pesto-and-cherry-tomatoes.webp",
+    "thumb_url": "images/recipes/thumbs/mushroom-risotto-with-spinach-walnut-pesto-and-cherry-tomatoes.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot",
+    "Large pan",
+    "Immersion blender with tall container",
+    "Measuring cup"
+  ],
+  "ingredients": [
+    {
+      "name": "brown mushrooms",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "quartered",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cherry tomatoes",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "halved",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic clove",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth seasoning",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "risotto rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 150.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "basil oil",
+      "quantity": 15.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "walnut kernels",
+      "quantity": 100.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables and broth",
+      "instruction": "Clean mushrooms with a paper towel or brush and quarter them. Halve cherry tomatoes. Peel and dice onion and garlic finely. Dissolve vegetable broth seasoning in 1.5L hot water.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cook risotto",
+      "instruction": "Sauté rice and onion in a large pot with 1 tbsp olive oil for about 1 minute until translucent. Gradually add broth while stirring constantly so the rice absorbs it evenly and doesn't burn. Continue for 18-20 minutes until the broth is used up and rice is creamy but still al dente. Season with salt to taste.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare spinach-walnut pesto",
+      "instruction": "Set aside a handful of spinach. Blend remaining spinach with walnut kernels, 1 tbsp basil oil, and 2-3 tbsp olive oil in a tall container with an immersion blender until smooth. Season with remaining basil oil, salt, and pepper.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Sauté mushrooms",
+      "instruction": "In a large pan over medium heat, sauté mushrooms without oil for 5-8 minutes until they shrink and release liquid. Add garlic in the last 1-2 minutes. Season with salt and pepper.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 5,
+      "title": "Finish risotto",
+      "instruction": "Fold pesto into the cooked risotto, then gently fold in sautéed mushrooms and cherry tomatoes.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Prepare salad",
+      "instruction": "Toss reserved spinach with 1-2 tbsp olive oil, salt, and pepper. Serve alongside the risotto.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 707,
+    "protein_g": 15.1,
+    "carbs_g": 86.9,
+    "fat_g": 32.4,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [],
+  "needs_review": false,
+  "review_notes": ""
+}

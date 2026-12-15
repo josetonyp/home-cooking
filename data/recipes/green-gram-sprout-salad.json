@@ -1,0 +1,112 @@
+{
+  "id": "green-gram-sprout-salad",
+  "slug": "green-gram-sprout-salad",
+  "title": "Green Gram Sprout Salad",
+  "original_title": "&re,e,v' (fravik SaW",
+  "source_language": "en",
+  "source_file": "ShambhaviMahamudraProgramme-Allrecipes.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A nutritious Indian salad featuring sprouted green grams (mung beans) combined with fresh grated coconut, raisins, and fried cashews. Requires 72 hours advance preparation for sprouting. Serves 5 people.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 10,
+  "total_time_min": 2880,
+  "difficulty": "medium",
+  "category": "salad",
+  "cuisine": "Indian",
+  "tags": [
+    "salad",
+    "vegetarian",
+    "sprouts",
+    "Indian",
+    "gluten-free"
+  ],
+  "allergens": [
+    "tree nuts"
+  ],
+  "image": {
+    "url": "images/recipes/green-gram-sprout-salad.webp",
+    "thumb_url": "images/recipes/thumbs/green-gram-sprout-salad.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "sprouting pot",
+    "pan",
+    "mixing bowl"
+  ],
+  "ingredients": [
+    {
+      "name": "green grams (mung beans)",
+      "quantity": 56.0,
+      "unit": "g",
+      "preparation": "for sprouting",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh coconut",
+      "quantity": 2.4,
+      "unit": "tbsp",
+      "preparation": "grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "raisins",
+      "quantity": 20.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cashews",
+      "quantity": 40.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sunflower oil",
+      "quantity": 0.8,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare sprouts",
+      "instruction": "72 hours in advance (or 48 hours in warm weather), soak the green gram in a large quantity of warm water for 12 hours or overnight. Drain well and keep in a closed cooking pot, somewhere warm, for 24 to 36 hours, sprinkling water over the sprouts every 12 hours. When the sprouted part is 1/2 inch long, the sprouts are ready to use. Rinse and drain before use.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Fry cashews and raisins",
+      "instruction": "Shallow-fry the cashews and raisins in a pan with a little oil until golden.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Combine ingredients",
+      "instruction": "Mix the sprouted green grams with the grated coconut, raisins, and fried cashews.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Sprouting requires 72 hours in cool weather or 48 hours in warm weather",
+    "Keep sprouts moist but not waterlogged during the germination period",
+    "Add the fried cashews and raisins just before serving to maintain crispness"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,144 @@
+{
+  "id": "rocket-and-walnut-salad",
+  "slug": "rocket-and-walnut-salad",
+  "title": "Rocket and Walnut Salad",
+  "original_title": "4„59,12sjapsr",
+  "source_language": "en",
+  "source_file": "ShambhaviMahamudraProgramme-Allrecipes.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A simple, fresh green salad combining mild rocket and thinly sliced mushrooms with crunchy walnuts, dressed with lemon juice or vinegar and olive oil. Serves 5 people.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 0,
+  "total_time_min": 10,
+  "difficulty": "easy",
+  "category": "salad",
+  "cuisine": "European",
+  "tags": [
+    "salad",
+    "vegetarian",
+    "quick",
+    "raw",
+    "gluten-free"
+  ],
+  "allergens": [
+    "tree nuts"
+  ],
+  "image": {
+    "url": "images/recipes/rocket-and-walnut-salad.webp",
+    "thumb_url": "images/recipes/thumbs/rocket-and-walnut-salad.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "cutting board",
+    "knife",
+    "salad bowl"
+  ],
+  "ingredients": [
+    {
+      "name": "rocket",
+      "quantity": 120.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mushrooms",
+      "quantity": 80.0,
+      "unit": "g",
+      "preparation": "thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "walnuts",
+      "quantity": 40.0,
+      "unit": "g",
+      "preparation": "broken into chunks",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon juice",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "vinegar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare rocket",
+      "instruction": "Wash the rocket if it is unwashed.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare mushrooms",
+      "instruction": "Wash the mushrooms and cut them into thin slices.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare walnuts",
+      "instruction": "Break the walnuts into chunks and add to the salad bowl.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Dress and season",
+      "instruction": "Season with lemon juice or vinegar, olive oil, salt and pepper to taste.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Use fresh, mild rocket for the best flavor",
+    "Slice mushrooms thin for quick absorption of dressing"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

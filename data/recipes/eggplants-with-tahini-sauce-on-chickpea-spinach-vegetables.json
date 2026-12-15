@@ -1,0 +1,213 @@
+{
+  "id": "eggplants-with-tahini-sauce-on-chickpea-spinach-vegetables",
+  "slug": "eggplants-with-tahini-sauce-on-chickpea-spinach-vegetables",
+  "title": "Eggplants with Tahini Sauce on Chickpea-Spinach Vegetables",
+  "original_title": "Auberginen mit Tahinisauce auf Kichererbsen-Spinat-Gemüse",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_165749_002.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A Middle Eastern-inspired vegetarian dish featuring roasted eggplant wedges served over caramelized onions, cherry tomatoes, and wilted spinach with roasted chickpeas. Topped with a creamy tahini-garlic sauce and garnished with toasted hazelnuts and fresh lemon wedges.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 25,
+  "total_time_min": 35,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Middle Eastern",
+  "tags": [
+    "eggplant",
+    "chickpea",
+    "spinach",
+    "tahini",
+    "vegetarian",
+    "roasted"
+  ],
+  "allergens": [
+    "sesame",
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/eggplants-with-tahini-sauce-on-chickpea-spinach-vegetables.webp",
+    "thumb_url": "images/recipes/thumbs/eggplants-with-tahini-sauce-on-chickpea-spinach-vegetables.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "2 baking trays",
+    "Baking paper",
+    "Large pan with lid",
+    "Lemon press",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "eggplants",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "halved lengthwise, cut into wide wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chickpeas, canned",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "drained and rinsed",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "shawarma spice mix",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "minced or pressed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon, untreated",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "halved",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tahini",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hazelnuts, blanched",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "roughly chopped",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced into thin rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cherry tomatoes",
+      "quantity": 250.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 150.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 5.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare eggplants",
+      "instruction": "Preheat oven to 220°C fan (240°C conventional). Halve eggplants lengthwise, then cut into wide wedges. Place on a baking tray lined with baking paper. Drizzle with 2-3 tbsp olive oil, season with salt and pepper, and mix well so eggplants are evenly coated.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Roast chickpeas and eggplants",
+      "instruction": "Rinse chickpeas in a sieve with cold water and drain. On a second baking tray lined with baking paper, toss chickpeas with 2 tbsp olive oil, 2 tsp shawarma spice mix, salt, and pepper. Distribute evenly. Place both trays in oven and roast for 15-20 minutes until eggplants are soft and chickpeas are golden brown.",
+      "timer_min": 18
+    },
+    {
+      "step_number": 3,
+      "title": "Make tahini sauce",
+      "instruction": "Peel garlic and mince finely or press through a garlic press. Halve lemon, squeeze one half for juice and cut the other half into wedges. Mix tahini with lemon juice, 1/4 of the minced garlic, and 2 tbsp water. Season with salt and pepper to taste. Roughly chop hazelnuts.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Fry onions",
+      "instruction": "Peel onions and slice into thin rings. Heat 1-2 tbsp olive oil in a large pan over medium-high heat. Add onions with the remaining garlic, remaining shawarma spice mix, salt, and pepper. Fry for 3-4 minutes until onions are soft, stirring regularly.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 5,
+      "title": "Cook tomatoes and spinach",
+      "instruction": "Add cherry tomatoes to the pan and cook covered over medium heat for about 5 minutes until tomatoes soften and begin to fall apart. Occasionally uncover and gently press tomatoes with the back of a spoon. Finally add baby spinach and cook covered for about 2 minutes until spinach has wilted.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Stir the roasted chickpeas into the tomato-spinach mixture and season with salt and pepper. Arrange eggplant wedges on top of the vegetables. Drizzle generously with tahini sauce, garnish with chopped hazelnuts, and serve with lemon wedges on the side.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 586,
+    "protein_g": 17.2,
+    "carbs_g": 52.1,
+    "fat_g": 34.1,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "If eggplants are not soft after the specified roasting time, add a bit more olive oil and roast for a few more minutes.",
+    "Be sure to wash all vegetables thoroughly before preparation, especially leafy greens."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,235 @@
+{
+  "id": "creamy-low-carb-cauliflower-risotto-with-smoked-almonds-and-cheese-crisps",
+  "slug": "creamy-low-carb-cauliflower-risotto-with-smoked-almonds-and-cheese-crisps",
+  "title": "Creamy Low-Carb Cauliflower Risotto with Smoked Almonds and Cheese Crisps",
+  "original_title": "Cremiges Low-Carb-Blumenkohlrisotto mit Rauchmandeln und Käsecrackern",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_164209_004.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A low-carb cauliflower risotto made with parsnips, celery, and grated cauliflower instead of rice, creating a creamy and satisfying dish. Topped with roasted cauliflower florets, crispy cheese crisps, and smoked almonds, finished with a fresh parsley cream dip.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "European",
+  "tags": [
+    "cauliflower",
+    "low-carb",
+    "risotto",
+    "smoked almonds",
+    "cheese",
+    "vegetarian",
+    "creamy"
+  ],
+  "allergens": [
+    "dairy",
+    "nuts",
+    "celery",
+    "eggs"
+  ],
+  "image": {
+    "url": "images/recipes/creamy-low-carb-cauliflower-risotto-with-smoked-almonds-and-cheese-crisps.webp",
+    "thumb_url": "images/recipes/thumbs/creamy-low-carb-cauliflower-risotto-with-smoked-almonds-and-cheese-crisps.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "2 baking trays with parchment paper",
+    "Medium pot",
+    "Immersion blender with tall container",
+    "Measuring cup",
+    "Grater"
+  ],
+  "ingredients": [
+    {
+      "name": "parsnips",
+      "quantity": 2.67,
+      "unit": "pcs",
+      "preparation": "peeled and grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "celery stalks",
+      "quantity": 2.67,
+      "unit": "pcs",
+      "preparation": "grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cauliflower",
+      "quantity": 1.33,
+      "unit": "pcs",
+      "preparation": "2/3 grated with stems, 1/3 cut into 2cm florets",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onions",
+      "quantity": 2.67,
+      "unit": "pcs",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.33,
+      "unit": "clove",
+      "preparation": "peeled and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth powder",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "Italian spice mix",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "smoked almonds",
+      "quantity": 2,
+      "unit": "packet",
+      "preparation": "coarsely chopped",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh parsley",
+      "quantity": 13.33,
+      "unit": "g",
+      "preparation": "leaves picked and finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "crème fraîche",
+      "quantity": 2.67,
+      "unit": "container",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hard cheese",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "finely grated",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 1.33,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables",
+      "instruction": "Preheat oven to 180°C (200°C conventional). Peel parsnips and grate with celery and 2/3 of the cauliflower including stems. Cut remaining cauliflower into 2cm florets. Toss florets with salt, pepper, and 1 tbsp olive oil on a parchment-lined baking tray. Roast for 15 minutes. Peel onions and garlic, then finely dice both.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 2,
+      "title": "Cook cauliflower base",
+      "instruction": "Dissolve vegetable broth powder in 500ml hot water. Heat 2 tbsp olive oil in a medium pot over medium heat. Sauté the grated vegetables, diced onions, and garlic for 2-3 minutes. Season with 2/3 of Italian spice mix and black pepper. Gradually add the broth while stirring, ensuring vegetables are covered.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare smoked almond dip",
+      "instruction": "Coarsely chop the smoked almonds. Pick parsley leaves and finely chop them. Mix chopped parsley with 2 tbsp crème fraîche, 1 tbsp olive oil, 1-2 tbsp water, salt, and pepper to create a creamy dip.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Refine risotto texture",
+      "instruction": "After approximately 15 minutes of cooking, reduce heat to the lowest setting. In a tall measuring cup, puree approximately 150ml of the cauliflower risotto with 1-2 tbsp butter or olive oil and the remaining crème fraîche using an immersion blender until smooth and creamy. Return the purée to the pot and simmer gently for another 10 minutes.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 5,
+      "title": "Make cheese crisps",
+      "instruction": "Finely grate the hard cheese. Form half of the grated cheese into 8 mounds on a second parchment-lined baking tray, spacing them well apart. Place alongside the roasted cauliflower florets. Bake for 6-8 minutes until cheese crisps form. Remove from oven and allow to cool.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "During the last 2 minutes of cooking time, stir half of the smoked almonds and remaining cheese into the cauliflower risotto. Plate the risotto and top with roasted cauliflower florets, remaining smoked almonds, and parsley cream dip. Serve with the cheese crisps on the side.",
+      "timer_min": 2
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 563,
+    "protein_g": 14.4,
+    "carbs_g": 19.3,
+    "fat_g": 46.1,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wash all vegetables thoroughly before preparation, especially leafy greens.",
+    "The smoked almonds are very tempting during cooking—save enough for garnish!",
+    "This satisfying low-carb main proves you don't need rice for a good risotto."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,235 @@
+{
+  "id": "konigsberg-style-meatballs-with-caper-sauce-and-beet-potato-medley",
+  "slug": "konigsberg-style-meatballs-with-caper-sauce-and-beet-potato-medley",
+  "title": "Königsberg-style Meatballs with Caper Sauce and Beet-Potato Medley",
+  "original_title": "Hackbouletten Königsberger Art mit Kapernsauce und Rote-Bete-Kartoffeln",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_170005_001.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A modern interpretation of classic Königsberg meatballs featuring tender ground beef meatballs simmered in a creamy caper sauce, accompanied by roasted beets and potatoes. This comforting German dish balances tangy capers with rich sour cream for a memorable main course.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 15,
+  "total_time_min": 35,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "German",
+  "tags": [
+    "beef",
+    "meatballs",
+    "capers",
+    "german",
+    "creamy",
+    "beets",
+    "potatoes",
+    "comfort food"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy",
+    "mustard"
+  ],
+  "image": {
+    "url": "images/recipes/konigsberg-style-meatballs-with-caper-sauce-and-beet-potato-medley.webp",
+    "thumb_url": "images/recipes/thumbs/konigsberg-style-meatballs-with-caper-sauce-and-beet-potato-medley.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot with lid",
+    "Medium pan with lid",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Sieve or strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "panko breadcrumbs",
+      "quantity": null,
+      "unit": "package",
+      "preparation": "soaked in water",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "green onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced into rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "capers",
+      "quantity": null,
+      "unit": "package",
+      "preparation": "half coarsely chopped, half finely chopped",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "waxy potatoes",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "peeled and cubed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ground beef",
+      "quantity": null,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mustard",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "medium sharp",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "beef bouillon seasoning",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pre-cooked beets",
+      "quantity": null,
+      "unit": "package",
+      "preparation": "diced into cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sour cream",
+      "quantity": 1.0,
+      "unit": "cup",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 400.0,
+      "unit": "ml",
+      "preparation": "up to 500 ml",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Soak breadcrumbs in 70-80 ml water. Peel onions, halve, and finely dice. Slice green onions into thin rings. Chop half the capers coarsely and half finely. In a large pot, bring salted water to a boil for the potatoes.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 2,
+      "title": "Form meatballs",
+      "instruction": "Mix ground beef with soaked breadcrumbs, half the diced onions, finely chopped capers, mustard, salt, and pepper. Knead vigorously, then form into 4 elongated meatballs using wet hands.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Cook potatoes",
+      "instruction": "Peel potatoes and cut into 1 cm cubes. Add to the boiling salted water and cook until tender, about 10 minutes.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 4,
+      "title": "Make sauce and cook meatballs",
+      "instruction": "In a medium pan with lid, sauté remaining diced onions in butter over medium heat until translucent (1-2 min). Dust with flour, stir, and deglaze with 400 ml water. Stir in half the beef bouillon seasoning. Add the coarsely chopped capers and place meatballs in the sauce. Cover and simmer gently for 12-14 minutes, turning meatballs carefully halfway through.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 5,
+      "title": "Combine vegetables",
+      "instruction": "Drain cooked potatoes. Dice pre-cooked beets into 1 cm cubes. Mix potatoes, beets, and half the sliced green onions together. Season with salt and pepper to taste.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 6,
+      "title": "Finish sauce and serve",
+      "instruction": "Remove meatballs from sauce and set aside on a plate. Stir sour cream into the sauce and season with salt, pepper, and additional bouillon seasoning to taste. Distribute vegetable mixture on serving plates, garnish with remaining sliced green onions, place meatballs on top, and spoon sauce over and around.",
+      "timer_min": 3
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 762,
+    "protein_g": 36.0,
+    "carbs_g": 76.2,
+    "fat_g": 35.1,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wet hands prevent the meat mixture from sticking when forming meatballs.",
+    "Turn meatballs gently to avoid them breaking apart during simmering.",
+    "If the sauce seems too thick, add extra water a little at a time; if too thin, simmer longer without the lid.",
+    "Fresh beets can be used instead of pre-cooked, but cook them separately first."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

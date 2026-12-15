@@ -1,0 +1,232 @@
+{
+  "id": "spicy-curry-rice-balls-with-coconut-vegetables-and-lime",
+  "slug": "spicy-curry-rice-balls-with-coconut-vegetables-and-lime",
+  "title": "Spicy Curry Rice Balls with Coconut Vegetables and Lime",
+  "original_title": "Pikante Curry-Reisbällchen mit Kokos-Gemüse und Limette",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_164209_005.pdf",
+  "source_type": "meal_kit_card",
+  "description": "These delicious rice balls are reminiscent of Italian arancini and are prepared from cooked rice. The rice refined with Asian curry paste is paired with a creamy coconut vegetable curry. Lime juice and fresh cilantro provide the culinary finishing touch.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 25,
+  "total_time_min": 35,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Asian",
+  "tags": [
+    "rice",
+    "curry",
+    "coconut",
+    "vegetarian",
+    "lime",
+    "cilantro"
+  ],
+  "allergens": [
+    "gluten",
+    "soy"
+  ],
+  "image": {
+    "url": "images/recipes/spicy-curry-rice-balls-with-coconut-vegetables-and-lime.webp",
+    "thumb_url": "images/recipes/thumbs/spicy-curry-rice-balls-with-coconut-vegetables-and-lime.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet",
+    "Parchment paper",
+    "Medium pot with lid",
+    "Large pan",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "basmati rice",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black kale",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "cleaned, torn into 1cm strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mushrooms",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cleaned, quartered",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved, finely sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "ginger, fresh",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "peeled, finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "carrot",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled, finely sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yellow curry paste",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut milk",
+      "quantity": 500.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cilantro, fresh",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "leaves picked, roughly chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lime",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "cut into wedges",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 3.5,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook the rice",
+      "instruction": "Preheat oven to 240°C (220°C convection). Bring 600ml lightly salted water to boil in a medium pot. Rinse the rice in a sieve under running water until the water runs clear, then add to boiling water. Cover and cook at the lowest heat for 10-12 minutes until the water is absorbed and the rice is cooked through. Let rest for 5 minutes without heat.",
+      "timer_min": 17
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare the vegetables",
+      "instruction": "Remove black kale from thick stems and cut leaves into approximately 1cm wide strips. Clean and quarter the mushrooms. Peel and halve the red onions, then slice into fine strips. Peel the ginger and finely dice it. Peel the carrots and slice into thin slices.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Cook the curry",
+      "instruction": "Sauté the onions in a large pan with 1 tbsp vegetable oil over medium heat for 1-2 minutes until translucent. Add the ginger and sauté for 2 minutes more, then add the carrots and 1-2 tsp curry paste, roasting for about 1 minute. Deglaze with the coconut milk and simmer for 15-20 minutes. Add the mushrooms and black kale halfway through the cooking time.",
+      "timer_min": 20
+    },
+    {
+      "step_number": 4,
+      "title": "Form the rice balls",
+      "instruction": "Cool the cooked rice in a sieve with cold water, then mix in a bowl with 2 tsp curry paste and 3-4 tbsp flour. Season with salt to taste. Using a tablespoon, portion the mixture and shape into small balls with damp hands.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Bake the rice balls",
+      "instruction": "Drizzle the rice balls on a parchment-lined baking sheet with 1-2 tsp vegetable oil and bake in the oven for about 10 minutes until crispy and golden brown. Turn the rice balls halfway through the baking time.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Pick cilantro leaves and roughly chop them. Cut the lime into wedges. Season the curry with lime juice from the wedges, soy sauce, and salt and pepper to taste if needed. Arrange the rice balls on the curry and garnish with the cilantro. Serve with the remaining lime wedges.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 695,
+    "protein_g": 15.6,
+    "carbs_g": 88.0,
+    "fat_g": 31.4,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Thoroughly wash all vegetables before preparation, especially leafy greens. Damp hands make shaping the rice balls easier and prevent sticking."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

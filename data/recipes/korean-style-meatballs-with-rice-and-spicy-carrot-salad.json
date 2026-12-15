@@ -1,0 +1,250 @@
+{
+  "id": "korean-style-meatballs-with-rice-and-spicy-carrot-salad",
+  "slug": "korean-style-meatballs-with-rice-and-spicy-carrot-salad",
+  "title": "Korean-Style Meatballs with Rice and Spicy Carrot Salad",
+  "original_title": "Koreanische \"Hackbällchen\" mit Reis und scharfem Karottensalat",
+  "source_language": "de",
+  "source_file": "DE_OCR_1_12024-05-10_091138.pdf",
+  "source_type": "pdf_recipe",
+  "description": "Vegan meatballs seasoned with Hawaiian spice mix and chives, served with fluffy basmati rice and a vibrant carrot salad dressed in sriracha, soy sauce, and roasted sesame oil. The dish balances umami, heat, and fresh vegetables in a complete meal.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "total_time_min": 40,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "Korean",
+  "tags": [
+    "vegan",
+    "spicy",
+    "rice",
+    "asian",
+    "quick",
+    "sesame"
+  ],
+  "allergens": [
+    "gluten",
+    "soy",
+    "sesame"
+  ],
+  "image": {
+    "url": "images/recipes/korean-style-meatballs-with-rice-and-spicy-carrot-salad.webp",
+    "thumb_url": "images/recipes/thumbs/korean-style-meatballs-with-rice-and-spicy-carrot-salad.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large frying pan",
+    "Measuring cup",
+    "Box grater",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "carrots",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and coarsely shredded",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic cloves",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and finely minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sriracha sauce",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "roasted sesame oil",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "basmati rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "chives",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "sliced into rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegan ground meat",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "hawaiian spice mix",
+      "quantity": 1,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "bell peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved, seeded, and sliced into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled, halved, and sliced into fine strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "wheat flour",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": null,
+      "unit": "tbsp",
+      "preparation": "light/clear vinegar preferred",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare the carrot salad",
+      "instruction": "Peel and coarsely shred the carrots. Peel and finely mince the garlic. Combine 1/2 tsp minced garlic, 2 tbsp soy sauce, 4 tbsp vinegar, 1 tsp sriracha sauce, 1 tbsp roasted sesame oil, and a pinch of salt in a bowl to make dressing. Toss with the shredded carrots and mix well. Tip: add more sriracha for extra heat.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cook the rice",
+      "instruction": "Bring 800ml lightly salted water to a boil in a medium pot with lid. Rinse the rice in a sieve under running water until the water runs clear. Add the rice to the boiling water, cover, and cook at the lowest heat for 10-12 minutes until the water is absorbed and rice is tender. Remove from heat and let rest covered for about 5 minutes.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 3,
+      "title": "Season and form the meatballs",
+      "instruction": "Cut the chives into rings. Knead the vegan ground meat thoroughly with 3 tbsp chives, the remaining minced garlic, 2 tsp Hawaiian spice mix, and 1 tsp salt. With wet hands, form the mixture into approximately walnut-sized balls. Halve the bell peppers, remove the seeds, and slice into thin strips. Peel the red onions, halve them, and slice into fine strips.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Fry the meatballs and vegetables",
+      "instruction": "Heat 2 tbsp vegetable oil in a large pan over medium heat. Add the meatballs and fry for about 4 minutes, turning frequently to brown all sides. Add the bell pepper strips and red onion strips, and fry together for 3-4 minutes more.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 5,
+      "title": "Make the sauce",
+      "instruction": "Dust the meatballs and vegetables with 2 tsp wheat flour and stir briefly. Deglaze the pan with 100ml water and the remaining soy sauce. Stir in 2 tsp sugar and simmer the vegetables and meatballs in the sauce for about 2 minutes. Set aside some chives for garnish, stir the rest into the sauce, and season with salt and pepper to taste.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Mix the remaining Hawaiian spice mix into the carrot salad. Adjust the rice seasoning with 1 tbsp light vinegar. If desired, press portions of rice into a lightly oiled cup and invert onto plates. Arrange the meatballs, vegetable mixture, and carrot salad on plates. Garnish with remaining chives and drizzle with the remaining sesame oil before serving.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 770,
+    "protein_g": 25.1,
+    "carbs_g": 110,
+    "fat_g": 21.5,
+    "fiber_g": 14.3,
+    "salt_g": 3.5
+  },
+  "tips": [
+    "Add more sriracha sauce if you prefer a spicier dish.",
+    "Rice can be shaped by pressing into a lightly oiled cup and inverting onto the plate for elegant presentation.",
+    "Thoroughly wash all vegetables, especially leafy greens and salads."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

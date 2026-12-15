@@ -1,0 +1,232 @@
+{
+  "id": "shakshuka-with-feta-and-egg",
+  "slug": "shakshuka-with-feta-and-egg",
+  "title": "Shakshuka with Feta and Egg",
+  "original_title": "Shakshuka mit Feta und Ei",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_164041_005.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A versatile Middle Eastern-inspired shakshuka with spicy tomato sauce, kidney beans, roasted vegetables, and tender spinach topped with baked eggs and creamy feta. Perfect for any meal of the day, from breakfast to dinner or even as a midnight snack.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 25,
+  "total_time_min": 40,
+  "difficulty": "easy",
+  "category": "breakfast",
+  "cuisine": "Middle Eastern",
+  "tags": [
+    "eggs",
+    "vegetables",
+    "kidney beans",
+    "spinach",
+    "feta",
+    "quick",
+    "one-pan",
+    "tomato",
+    "vegetarian"
+  ],
+  "allergens": [
+    "eggs",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/shakshuka-with-feta-and-egg.webp",
+    "thumb_url": "images/recipes/thumbs/shakshuka-with-feta-and-egg.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pan with lid",
+    "Vegetable peeler",
+    "Measuring cup",
+    "Sieve"
+  ],
+  "ingredients": [
+    {
+      "name": "sweet potatoes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled, cut into 0.5-1cm cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "green peppers",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved, deseeded, cut into ~1cm cubes",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "peeled, halved, finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "kidney beans",
+      "quantity": 1.0,
+      "unit": "can",
+      "preparation": "drained and rinsed",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "peeled, finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mexican spice mix",
+      "quantity": 2.0,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "canned crushed tomatoes",
+      "quantity": 800.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "water",
+      "quantity": 150.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "baby spinach",
+      "quantity": 2.0,
+      "unit": "packages",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggs",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "feta cheese",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "crumbled",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": 1,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cut vegetables",
+      "instruction": "Peel sweet potatoes and cut into 0.5-1cm cubes. Halve peppers, deseed and cut into approximately 1cm cubes. Peel onion, halve and finely dice.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 2,
+      "title": "Sauté vegetables",
+      "instruction": "Sauté vegetables in a large pan with 2 tbsp olive oil over medium-high heat for 8-10 minutes. Season with salt, pepper and a pinch of sugar.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare beans and garlic",
+      "instruction": "Drain kidney beans in a sieve, rinse with cold water and drain well. Peel garlic and finely dice.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 4,
+      "title": "Make sauce",
+      "instruction": "Stir garlic and 2 tsp spice mix into vegetables and sauté for about 1 minute. Deglaze with canned tomatoes and 150-200ml water. Bring liquid to a boil, then reduce heat to low and simmer vegetables for about 10 minutes until water has evaporated and sweet potatoes are tender.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 5,
+      "title": "Add beans and spinach",
+      "instruction": "Stir in drained kidney beans, then fold in about 2/3 of the baby spinach and let it collapse.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 6,
+      "title": "Cook eggs and serve",
+      "instruction": "Form 4 indentations with the back of a spoon and slide 1 egg into each indentation. Cover and simmer gently for 5-10 minutes until egg whites are set. Crumble feta cheese with your fingers and distribute over eggs and vegetables. Garnish shakshuka with remaining spinach and serve.",
+      "timer_min": 10
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 476,
+    "protein_g": 22.8,
+    "carbs_g": 45.4,
+    "fat_g": 20.3,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "This versatile dish works for breakfast, lunch, dinner, or even as a midnight snack.",
+    "Wash vegetables thoroughly before preparation, especially leafy greens."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,208 @@
+{
+  "id": "death-by-chocolate",
+  "slug": "death-by-chocolate",
+  "title": "Death by Chocolate",
+  "original_title": "Chili-Schoko-Kuchen, glutenfrei",
+  "source_language": "de",
+  "source_file": "Recipe_2023-02-05_165610.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A gluten-free chocolate cake infused with espresso and spiced with dried chili, creating an intense and sophisticated dessert. Baked in a water bath for a rich, fudgy texture, this make-ahead cake develops its full flavor after chilling.",
+  "servings": 4,
+  "prep_time_min": 25,
+  "cook_time_min": 50,
+  "total_time_min": 75,
+  "difficulty": "hard",
+  "category": "dessert",
+  "cuisine": "German",
+  "tags": [
+    "chocolate",
+    "chili",
+    "espresso",
+    "gluten-free",
+    "water bath",
+    "spicy",
+    "make-ahead",
+    "sophisticated"
+  ],
+  "allergens": [
+    "eggs",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/death-by-chocolate.webp",
+    "thumb_url": "images/recipes/thumbs/death-by-chocolate.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Rectangular baking form 30 x 20 cm",
+    "Metal bowl",
+    "Large pot",
+    "Large baking dish for water bath",
+    "Electric hand mixer",
+    "Parchment paper"
+  ],
+  "ingredients": [
+    {
+      "name": "espresso",
+      "quantity": 75.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tequila gold",
+      "quantity": 0.5,
+      "unit": "shot",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "muscovado sugar",
+      "quantity": 37.5,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cinnamon",
+      "quantity": 1,
+      "unit": "pinch",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "dried chilis",
+      "quantity": 2.5,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "butter",
+      "quantity": 75.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "dark chocolate",
+      "quantity": 125.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "eggs",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Make the espresso-chili syrup",
+      "instruction": "Combine 150 ml espresso, 1 shot Tequila Gold, 75 g muscovado sugar, 1 pinch cinnamon, and 5 dried chilis in a pot and simmer until slightly thickened.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Strain and taste the syrup",
+      "instruction": "Remove or sieve out the dried chilis. Taste and ensure it's slightly spicier than you ultimately want, as the remaining ingredients will balance the heat.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Preheat the oven",
+      "instruction": "Preheat the oven to 160°C (fan-forced/Umluft).",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare the water bath",
+      "instruction": "Set up a water bath by suspending a metal bowl over a pot of gently simmering water so the bowl does not touch the water surface.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Melt the chocolate and butter",
+      "instruction": "Place 150 g butter and 250 g dark chocolate in the metal bowl over the water bath and stir until completely melted.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Combine chocolate and syrup",
+      "instruction": "Remove the bowl from the water bath and stir the espresso-chili syrup into the melted chocolate mixture.",
+      "timer_min": null
+    },
+    {
+      "step_number": 7,
+      "title": "Whip the eggs",
+      "instruction": "Using an electric hand mixer, whip 4 eggs until the volume increases noticeably, about 5 minutes.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 8,
+      "title": "Fold in the eggs",
+      "instruction": "Gently fold the whipped eggs into the chocolate-espresso mixture.",
+      "timer_min": null
+    },
+    {
+      "step_number": 9,
+      "title": "Prepare the baking form",
+      "instruction": "Line the 30 x 20 cm rectangular baking form with parchment paper and place it inside a larger baking dish.",
+      "timer_min": null
+    },
+    {
+      "step_number": 10,
+      "title": "Pour the batter and set up water bath",
+      "instruction": "Pour the chocolate mixture into the lined baking form. Fill the outer baking dish with hot water so the inner form is partially submerged.",
+      "timer_min": null
+    },
+    {
+      "step_number": 11,
+      "title": "Bake in water bath",
+      "instruction": "Bake in the preheated 160°C oven for 50 minutes. A traditional doneness test is not useful, as the cake is essentially hot chocolate and butter and will firm up as it cools.",
+      "timer_min": 50
+    },
+    {
+      "step_number": 12,
+      "title": "Cool to room temperature",
+      "instruction": "Remove the cake from the oven and allow it to cool to room temperature in the baking form.",
+      "timer_min": null
+    },
+    {
+      "step_number": 13,
+      "title": "Chill thoroughly",
+      "instruction": "Transfer the cooled cake to the refrigerator to fully chill. For best results, bake the evening before and chill overnight. If time is limited, once cool enough to handle, transfer the cake (still in the form) to the freezer to chill quickly.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "The chili should taste slightly spicier than your final desired level, as the sweetness and richness of the chocolate and butter will mellow the heat.",
+    "A traditional doneness test (toothpick, etc.) is not useful; the cake is essentially a vehicle for hot chocolate and butter and will set as it cools.",
+    "Make-ahead: Bake the evening before and chill overnight for optimal texture and flavor development.",
+    "If short on time, chill in the form until cool enough to handle, then transfer to the freezer to speed up the process.",
+    "The recipe is naturally gluten-free and contains no gluten-containing ingredients."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

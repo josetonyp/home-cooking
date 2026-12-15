@@ -1,0 +1,223 @@
+{
+  "id": "zucchini-coconut-cream-soup-with-gnocchi-and-sunflower-seeds",
+  "slug": "zucchini-coconut-cream-soup-with-gnocchi-and-sunflower-seeds",
+  "title": "Zucchini Coconut Cream Soup with Gnocchi and Sunflower Seeds",
+  "original_title": "Zucchini-Kokos-Cremesuppe mit Gnocchi und Sonnenblumenkernen",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_170005_008.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A creamy summer coconut milk soup with zucchini, topped with crispy golden-fried gnocchi, radishes, mint, and sunflower seeds. This innovative pairing combines smooth, aromatic soup with tender gnocchi for a satisfying main course.",
+  "servings": 4,
+  "prep_time_min": 10,
+  "cook_time_min": 20,
+  "total_time_min": 30,
+  "difficulty": "medium",
+  "category": "soup",
+  "cuisine": "European",
+  "tags": [
+    "zucchini",
+    "coconut",
+    "gnocchi",
+    "vegetarian",
+    "quick",
+    "lime",
+    "mint",
+    "creamy"
+  ],
+  "allergens": [
+    "gluten",
+    "celery"
+  ],
+  "image": {
+    "url": "images/recipes/zucchini-coconut-cream-soup-with-gnocchi-and-sunflower-seeds.webp",
+    "thumb_url": "images/recipes/thumbs/zucchini-coconut-cream-soup-with-gnocchi-and-sunflower-seeds.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pan",
+    "Large pot with lid",
+    "Immersion blender"
+  ],
+  "ingredients": [
+    {
+      "name": "zucchini",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "sliced into ~0.5cm rounds",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled and roughly diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "peeled and diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "green pepper",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "halved lengthwise, deseeded, and finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coconut milk",
+      "quantity": 500.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth cube",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "gnocchi",
+      "quantity": 1000.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "frozen",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "radishes",
+      "quantity": 1.0,
+      "unit": "bunch",
+      "preparation": "quartered and roughly diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mint",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "leaves stripped from stems and cut into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sunflower seeds",
+      "quantity": 2,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "limes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "halved and juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "olive oil",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare broth",
+      "instruction": "Dissolve the vegetable broth cube in 500ml of hot water and set aside.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare vegetables",
+      "instruction": "Slice zucchini into approximately 0.5cm rounds. Peel and roughly dice the onions. Peel and dice the garlic. Halve the green pepper lengthwise, deseed, and finely dice. Strip mint leaves from stems and cut into thin strips. Quarter the radishes and roughly dice.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Cook vegetables",
+      "instruction": "Heat 1-2 tbsp olive oil in a large pot over medium heat. Add zucchini, onions, garlic, and green pepper, and sauté lightly for about 2 minutes. Season with salt, cover, and cook for 10-15 minutes until zucchini is soft, reducing heat if needed to prevent burning.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 4,
+      "title": "Brown gnocchi",
+      "instruction": "Meanwhile, heat 2 tbsp olive oil in a large pan over medium heat. Add gnocchi and fry for about 6-8 minutes until golden brown. Season with salt and pepper, then remove from heat.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 5,
+      "title": "Build soup",
+      "instruction": "Once zucchini is tender, pour in the coconut milk and prepared broth, stirring well. Bring to a boil, then simmer on medium heat for about 5 minutes. Halve the limes and squeeze the juice.",
+      "timer_min": 7
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Blend the soup until smooth using an immersion blender. Season with salt and pepper to taste. Mix the sunflower seeds, diced radishes, and mint strips with half of the lime juice, season with salt and pepper, and add more lime juice to taste. Garnish the soup with the radish topping and serve with the fried gnocchi.",
+      "timer_min": 5
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 849,
+    "protein_g": 23.3,
+    "carbs_g": 98.1,
+    "fat_g": 39.2,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wash vegetables thoroughly before use.",
+    "Watch the heat when cooking vegetables to prevent them from browning.",
+    "For a lighter version, use lite coconut milk.",
+    "The soup can be made ahead and reheated before serving with fresh-fried gnocchi."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

@@ -1,0 +1,229 @@
+{
+  "id": "vegan-red-pepper-cream-soup-with-guacamole-bread",
+  "slug": "vegan-red-pepper-cream-soup-with-guacamole-bread",
+  "title": "Vegan Red Pepper Cream Soup with Guacamole Bread",
+  "original_title": "Vegane Paprikacremesuppe leicht pikant mit Guacamole-Brot",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_170005_007.pdf",
+  "source_type": "meal_kit_card",
+  "description": "An aromatic vegan soup made with roasted red peppers, tomatoes, garlic, and thyme for depth of flavor. Fresh hot peppers add a mild, optional spice. Served with crispy bread topped with creamy guacamole for a satisfying meal.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 20,
+  "total_time_min": 30,
+  "difficulty": "easy",
+  "category": "soup",
+  "cuisine": "German",
+  "tags": [
+    "vegan",
+    "vegetarian",
+    "quick",
+    "pepper",
+    "tomato",
+    "blended"
+  ],
+  "allergens": [
+    "gluten"
+  ],
+  "image": {
+    "url": "images/recipes/vegan-red-pepper-cream-soup-with-guacamole-bread.webp",
+    "thumb_url": "images/recipes/thumbs/vegan-red-pepper-cream-soup-with-guacamole-bread.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet with parchment paper",
+    "Large pot",
+    "Immersion blender",
+    "Measuring cup"
+  ],
+  "ingredients": [
+    {
+      "name": "red bell peppers",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "quartered, seeded, cut into chunks",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 4.0,
+      "unit": "pcs",
+      "preparation": "cut into wedges, core removed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "fresh basil",
+      "quantity": 7.0,
+      "unit": "g",
+      "preparation": "leaves picked and cut into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh thyme",
+      "quantity": 8.0,
+      "unit": "g",
+      "preparation": "leaves stripped from stems",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red hot pepper",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "thinly sliced, seeds removed for less heat",
+      "aisle": "produce",
+      "optional": true,
+      "pantry_staple": false
+    },
+    {
+      "name": "multigrain rolls",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced, some toasted whole, some cubed",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth seasoning",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "packets",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "guacamole",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "pre-made",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 80.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 20.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "water",
+      "quantity": 500.0,
+      "unit": "ml",
+      "preparation": "hot",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Preheat oven to 200°C convection (220°C conventional). Quarter the peppers, remove seeds, and cut into chunks. Cut tomatoes into wedges, removing the core. Peel and finely dice the garlic. Strip thyme leaves from stems.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Roast vegetables",
+      "instruction": "Place peppers, tomatoes, garlic, and thyme on a parchment-lined baking sheet. Drizzle with 2-3 tbsp olive oil and season with salt and pepper. Roast for 15-20 minutes.",
+      "timer_min": 18
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare garnish",
+      "instruction": "Pick basil leaves and cut into thin strips. Slice the hot pepper into thin rings, removing the seeds for less heat.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Toast bread",
+      "instruction": "Slice the rolls. Toast the 2 largest middle slices in the oven for 4-5 minutes. Cut remaining bread into cubes, toss with 1-2 tbsp olive oil, salt, and pepper, and toast on the vegetable baking sheet for the final 2-3 minutes of roasting.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 5,
+      "title": "Make soup base",
+      "instruction": "Peel and finely dice the onion. Sauté in a large pot with 1-2 tbsp olive oil and a pinch of salt over medium heat for 2-3 minutes. Add the roasted vegetables with pan juices, bread cubes, 500ml hot water, and half the broth seasoning. Bring to a boil, simmer for about 2 minutes, then purée smoothly with an immersion blender.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Season the guacamole with salt and pepper, then spread on the toasted bread halves. Season the soup with 1-2 tbsp vinegar, the remaining broth seasoning, and black pepper. Ladle into deep bowls or plates, garnish with basil and hot pepper rings, and serve with the guacamole bread.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 559,
+    "protein_g": 11.2,
+    "carbs_g": 46.8,
+    "fat_g": 38.2,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "For less heat, remove seeds from the hot pepper",
+    "This soup is naturally vegan; use gluten-free bread to make the entire dish gluten-free"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

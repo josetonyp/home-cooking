@@ -1,0 +1,246 @@
+{
+  "id": "west-african-jollof-rice-with-vegan-chicken-and-broccoli",
+  "slug": "west-african-jollof-rice-with-vegan-chicken-and-broccoli",
+  "title": "West African Jollof Rice with Vegan Chicken and Broccoli",
+  "original_title": "Westafrikanischer Reistopf mit veganem Huhn und Brokkoli, dazu Salat",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_164041_002.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A vibrant West African Jollof rice pot enriched with vegetables and served with fresh salad. This vegan version features plant-based chicken cutlets and a medley of peppers, tomatoes, and broccoli in a fragrant curry and herb-spiced rice. Inspired by a dish so beloved in its homeland that it has its own dance and celebration day.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 30,
+  "total_time_min": 50,
+  "difficulty": "medium",
+  "category": "main",
+  "cuisine": "West African",
+  "tags": [
+    "jollof",
+    "rice",
+    "vegan",
+    "broccoli",
+    "curry"
+  ],
+  "allergens": [
+    "soy"
+  ],
+  "image": {
+    "url": "images/recipes/west-african-jollof-rice-with-vegan-chicken-and-broccoli.webp",
+    "thumb_url": "images/recipes/thumbs/west-african-jollof-rice-with-vegan-chicken-and-broccoli.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot with lid",
+    "Large pan",
+    "Immersion blender with tall container",
+    "Aluminum foil"
+  ],
+  "ingredients": [
+    {
+      "name": "red bell pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "quartered, deseeded",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomato",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "quartered, stalk removed",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "peeled, 1 quartered, 1 finely diced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red chili pepper",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "halved",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "broccoli",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "florets separated, stalk finely diced",
+      "aisle": "frozen",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "spring onion",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "white and green parts separated, cut into thin rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "Madras curry powder",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "brown rice",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "Provence herb mix",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cucumber",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "halved lengthwise, sliced thin",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegan chicken cutlets",
+      "quantity": 2.0,
+      "unit": "packages",
+      "preparation": "",
+      "aisle": "frozen",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "plant oil",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 150.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Quarter the bell peppers and remove seeds. Quarter the tomatoes and remove stalks. Peel the onions; quarter one and finely dice the other. Blend the tomatoes, 3/4 of the bell pepper, the onion quarters, and half of the red chili pepper with half a teaspoon of salt in an immersion blender in a tall container until finely pureed, adding a little water if needed.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cut vegetables",
+      "instruction": "Divide the broccoli into florets and finely dice the stalk. Separate the white and green parts of the spring onion and cut both into thin rings.",
+      "timer_min": null
+    },
+    {
+      "step_number": 3,
+      "title": "Build the rice pot base",
+      "instruction": "Heat 2 tablespoons of plant oil in a large pot over medium heat. Add the white spring onion rings, the diced onion, and half of the Madras curry powder. Sauté for about 1 minute. Increase the heat, add the tomato-pepper puree, and simmer over medium-high heat for about 2 minutes. Stir in 2 more tablespoons of plant oil and cook for another 2 minutes.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Simmer the rice pot",
+      "instruction": "Add the rice, broccoli, and 2/3 of the Provence herb mix to the pot. Pour in 150-200 ml of water and season with 1 teaspoon of salt. Cover the pot with aluminum foil, then place the lid on top. Simmer for 16-18 minutes. Remove the lid and foil (careful, it's hot!). Fluff the rice with a fork and adjust the seasoning with salt and about 1 teaspoon of vinegar.",
+      "timer_min": 18
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare the salad",
+      "instruction": "Dice the remaining bell pepper. Halve the cucumber lengthwise and slice it thinly. Toss the pepper and cucumber with 1 tablespoon of olive oil and 1 tablespoon of vinegar. Season generously with salt and black pepper.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Cook the vegan chicken and serve",
+      "instruction": "Mix the vegan chicken cutlets with the remaining Madras curry powder. Fry in a large pan with 2 tablespoons of plant oil over low to medium heat for about 3 minutes per side, stirring as little as possible. Plate the rice pot, top with the vegan chicken, garnish with green spring onion rings, and serve with the salad.",
+      "timer_min": 6
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 690,
+    "protein_g": 29.1,
+    "carbs_g": 96.9,
+    "fat_g": 19.6,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wash vegetables thoroughly before preparing, especially leafy greens",
+    "Use minimal stirring when frying the vegan chicken to achieve a nice color",
+    "If the rice seems dry during cooking, add more water gradually"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

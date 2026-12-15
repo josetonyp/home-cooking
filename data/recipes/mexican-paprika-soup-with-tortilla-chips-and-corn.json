@@ -1,0 +1,243 @@
+{
+  "id": "mexican-paprika-soup-with-tortilla-chips-and-corn",
+  "slug": "mexican-paprika-soup-with-tortilla-chips-and-corn",
+  "title": "Mexican paprika soup with tortilla chips and corn",
+  "original_title": "Mexikanische Paprikasuppe mit Tortillachips und Mais",
+  "source_language": "de",
+  "source_file": "Mexikanische Paprikasuppe mit Tortillachips und Mais.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A comforting soup made from roasted bell peppers and tomatoes, topped with crispy tortilla chips, corn, and yogurt. The roasted aroma of the peppers and aromatic cilantro create a distinctive Mexican flavor profile.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 15,
+  "total_time_min": 30,
+  "difficulty": "easy",
+  "category": "soup",
+  "cuisine": "Mexican",
+  "tags": [
+    "paprika",
+    "quick",
+    "vegetarian",
+    "tomato",
+    "corn"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/mexican-paprika-soup-with-tortilla-chips-and-corn.webp",
+    "thumb_url": "images/recipes/thumbs/mexican-paprika-soup-with-tortilla-chips-and-corn.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Oven",
+    "Baking sheet",
+    "Parchment paper",
+    "Medium pot",
+    "Large pan",
+    "Immersion blender",
+    "Strainer",
+    "Measuring cup"
+  ],
+  "ingredients": [
+    {
+      "name": "bell peppers, red",
+      "quantity": 3.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "pumpkin seeds",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "onion, red",
+      "quantity": 1.0,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 2.0,
+      "unit": "clove",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "cilantro",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tortillas",
+      "quantity": 1.0,
+      "unit": "package",
+      "preparation": "",
+      "aisle": "bakery",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "chili flakes",
+      "quantity": 1,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable broth seasoning",
+      "quantity": 2,
+      "unit": "packet",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes, canned diced",
+      "quantity": 2.0,
+      "unit": "can",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "corn, canned",
+      "quantity": 1.0,
+      "unit": "can",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yogurt",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sugar",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "vinegar",
+      "quantity": 20.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Roast the peppers",
+      "instruction": "Preheat oven to 250°C with grill function or top/bottom heat. Halve peppers, remove seeds, and place cut-side down on a parchment-lined baking sheet. Brush with 1 tsp olive oil and season with 1 pinch of salt. Roast on the upper rack for about 15 minutes until the skin forms dark blisters. Remove from oven and let cool slightly.",
+      "timer_min": 15
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare ingredients",
+      "instruction": "Toast pumpkin seeds in a large pan without added fat over medium heat for 2-4 minutes. Set aside to cool. Peel and roughly chop the onion and garlic. Pluck cilantro leaves and finely chop leaves and stems separately. Cut tortillas into bite-sized pieces.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 3,
+      "title": "Sauté the aromatics",
+      "instruction": "Sauté onions and garlic in a medium pot with 1 tbsp olive oil over medium heat for 2-3 minutes. Meanwhile, roughly chop the roasted peppers. Add cilantro stems and 1/2 to 1 tsp chili flakes to taste, stir and cook for about 1 minute.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 4,
+      "title": "Cook the soup",
+      "instruction": "Add roasted peppers, vegetable broth seasoning, diced tomatoes, and 200 ml water to the pot with onions. Stir and simmer for about 10 minutes. Remove from heat, puree with an immersion blender, and season with 2 tsp vinegar, 1/2 to 1 tsp sugar, salt, and pepper to taste. Thin the soup with water as desired.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 5,
+      "title": "Make tortilla chips",
+      "instruction": "Fill a pan about 0.5 cm high with olive oil and heat to medium-high. Fry tortilla pieces in batches for 1-2 minutes until golden brown. Reduce heat if tortillas brown too quickly. Drain on paper towels, then toss with 1 pinch each of chili flakes and salt.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Prepare toppings and serve",
+      "instruction": "Drain corn in a strainer. Mix corn with cilantro leaves, 2 tsp olive oil, 2 tsp vinegar, and 1 strong pinch of salt. Distribute soup into deep bowls or plates. Garnish each serving with 1 dollop of yogurt, the corn topping, and pumpkin seeds. Serve with tortilla chips on the side.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 810,
+    "protein_g": 19.7,
+    "carbs_g": 74.5,
+    "fat_g": 47.3,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "Wash vegetables thoroughly before preparation, especially leafy greens.",
+    "The roasted pepper aroma is key to the soup's distinctive flavor.",
+    "The tortilla chips are delicious and highly addictive—make extra!",
+    "The soup base can be prepared ahead and reheated before serving."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

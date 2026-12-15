@@ -1,0 +1,235 @@
+{
+  "id": "warm-broccoli-quinoa-salad-with-sriracha-dip-and-smoked-almonds-6814",
+  "slug": "warm-broccoli-quinoa-salad-with-sriracha-dip-and-smoked-almonds-6814",
+  "title": "Warm Broccoli-Quinoa Salad with Sriracha Dip and Smoked Almonds",
+  "original_title": "Warmer Brokkoli-Quinoa-Salat mit Sriracha-Dip und Rauchmandeln",
+  "source_language": "de",
+  "source_file": "Warmer Brokkoli-Quinoa-Salat mit Sriracha-Dip und Rauchmandeln.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A warm, nourishing yet light low-carb salad combining fluffy quinoa and tender broccoli, topped with fresh tomato-herb salsa, creamy guacamole, and a zesty lime-sriracha dip, finished with toasted smoked almonds.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 20,
+  "total_time_min": 25,
+  "difficulty": "easy",
+  "category": "salad",
+  "cuisine": "German",
+  "tags": [
+    "quinoa",
+    "broccoli",
+    "low-carb",
+    "vegetarian",
+    "quick",
+    "sriracha",
+    "almonds",
+    "lime",
+    "healthy"
+  ],
+  "allergens": [
+    "eggs",
+    "nuts"
+  ],
+  "image": {
+    "url": "images/recipes/warm-broccoli-quinoa-salad-with-sriracha-dip-and-smoked-almonds-6814.webp",
+    "thumb_url": "images/recipes/thumbs/warm-broccoli-quinoa-salad-with-sriracha-dip-and-smoked-almonds-6814.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Large pot",
+    "Medium pot with lid",
+    "Large skillet",
+    "Measuring cup",
+    "Box grater",
+    "Citrus press",
+    "Strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "broccoli",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut into florets",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "quinoa",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "rinsed",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "scallions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced into thin rings",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "garlic",
+      "quantity": 1.0,
+      "unit": "clove",
+      "preparation": "minced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "limes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "zested and juiced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "basil",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "coriander",
+      "quantity": 10.0,
+      "unit": "g",
+      "preparation": "finely chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "tomatoes",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "thinly sliced",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sriracha sauce",
+      "quantity": 2,
+      "unit": "packets",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "smoked almonds",
+      "quantity": 50.0,
+      "unit": "g",
+      "preparation": "coarsely chopped",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "guacamole",
+      "quantity": 2.0,
+      "unit": "containers",
+      "preparation": "",
+      "aisle": "other",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "mayonnaise",
+      "quantity": 4.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "olive oil",
+      "quantity": 5.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare vegetables",
+      "instruction": "Bring salted water to boil in a large pot for the broccoli. In a medium pot, bring 700ml lightly salted water to boil for the quinoa. Cut broccoli into bite-sized florets. Slice scallions into fine rings. Peel garlic and mince finely or press through a garlic press.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Cook quinoa",
+      "instruction": "Rinse quinoa in a fine strainer with warm water. Add to the boiling water in the medium pot and cook 10–12 minutes covered on low to medium heat. Remove from heat.",
+      "timer_min": 12
+    },
+    {
+      "step_number": 3,
+      "title": "Cook broccoli",
+      "instruction": "Add broccoli florets to the boiling water in the large pot and cook 4–8 minutes depending on the size of the florets until tender but still firm. Drain in a strainer and let steam briefly. Return to the pot and keep warm.",
+      "timer_min": 8
+    },
+    {
+      "step_number": 4,
+      "title": "Prepare salsa",
+      "instruction": "Zest the limes, then halve and juice them. Finely chop the herbs with their stems. Thinly slice the tomatoes. Combine tomato slices with half the herbs, half the lime juice, and 2 tbsp olive oil. Season the salsa with salt to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Prepare garlic sriracha dip and toast almonds",
+      "instruction": "Mix the sriracha sauce with the minced garlic, remaining lime juice, and 4 tbsp mayonnaise. Season with lime zest and salt to taste. Coarsely chop the smoked almonds. Toast the almonds in the large skillet over medium heat for 1–2 minutes until golden brown, stirring occasionally. Be careful not to let them burn. Transfer to a plate.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 6,
+      "title": "Finish and serve",
+      "instruction": "Sauté the scallions in the same skillet with 3 tbsp olive oil over medium heat for 1–2 minutes. Add the cooked quinoa and sauté for 2–3 minutes more, then season with salt and pepper. Arrange the broccoli and guacamole over the quinoa. Garnish with the salsa, sriracha dip, toasted almonds, and remaining herbs as desired. Serve immediately.",
+      "timer_min": 3
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 806,
+    "protein_g": 20.1,
+    "carbs_g": 62.8,
+    "fat_g": 53.5,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "You can use the broccoli stem as well: peel it, cut it into small pieces, and cook it together with the florets.",
+    "Be careful when toasting the almonds—they can quickly become too dark. Watch them closely."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

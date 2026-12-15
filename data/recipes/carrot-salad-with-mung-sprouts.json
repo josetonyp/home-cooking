@@ -1,0 +1,195 @@
+{
+  "id": "carrot-salad-with-mung-sprouts",
+  "slug": "carrot-salad-with-mung-sprouts",
+  "title": "Carrot Salad with Mung Sprouts",
+  "original_title": "Carrot Scal?a4'",
+  "source_language": "en",
+  "source_file": "ShambhaviMahamudraProgramme-Allrecipes.pdf",
+  "source_type": "pdf_recipe",
+  "description": "A light and refreshing Indian salad combining finely grated carrots with sprouted mung beans, red pepper, fresh ginger, and a traditional tempering of mustard seeds and curry leaves. Requires 72 hours advance preparation for sprouting. Serves 5 people.",
+  "servings": 4,
+  "prep_time_min": 20,
+  "cook_time_min": 15,
+  "total_time_min": 2880,
+  "difficulty": "medium",
+  "category": "salad",
+  "cuisine": "Indian",
+  "tags": [
+    "salad",
+    "vegetarian",
+    "Indian",
+    "sprouts",
+    "carrot",
+    "gluten-free"
+  ],
+  "allergens": [
+    "peanuts"
+  ],
+  "image": {
+    "url": "images/recipes/carrot-salad-with-mung-sprouts.webp",
+    "thumb_url": "images/recipes/thumbs/carrot-salad-with-mung-sprouts.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "sprouting pot",
+    "pan",
+    "grater",
+    "mixing bowl"
+  ],
+  "ingredients": [
+    {
+      "name": "carrot",
+      "quantity": 160.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "red pepper",
+      "quantity": 0.4,
+      "unit": "pcs",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "green grams (mung beans)",
+      "quantity": 40.0,
+      "unit": "g",
+      "preparation": "for sprouting",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh ginger",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "grated",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "fresh coriander",
+      "quantity": null,
+      "unit": "handful",
+      "preparation": "chopped",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "lemon juice",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sunflower oil",
+      "quantity": 0.8,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "mustard seeds",
+      "quantity": 0.4,
+      "unit": "tsp",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "urad dhal (black gram)",
+      "quantity": 0.8,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "curry leaves",
+      "quantity": 0.5,
+      "unit": "handful",
+      "preparation": "",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Prepare sprouts",
+      "instruction": "72 hours in advance (or 48 hours in warm weather), soak the green gram in a large quantity of warm water for 12 hours or overnight. Drain well and keep in a closed cooking pot, somewhere warm, for 24 to 36 hours, sprinkling water over the sprouts every 12 hours. When the sprouted part is 1/2 inch long, the sprouts are ready to use. Rinse and drain before use.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare vegetables",
+      "instruction": "Peel the carrots, wash them, and grate finely. Cut the red pepper into small pieces.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Make seasoning tempering",
+      "instruction": "Pour the sunflower oil in a pan over medium heat. Add the mustard seeds and let them pop. Lower the heat and add the urad dhal, stirring on medium heat until golden. Add the curry leaves and stir for 1 minute.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 4,
+      "title": "Combine vegetables",
+      "instruction": "Mix the grated carrots with the sprouted green gram and red pepper.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Add flavoring",
+      "instruction": "Add the grated ginger, lemon juice, the prepared seasoning tempering, salt, and pepper to taste.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Garnish and serve",
+      "instruction": "Decorate with the chopped fresh coriander and serve.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Sprouting requires 72 hours in cool weather or 48 hours in warm weather",
+    "Grate carrots just before serving for maximum freshness",
+    "The tempering adds authentic Indian depth to this light salad"
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

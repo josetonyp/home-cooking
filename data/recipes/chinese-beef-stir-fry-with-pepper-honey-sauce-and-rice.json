@@ -1,0 +1,184 @@
+{
+  "id": "chinese-beef-stir-fry-with-pepper-honey-sauce-and-rice",
+  "slug": "chinese-beef-stir-fry-with-pepper-honey-sauce-and-rice",
+  "title": "Chinese Beef Stir-Fry with Pepper-Honey Sauce and Rice",
+  "original_title": "Chinesische Rindfleischpfanne mit Pfeffer-Honig-Sauce und Reis",
+  "source_language": "de",
+  "source_file": "MarleySpon_Recipe_2023-02-05_164209_006.pdf",
+  "source_type": "meal_kit_card",
+  "description": "A quick beef stir-fry featuring crispy fried bell peppers and zucchini, enhanced by a sweet and spicy sauce refined with pepper and honey. Served with jasmine rice.",
+  "servings": 4,
+  "prep_time_min": 15,
+  "cook_time_min": 20,
+  "total_time_min": 35,
+  "difficulty": "easy",
+  "category": "main",
+  "cuisine": "Chinese",
+  "tags": [
+    "beef",
+    "stir-fry",
+    "rice",
+    "quick",
+    "pepper",
+    "honey"
+  ],
+  "allergens": [
+    "gluten",
+    "soy"
+  ],
+  "image": {
+    "url": "images/recipes/chinese-beef-stir-fry-with-pepper-honey-sauce-and-rice.webp",
+    "thumb_url": "images/recipes/thumbs/chinese-beef-stir-fry-with-pepper-honey-sauce-and-rice.webp",
+    "source": "extracted_from_pdf"
+  },
+  "equipment": [
+    "Medium pot with lid",
+    "Large pan",
+    "Measuring cup",
+    "Strainer"
+  ],
+  "ingredients": [
+    {
+      "name": "jasmine rice",
+      "quantity": 300.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "zucchini",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced lengthwise and thinly",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "yellow bell pepper",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "cut into thin strips",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "scallions",
+      "quantity": 2.0,
+      "unit": "pcs",
+      "preparation": "sliced diagonally",
+      "aisle": "produce",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "beef strips",
+      "quantity": 400.0,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "protein",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 50.0,
+      "unit": "ml",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "honey",
+      "quantity": 2.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 3.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "black pepper",
+      "quantity": null,
+      "unit": "to taste",
+      "preparation": "",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Cook the rice",
+      "instruction": "Bring 600ml lightly salted water to a boil in a medium pot. Rinse the rice in a strainer under running water until the water runs clear. Add the rice to the boiling water and cook covered on the lowest heat for 10-12 minutes until the water is absorbed and the rice is cooked. Let it rest covered for about 5 more minutes without heat.",
+      "timer_min": 17
+    },
+    {
+      "step_number": 2,
+      "title": "Prepare the vegetables",
+      "instruction": "Cut the zucchini lengthwise in half and slice thinly. Cut the peppers into quarters, remove the seeds, and cut into thin strips.",
+      "timer_min": 5
+    },
+    {
+      "step_number": 3,
+      "title": "Cut the scallions",
+      "instruction": "Slice the scallions diagonally into fine rings, keeping the white and green parts separate.",
+      "timer_min": 2
+    },
+    {
+      "step_number": 4,
+      "title": "Sauté the vegetables",
+      "instruction": "Sauté the zucchini and peppers in a large pan with 1-2 tablespoons of vegetable oil on high heat for 3-5 minutes until crispy. Set the vegetables aside on a plate.",
+      "timer_min": 4
+    },
+    {
+      "step_number": 5,
+      "title": "Brown the beef and prepare sauce",
+      "instruction": "Dab the beef dry with paper towels and brown it in the pan with 1-2 tablespoons of vegetable oil on high heat for about 1 minute on all sides. Add the white scallion rings and sauté briefly, then stir in the soy sauce and 2 tablespoons of honey, season with black pepper and continue cooking for 1-2 minutes. Add the sautéed zucchini and peppers back into the pan and toss to combine.",
+      "timer_min": 3
+    },
+    {
+      "step_number": 6,
+      "title": "Plate and serve",
+      "instruction": "Arrange the beef stir-fry on a plate with the rice, garnish with the remaining green scallion parts, and serve immediately.",
+      "timer_min": null
+    }
+  ],
+  "nutrition_per_serving": {
+    "kcal": 562,
+    "protein_g": 32.6,
+    "carbs_g": 74.1,
+    "fat_g": 14.7,
+    "fiber_g": null,
+    "salt_g": null
+  },
+  "tips": [
+    "The Chinese say 'man man chi' — eat slowly!",
+    "Keep the beef strips dry before searing to achieve a good crust."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}

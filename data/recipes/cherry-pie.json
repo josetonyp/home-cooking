@@ -1,0 +1,196 @@
+{
+  "id": "cherry-pie",
+  "slug": "cherry-pie",
+  "title": "Cherry Pie",
+  "original_title": "Cherry Ple",
+  "source_language": "de",
+  "source_file": "Recipe_2023-02-05_165610_001.pdf",
+  "source_type": "pdf_recipe",
+  "description": "This cherry pie features a homemade shortcrust pastry, a crumbly, tender dough made without leavening agents that is well-suited to pies, tarts, and cookies. The dough is enriched with butter to create its characteristic melt-in-mouth texture. Fresh or frozen sour cherries are mixed with sugar, salt, and cornstarch to create a bright, slightly tart filling.",
+  "servings": 4,
+  "prep_time_min": 25,
+  "cook_time_min": 45,
+  "total_time_min": 75,
+  "difficulty": "medium",
+  "category": "dessert",
+  "cuisine": "European",
+  "tags": [
+    "cherry",
+    "pie",
+    "dessert",
+    "pastry",
+    "baked"
+  ],
+  "allergens": [
+    "gluten",
+    "dairy"
+  ],
+  "image": {
+    "url": "images/recipes/cherry-pie.webp",
+    "thumb_url": "images/recipes/thumbs/cherry-pie.webp",
+    "source": "placeholder"
+  },
+  "equipment": [
+    "Pie dish",
+    "Mixing bowl",
+    "Rolling pin",
+    "Fork"
+  ],
+  "ingredients": [
+    {
+      "name": "flour",
+      "quantity": 233.33,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "butter",
+      "quantity": 133.33,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "dairy",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sugar",
+      "quantity": 0.67,
+      "unit": "tbsp",
+      "preparation": "for dough",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": 0.33,
+      "unit": "tsp",
+      "preparation": "for dough",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "water",
+      "quantity": 6.0,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "sour cherries",
+      "quantity": 333.33,
+      "unit": "g",
+      "preparation": "",
+      "aisle": "frozen",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "sugar",
+      "quantity": 66.67,
+      "unit": "g",
+      "preparation": "for filling",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "salt",
+      "quantity": 1,
+      "unit": "pinch",
+      "preparation": "for filling",
+      "aisle": "spices",
+      "optional": false,
+      "pantry_staple": true
+    },
+    {
+      "name": "cornstarch",
+      "quantity": 1.33,
+      "unit": "tbsp",
+      "preparation": "",
+      "aisle": "pantry",
+      "optional": false,
+      "pantry_staple": false
+    },
+    {
+      "name": "milk",
+      "quantity": null,
+      "unit": "tbsp",
+      "preparation": "for brushing top",
+      "aisle": "dairy",
+      "optional": true,
+      "pantry_staple": false
+    }
+  ],
+  "steps": [
+    {
+      "step_number": 1,
+      "title": "Make shortcrust dough",
+      "instruction": "Cut butter into small pieces and rub into flour by hand. Add sugar, salt, and water; knead into a dough.",
+      "timer_min": null
+    },
+    {
+      "step_number": 2,
+      "title": "Chill dough",
+      "instruction": "Place dough in freezer to chill briefly.",
+      "timer_min": 10
+    },
+    {
+      "step_number": 3,
+      "title": "Prepare cherry filling",
+      "instruction": "Mix sour cherries, sugar, salt, and cornstarch until combined.",
+      "timer_min": null
+    },
+    {
+      "step_number": 4,
+      "title": "Roll dough",
+      "instruction": "Divide chilled dough into two portions with a 2:1 ratio. Roll out both portions.",
+      "timer_min": null
+    },
+    {
+      "step_number": 5,
+      "title": "Fill pie",
+      "instruction": "Place larger dough portion in pie dish and add cherry filling.",
+      "timer_min": null
+    },
+    {
+      "step_number": 6,
+      "title": "Cover pie",
+      "instruction": "Top filling with smaller dough portion, allowing dough to overlap where top and bottom meet.",
+      "timer_min": null
+    },
+    {
+      "step_number": 7,
+      "title": "Seal edges",
+      "instruction": "Press edges together with fork tines around the perimeter to seal and create a decorative pattern.",
+      "timer_min": null
+    },
+    {
+      "step_number": 8,
+      "title": "Vent pie",
+      "instruction": "Make a hole in the center of the pie to allow steam to escape during baking.",
+      "timer_min": null
+    },
+    {
+      "step_number": 9,
+      "title": "Bake",
+      "instruction": "Brush the top with milk. Bake in a preheated 170°C (338°F) oven for 40–50 minutes until golden brown.",
+      "timer_min": 45
+    }
+  ],
+  "nutrition_per_serving": null,
+  "tips": [
+    "Keep all dough ingredients cold for a flaky pastry.",
+    "Work quickly when rolling the dough to avoid warming it.",
+    "The hole in the center allows steam to escape, preventing a soggy bottom.",
+    "The fork pattern seals the edges and prevents filling from leaking."
+  ],
+  "needs_review": false,
+  "review_notes": ""
+}
