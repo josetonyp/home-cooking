@@ -245,3 +245,169 @@ input[type="password"] {
     --border: #3b322a;
   }
 }
+
+/* ---- Bottom tab bar ---- */
+.nav-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: space-around;
+  background: var(--cream);
+  border-top: 1px solid var(--border);
+  padding: 0.3rem 0 max(env(safe-area-inset-bottom), 0.3rem);
+  z-index: 10;
+}
+.tab {
+  background: transparent;
+  border: none;
+  padding: 0.55rem 1rem;
+  min-height: 44px;
+  position: relative;
+  color: var(--muted);
+  font-weight: 600;
+  min-width: 100px;
+}
+.tab-active { color: var(--accent); }
+.tab-label { font-size: 0.95rem; }
+.tab-badge {
+  position: absolute;
+  top: 6px;
+  right: 10px;
+  background: var(--accent);
+  color: #fff;
+  min-width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  font-size: 0.7rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+}
+
+/* leave space so content isn't hidden behind the tab bar */
+.screen { padding-bottom: 72px; }
+
+/* ---- Recipe CTAs ---- */
+.cta-row { display: flex; gap: 0.6rem; margin: 1rem 0; flex-wrap: wrap; }
+.cta-row > .primary, .cta-row > .secondary, .cta-row > .ghost { flex: 1; }
+button.secondary {
+  background: var(--paper);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+/* ---- Search multi-select ---- */
+.recipe-card-selected .recipe-card-btn {
+  box-shadow: 0 0 0 2px var(--accent) inset;
+}
+.recipe-card-check {
+  grid-column: 3;
+  display: inline-flex;
+  width: 32px;
+  height: 32px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  background: var(--paper);
+}
+.recipe-card-check.checked { background: var(--accent); color: #fff; border-color: transparent; }
+.recipe-card-btn { grid-template-columns: 90px 1fr auto; }
+.sticky-cta {
+  position: sticky;
+  bottom: 80px;
+  width: 100%;
+  margin-top: 0.5rem;
+  z-index: 5;
+}
+
+/* ---- Supermarket screen ---- */
+.sm-summary { margin-left: auto; }
+.sm-recipes {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+  display: grid;
+  gap: 0.5rem;
+}
+.sm-recipe {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+  padding: 0.55rem 0.75rem;
+  background: var(--cream);
+  border-radius: 10px;
+  align-items: center;
+}
+.sm-recipe-title {
+  text-align: left;
+  background: transparent;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: var(--ink);
+  min-height: auto;
+  text-decoration: underline;
+  text-decoration-color: var(--border);
+}
+.sm-recipe-serv { display: flex; gap: 0.3rem; align-items: center; }
+.sm-serv-value { min-width: 2ch; text-align: center; font-weight: 600; }
+.sm-remove { padding: 0 0.6rem; }
+
+.sm-actions {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+.sm-toggle {
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: center;
+  margin-right: auto;
+}
+
+.sm-groups { display: grid; gap: 1rem; }
+.sm-group { background: var(--cream); border-radius: 10px; padding: 0.6rem 0.75rem; }
+.sm-group-heading {
+  margin: 0 0 0.3rem;
+  font-size: 1rem;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.sm-items { list-style: none; padding: 0; margin: 0; }
+.sm-item { border-bottom: 1px solid var(--border); padding: 0.55rem 0; }
+.sm-item:last-child { border-bottom: none; }
+.sm-item-label {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  cursor: pointer;
+  min-height: 44px;
+}
+.sm-check {
+  width: 24px;
+  height: 24px;
+  accent-color: var(--accent);
+}
+.sm-item-qty { font-weight: 600; min-width: 5em; display: inline-block; }
+.sm-item-name { flex: 1; }
+.sm-checked .sm-item-name,
+.sm-checked .sm-item-qty { text-decoration: line-through; color: var(--muted); }
+.sm-chip-staple,
+.sm-chip-optional,
+.sm-chip-sources {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1px 8px;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+.sm-empty { padding: 2rem 0.5rem; text-align: center; }

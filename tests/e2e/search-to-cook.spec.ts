@@ -67,6 +67,60 @@ test("the wife opens the app and cooks step 2 of a curry", async ({ page, baseUR
   expect(instr.length).toBeGreaterThan(0);
   step("step_2_content_visible");
 
+  // --- STEP 9: navigate back to Search via the bottom tab bar
+  await page.click('[data-testid="tab-search"]');
+  await expect(page.locator("#screen-search")).toBeVisible();
+  step("tab_search");
+
+  // --- STEP 10: enter multi-select mode and tick the first two cards
+  await page.fill("#search-input", "");
+  await page.click('[data-testid="select-toggle"]');
+  const cards = page.locator('[data-testid="recipe-card"]');
+  await expect(cards.first()).toBeVisible();
+  await cards.nth(0).click();
+  await cards.nth(1).click();
+  await expect(page.locator('[data-testid="card-checked"]')).toHaveCount(2);
+  step("selected_two_cards");
+
+  // --- STEP 11: push them into the shopping list
+  await page.click('[data-testid="add-batch"]');
+  step("added_batch_to_supermarket");
+
+  // --- STEP 12: open the Supermarket tab, see both recipes listed
+  await page.click('[data-testid="tab-supermarket"]');
+  await expect(page.locator("#screen-supermarket")).toBeVisible();
+  await expect(page.locator('[data-testid="sm-recipe"]')).toHaveCount(2);
+  step("supermarket_has_two_recipes");
+
+  // --- STEP 13: the aggregated list shows at least one aisle group
+  await expect(page.locator('[data-testid="sm-groups"]')).toBeVisible();
+  const itemCount = await page.locator('[data-testid="sm-item"]').count();
+  expect(itemCount).toBeGreaterThan(0);
+  step("supermarket_aggregates_ingredients");
+
+  // --- STEP 14: tick one ingredient and verify the outstanding count drops
+  const summaryBefore = (await page.locator('[data-testid="sm-summary"]').textContent()) || "";
+  const beforeN = parseInt(summaryBefore.match(/(\d+)/)?.[1] || "0", 10);
+  await page.locator('[data-testid="sm-check"]').first().check();
+  const summaryAfter = (await page.locator('[data-testid="sm-summary"]').textContent()) || "";
+  const afterN = parseInt(summaryAfter.match(/(\d+)/)?.[1] || "0", 10);
+  expect(afterN).toBe(beforeN - 1);
+  step("tick_lowers_outstanding");
+
+  // --- STEP 15: hide pantry staples; the item count can only stay the same or shrink,
+  // never grow — verify the invariant.
+  const itemsBefore = await page.locator('[data-testid="sm-item"]').count();
+  await page.locator('[data-testid="sm-hide-staples"]').check();
+  const itemsAfter = await page.locator('[data-testid="sm-item"]').count();
+  expect(itemsAfter).toBeLessThanOrEqual(itemsBefore);
+  step("hide_pantry_staples_never_grows_list");
+
+  // --- STEP 16: Clear list — the empty state appears
+  page.once("dialog", (d) => d.accept());
+  await page.click('[data-testid="sm-clear-list"]');
+  await expect(page.locator('[data-testid="sm-empty"]')).toBeVisible();
+  step("clear_list_empties_the_tab");
+
   // Final marker — the gate greps for exactly this format
   // eslint-disable-next-line no-console
   console.log(`E2E_PASSED steps=${steps.length}`);

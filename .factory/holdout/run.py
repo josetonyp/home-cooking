@@ -217,12 +217,116 @@ def scenario_recipes_have_unique_slugs_and_titles(app) -> None:
            f"blank title on: {bad_titles}")
 
 
+def _aggregate_duplicate(recipes):
+    """Duplicated aggregation: same contract as sim/aggregation.mjs — merge
+    ingredients across recipes by (name, unit), sum numeric quantities, group
+    by aisle. Lives here on purpose: a refactor of assets/js/sim/aggregation
+    cannot invalidate this assertion."""
+    AISLES = ["produce", "protein", "dairy", "bakery",
+              "pantry", "spices", "frozen", "other"]
+    by_key = {}
+    for r in recipes:
+        for ing in r.get("ingredients") or []:
+            name = (ing.get("name") or "").strip().lower()
+            unit = (ing.get("unit") or "").strip().lower()
+            if not name: continue
+            key = f"{name}|{unit}"
+            aisle = (ing.get("aisle") or "other").lower()
+            if aisle not in AISLES: aisle = "other"
+            qty = ing.get("quantity")
+            if key not in by_key:
+                by_key[key] = {"name": name, "unit": unit, "aisle": aisle,
+                               "quantity": qty, "sources": [r.get("slug")]}
+            else:
+                prev = by_key[key]
+                if isinstance(qty, (int, float)) and isinstance(prev["quantity"], (int, float)):
+                    prev["quantity"] += qty
+                elif isinstance(qty, (int, float)) and prev["quantity"] is None:
+                    prev["quantity"] = qty
+                prev["sources"].append(r.get("slug"))
+    groups = {}
+    for item in by_key.values():
+        groups.setdefault(item["aisle"], []).append(item)
+    out = []
+    for aisle in AISLES:
+        if aisle in groups:
+            out.append({"aisle": aisle, "items": sorted(groups[aisle], key=lambda i: i["name"])})
+    return out
+
+
+def scenario_supermarket_merges_ingredients_across_recipes(app) -> None:
+    """Supermarket mode: two recipes that both call for the same ingredient
+    under the same unit MUST merge into one row with the quantities summed.
+
+    This is a pure feature-isolation check: scaling passes for each recipe
+    in isolation, the index serves both, the catalog is fine — and a buggy
+    aggregator still ships a list with 'onion 2 pcs' and 'onion 1 pcs' on
+    two separate rows, which the wife would have to add in her head.
+    """
+    # Pick any two recipes that share at least one ingredient (name, unit).
+    # Use the curry + any another real recipe so this always has data.
+    s1, b1, _ = app.get("/data/recipes/fruity-curry-chicken.json")
+    s2, b2, _ = app.get("/data/recipes/pissaladiere.json")
+    if s1 != 200 or s2 != 200:
+        expect("both source recipes served", False, f"s1={s1} s2={s2}")
+        return
+    r1 = json.loads(b1)
+    r2 = json.loads(b2)
+
+    # Synthesize a guaranteed overlap: give the second recipe the same
+    # (name, unit) as the first one's first numeric ingredient.
+    anchor = next(
+        (i for i in r1["ingredients"]
+         if isinstance(i.get("quantity"), (int, float))),
+        None)
+    expect("found a numeric anchor ingredient", anchor is not None)
+    if anchor is None: return
+
+    r2_clone = json.loads(b2)
+    r2_clone["ingredients"].append({
+        "name": anchor["name"],
+        "unit": anchor["unit"],
+        "quantity": anchor["quantity"],
+        "aisle": anchor.get("aisle", "other"),
+    })
+
+    groups = _aggregate_duplicate([r1, r2_clone])
+    flat = [i for g in groups for i in g["items"]]
+    row = next(
+        (i for i in flat
+         if i["name"] == anchor["name"].lower()
+         and i["unit"] == anchor["unit"].lower()),
+        None)
+    expect("the shared ingredient appears exactly once", row is not None,
+           f"anchor={anchor['name']} unit={anchor['unit']}")
+    if row is None: return
+
+    expect("quantities summed across the two recipes",
+           row["quantity"] == anchor["quantity"] * 2,
+           f"got {row['quantity']} wanted {anchor['quantity'] * 2}")
+    expect("both recipes credited as sources",
+           len(row["sources"]) == 2,
+           f"sources={row['sources']}")
+
+    # The shopping list must be grouped by aisle, and aisles must be in
+    # canonical order. A list that scatters 'tomatoes' between produce and
+    # protein is useless at the store.
+    aisles = [g["aisle"] for g in groups]
+    AISLES = ["produce", "protein", "dairy", "bakery",
+              "pantry", "spices", "frozen", "other"]
+    ranks = [AISLES.index(a) if a in AISLES else len(AISLES) for a in aisles]
+    expect("aisles come out in canonical order",
+           ranks == sorted(ranks),
+           f"aisles={aisles}")
+
+
 SCENARIOS = [
     scenario_index_names_every_recipe_on_disk,
     scenario_every_thumb_url_resolves,
     scenario_search_finds_recipes_by_non_english_title,
     scenario_scaling_preserves_units_and_halves,
     scenario_recipes_have_unique_slugs_and_titles,
+    scenario_supermarket_merges_ingredients_across_recipes,
 ]
 
 

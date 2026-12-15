@@ -6,8 +6,10 @@ import {
   back,
   allDone,
 } from "../sim/cooking-state.mjs";
+import { navBar } from "./nav-bar.mjs";
 
-export function renderCookingScreen(root, { recipe }, { onExit }) {
+export function renderCookingScreen(root, { recipe }, { onExit, onSelectTab }) {
+  const onTab = onSelectTab || (() => {});
   const state = createCookingState(recipe);
 
   if (state.totalSteps === 0) {
@@ -66,6 +68,7 @@ export function renderCookingScreen(root, { recipe }, { onExit }) {
     stepTitle,
     stepInstr,
     el("div", { class: "cooking-nav" }, [prevBtn, nextBtn]),
+    navBar("cook", { outstanding: 0, onSelect: onTab }),
   ]);
 
   function render() {

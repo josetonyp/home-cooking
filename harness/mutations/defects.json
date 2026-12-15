@@ -40,8 +40,8 @@
     {
       "id": "search-card-click-does-nothing",
       "file": "assets/js/ui/search-screen.mjs",
-      "find": "              onClick: () => onOpen(r.slug),",
-      "replace": "              onClick: () => undefined,",
+      "find": "                  onOpen(r.slug);",
+      "replace": "                  return;",
       "why": "classic UI-dead-click — the card renders, the hover works, the tap registers, nothing navigates; unit tests of the sim never see it because it is DOM wiring, which is exactly why the E2E rung has to exist"
     },
     {
@@ -71,6 +71,13 @@
       "find": "    \"original_title\",",
       "replace": "    \"unused_slot\",",
       "why": "The wife remembers 'karrykylling' but not 'Fruity Curry Chicken'. Stripping original_title from the index means non-English searches return nothing — the catalog becomes English-only without anyone editing a sim module. Unit index-shape tests only assert thumb_url/ingredient_names/needs_review are present; sim unit tests never load the real index; the E2E searches 'chicken' which matches via title + tags. Only the holdout's Danish-original search catches it. This is the mutation M7 was promoted to — the previous version targeted sim/search.mjs, which the holdout's duplicated search algorithm bypassed."
+    },
+    {
+      "id": "aggregation-never-merges-across-recipes",
+      "file": "assets/js/sim/aggregation.mjs",
+      "find": "      if (qty != null && prev.quantity != null) prev.quantity += qty;",
+      "replace": "      if (qty != null && prev.quantity != null) prev.quantity += 0;",
+      "why": "The whole point of the Supermarket mode is adding 'onion 2 pcs' + 'onion 1 pcs' → 'onion 3 pcs'. This mutation keeps the first quantity and silently drops every subsequent contribution. Unit tests of aggregateShoppingList exercise this exact pattern (test_supermarket.mjs 'aggregation merges same name+unit across recipes, sums quantity') so they catch it; nothing in the E2E asserts a specific summed quantity because the flow uses whatever aisles happen to appear. Shipped without the unit test, this would be caught by nobody until the wife noticed her onion count was wrong."
     }
   ]
 }

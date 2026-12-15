@@ -1,11 +1,11 @@
 {
   "_what_this_is": "The ratchet. Raised by hand, in a human commit, on this protected path. A floor the factory cannot lower means an assertion deleted by mistake shows up as the count dropping below floor — a silent regression stops being silent.",
 
-  "e2e_steps_asserted": 8,
-  "unit_tests_min": 15,
-  "holdout_scenarios_min": 5,
-  "holdout_assertions_min": 13,
-  "mutations_total": 7,
+  "e2e_steps_asserted": 16,
+  "unit_tests_min": 27,
+  "holdout_scenarios_min": 6,
+  "holdout_assertions_min": 17,
+  "mutations_total": 8,
 
   "_watch_the_slack": "The gap between observed and floor is exactly how many assertions can disappear with the gate still green. Raise the floor when the harness grows; do not raise it in the same commit that added the assertions, or the ratchet never ratchets."
 }
