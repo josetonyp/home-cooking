@@ -19,7 +19,7 @@
   "image": {
     "url": "images/recipes/classic-cheesecake.webp",
     "thumb_url": "images/recipes/thumbs/classic-cheesecake.webp",
-    "source": "placeholder"
+    "source": "extracted_from_pdf"
   },
   "equipment": [
     "Small springform pan (~14 cm)",

@@ -19,7 +19,7 @@
   "image": {
     "url": "images/recipes/fruity-curry-chicken.webp",
     "thumb_url": "images/recipes/thumbs/fruity-curry-chicken.webp",
-    "source": "placeholder"
+    "source": "extracted_from_pdf"
   },
   "equipment": [
     "Medium pot with lid",
