@@ -1,7 +1,7 @@
 import { el, mount } from "./dom.mjs";
 import { scaleIngredients } from "../sim/scaling.mjs";
 import { navBar } from "./nav-bar.mjs";
-import { DAYS, DAY_LABELS_ES, MEALS, MEAL_LABELS_ES } from "../sim/meal-plan.mjs";
+import { DAYS, DAY_LABELS_ES, MEALS, MEAL_LABELS_ES, slotDate } from "../sim/meal-plan.mjs";
 
 function formatQuantity(qty) {
   if (typeof qty !== "number") return qty;
@@ -9,174 +9,213 @@ function formatQuantity(qty) {
   return qty.toFixed(2).replace(/\.?0+$/, "");
 }
 
+function shortDate(d) {
+  return `${d.getDate()} ${["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"][d.getMonth()]}`;
+}
+
 export function renderRecipeScreen(root, { recipe, supermarket, mealPlan }, { onBack, onStartCooking, onSelectTab }) {
   const baseServings = recipe.servings || 4;
   let currentServings = baseServings;
   let planPickerOpen = false;
+  let planPickerMeal = "lunch";
 
-  const servingsLabel = el(
-    "span",
-    { id: "servings-value", class: "servings-value" },
-    String(currentServings),
-  );
+  // --- ingredients render ---
+  const servingsLabel = el("span", { id: "servings-value", class: "servings-value" }, String(currentServings));
   const ingredientsList = el("ul", { class: "ingredients", id: "ingredients-list" });
 
   function renderIngredients() {
     const scaled = scaleIngredients(recipe.ingredients, baseServings, currentServings);
     ingredientsList.replaceChildren(
       ...scaled.map((i) =>
-        el(
-          "li",
-          { dataset: { ingredient: i.name, testid: "ingredient" } },
-          [
-            el(
-              "span",
-              { class: "ing-qty", dataset: { testid: "ingredient-qty" } },
-              typeof i.quantity === "number"
-                ? `${formatQuantity(i.quantity)} ${i.unit || ""}`.trim()
-                : String(i.quantity),
-            ),
-            " ",
-            el("span", { class: "ing-name" }, i.name),
-            i.preparation ? el("span", { class: "muted" }, ` — ${i.preparation}`) : null,
-          ],
-        ),
-      ),
-    );
+        el("li", { dataset: { ingredient: i.name, testid: "ingredient" } }, [
+          el("span", { class: "ing-qty", dataset: { testid: "ingredient-qty" } },
+             typeof i.quantity === "number"
+               ? `${formatQuantity(i.quantity)} ${i.unit || ""}`.trim()
+               : String(i.quantity)),
+          " ",
+          el("span", { class: "ing-name" }, i.name),
+          i.preparation ? el("span", { class: "muted" }, ` — ${i.preparation}`) : null,
+        ])));
   }
 
   const minus = el("button", {
-    type: "button", class: "servings-btn", id: "servings-minus",
-    "aria-label": "Fewer servings",
-    onClick: () => {
-      if (currentServings > 1) {
-        currentServings -= 1;
-        servingsLabel.textContent = String(currentServings);
-        renderIngredients();
-      }
-    },
+    type: "button", class: "servings-btn", id: "servings-minus", "aria-label": "Fewer servings",
+    onClick: () => { if (currentServings > 1) { currentServings -= 1; servingsLabel.textContent = String(currentServings); renderIngredients(); } },
   }, "−");
-
   const plus = el("button", {
-    type: "button", class: "servings-btn", id: "servings-plus",
-    "aria-label": "More servings",
-    onClick: () => {
-      if (currentServings < 12) {
-        currentServings += 1;
-        servingsLabel.textContent = String(currentServings);
-        renderIngredients();
-      }
-    },
+    type: "button", class: "servings-btn", id: "servings-plus", "aria-label": "More servings",
+    onClick: () => { if (currentServings < 12) { currentServings += 1; servingsLabel.textContent = String(currentServings); renderIngredients(); } },
   }, "+");
 
-  const addBtn = el("button", {
-    type: "button",
-    class: supermarket && supermarket.has(recipe.slug) ? "ghost" : "secondary",
-    id: "add-to-supermarket",
-    dataset: { testid: "add-to-supermarket" },
+  // --- icon-bar: cart, pot, calendar ---
+  const inCart = supermarket && supermarket.has(recipe.slug);
+
+  function iconBtn({ label, testid, children, onClick, active, id }) {
+    return el("button", {
+      type: "button",
+      id,
+      class: `icon-btn ${active ? "icon-btn-active" : ""}`,
+      "aria-label": label,
+      title: label,
+      dataset: { testid },
+      onClick,
+    }, children);
+  }
+
+  // Inline-SVG icon factory — a single-colour stroke icon that inherits currentColor.
+  const svgIcon = (pathD, viewBox = "0 0 24 24") => el("svg", {
+    width: "22", height: "22", viewBox, fill: "none", stroke: "currentColor",
+    "stroke-width": "1.8", "stroke-linecap": "round", "stroke-linejoin": "round",
+    "aria-hidden": "true",
+  }, [el("path", { d: pathD })]);
+
+  const ICON_CART = "M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L21.5 8H6.5M10 21a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm10 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0z";
+  const ICON_POT  = "M3 10h18M4 10v7a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-7M8 6V3M12 6V2M16 6V3";
+  const ICON_CAL  = "M3 7h18M6 3v4M18 3v4M5 7h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2zM8 13h2v2H8zm6 0h2v2h-2z";
+
+  const cartBtn = iconBtn({
+    label: inCart ? "Quitar del Supermercado" : "Añadir al Supermercado",
+    testid: "add-to-supermarket", id: "add-to-supermarket",
+    active: inCart, children: svgIcon(ICON_CART),
     onClick: () => {
       if (!supermarket) return;
-      if (supermarket.has(recipe.slug)) {
-        supermarket.remove(recipe.slug);
-      } else {
-        supermarket.add(recipe.slug, currentServings);
-      }
-      addBtn.textContent = supermarket.has(recipe.slug) ? "In Supermarket · Remove" : "Add to Supermarket";
-      addBtn.className = supermarket.has(recipe.slug) ? "ghost" : "secondary";
+      if (supermarket.has(recipe.slug)) supermarket.remove(recipe.slug);
+      else supermarket.add(recipe.slug, currentServings);
+      rerender();
     },
-  }, supermarket && supermarket.has(recipe.slug) ? "In Supermarket · Remove" : "Add to Supermarket");
+  });
 
-  const startBtn = el("button", {
-    type: "button", class: "primary", id: "start-cooking",
+  const cookBtn = iconBtn({
+    label: "Empezar a cocinar",
+    testid: "start-cooking-icon", id: "start-cooking",
+    children: svgIcon(ICON_POT),
     onClick: () => onStartCooking(recipe.slug),
-  }, "Start Cooking");
+  });
 
-  // Plan-picker: a modal that shows this + next week with only editable slots
-  // tappable. A tap assigns this recipe to that slot and closes the picker.
-  const planBtn = el("button", {
-    type: "button", class: "secondary", id: "add-to-plan",
-    dataset: { testid: "add-to-plan" },
-    disabled: !mealPlan,
-    onClick: () => { planPickerOpen = true; rerender(); },
-  }, "Añadir al plan de la semana");
+  const planBtn = iconBtn({
+    label: "Añadir al plan de la semana",
+    testid: "add-to-plan", id: "add-to-plan",
+    active: planPickerOpen,
+    children: svgIcon(ICON_CAL),
+    onClick: () => { planPickerOpen = !planPickerOpen; rerender(); },
+  });
 
-  function planPickerNode() {
-    if (!planPickerOpen || !mealPlan) return null;
-    const makeGrid = (wk) => {
-      const grid = el("div", { class: "mp-grid mp-grid-mini", dataset: { testid: `plan-pick-grid-${wk}` } });
+  const iconBar = el("div", { class: "action-icons", dataset: { testid: "action-icons" } }, [
+    cartBtn, cookBtn, mealPlan ? planBtn : null,
+  ]);
+
+  // --- "ya está en plan" chips (both editable weeks) ---
+  function plannedChips() {
+    if (!mealPlan) return null;
+    const hits = [];
+    for (const wk of mealPlan.editableWeekKeys()) {
       for (const d of DAYS) for (const m of MEALS) {
-        const editable = mealPlan.canEdit(wk, d);
-        const taken = mealPlan.get(wk, d, m);
-        const label = `${DAY_LABELS_ES[d]} ${MEAL_LABELS_ES[m]}`;
-        const node = el(editable ? "button" : "div", {
-          class: `mp-slot mp-pick ${editable ? "" : "mp-locked"} ${taken ? "mp-filled" : "mp-empty"}`,
-          dataset: { week: wk, day: d, meal: m, testid: `plan-pick-${wk}-${d}-${m}` },
-          ...(editable ? {
-            type: "button",
-            onClick: () => {
-              mealPlan.set(wk, d, m, recipe.slug);
-              planPickerOpen = false;
-              rerender();
-            },
-          } : {}),
-        }, [
-          el("span", { class: "mp-slot-day" }, DAY_LABELS_ES[d]),
-          el("span", { class: "mp-slot-meal" }, MEAL_LABELS_ES[m]),
-          taken
-            ? el("span", { class: "mp-slot-add" }, "ocupado")
-            : el("span", { class: "mp-slot-add" }, editable ? "+" : "🔒"),
-        ]);
-        grid.append(node);
+        if (mealPlan.get(wk, d, m) === recipe.slug) {
+          const dt = slotDate(wk, d);
+          hits.push({ wk, d, m, label: `${DAY_LABELS_ES[d]} ${shortDate(dt)} · ${MEAL_LABELS_ES[m]}` });
+        }
       }
-      return grid;
-    };
-    return el("div", { class: "mp-picker", dataset: { testid: "plan-picker" }, role: "dialog", "aria-modal": "true" }, [
-      el("div", { class: "mp-picker-head" }, [
-        el("span", { class: "mp-picker-title" }, `Añadir "${recipe.title}" al plan`),
-        el("button", { type: "button", class: "ghost",
-          dataset: { testid: "plan-picker-cancel" },
-          onClick: () => { planPickerOpen = false; rerender(); } }, "Cerrar"),
+    }
+    return el("div", { class: "plan-already", dataset: { testid: "plan-already" } }, [
+      el("div", { class: "plan-already-head" }, "Ya en el plan"),
+      hits.length === 0
+        ? el("p", { class: "muted" }, "Sin asignar todavía.")
+        : el("ul", { class: "plan-chips" }, hits.map((h) =>
+            el("li", { class: "plan-chip", dataset: { testid: "plan-already-chip" } }, [
+              el("span", {}, h.label),
+              el("button", {
+                type: "button", class: "ghost plan-chip-remove",
+                "aria-label": `Quitar de ${h.label}`,
+                dataset: { testid: `plan-remove-${h.wk}-${h.d}-${h.m}` },
+                onClick: () => { mealPlan.clear(h.wk, h.d, h.m); rerender(); },
+              }, "×"),
+            ]))),
+    ]);
+  }
+
+  // --- plan picker: meal toggle + day list ---
+  function planPicker() {
+    if (!planPickerOpen || !mealPlan) return null;
+
+    const mealToggle = el("div", { class: "seg-toggle", role: "radiogroup", dataset: { testid: "plan-pick-meal" } },
+      MEALS.map((m) => el("button", {
+        type: "button", class: `seg-opt ${planPickerMeal === m ? "seg-opt-active" : ""}`,
+        role: "radio", "aria-checked": planPickerMeal === m ? "true" : "false",
+        dataset: { testid: `plan-pick-meal-${m}` },
+        onClick: () => { planPickerMeal = m; rerender(); },
+      }, MEAL_LABELS_ES[m])));
+
+    // Build the list of editable (week, day) pairs in chronological order
+    const options = [];
+    for (const wk of mealPlan.editableWeekKeys()) {
+      for (const d of DAYS) {
+        if (!mealPlan.canEdit(wk, d)) continue;
+        const dt = slotDate(wk, d);
+        const already = mealPlan.get(wk, d, planPickerMeal);
+        options.push({ wk, d, dt, already });
+      }
+    }
+
+    const dayList = el("ul", { class: "day-pick-list", dataset: { testid: "plan-pick-days" } },
+      options.map(({ wk, d, dt, already }) => el("li", { class: "day-pick-item" },
+        el("button", {
+          type: "button",
+          class: `day-pick-btn ${already === recipe.slug ? "day-pick-mine" : ""}`,
+          disabled: already && already !== recipe.slug,
+          dataset: { testid: `plan-pick-day-${wk}-${d}` },
+          onClick: () => {
+            mealPlan.set(wk, d, planPickerMeal, recipe.slug);
+            planPickerOpen = false;
+            rerender();
+          },
+        }, [
+          el("span", { class: "dpb-day" }, DAY_LABELS_ES[d]),
+          el("span", { class: "dpb-date" }, shortDate(dt)),
+          already === recipe.slug ? el("span", { class: "dpb-tag" }, "ya aquí")
+            : already ? el("span", { class: "dpb-tag muted" }, "ocupado")
+            : el("span", { class: "dpb-tag muted" }, "libre"),
+        ])))
+    );
+
+    return el("div", { class: "plan-pick-inline", dataset: { testid: "plan-pick-inline" } }, [
+      el("div", { class: "plan-pick-head" }, [
+        el("span", { class: "muted" }, "Elige comida o cena, luego el día:"),
+        mealToggle,
       ]),
-      el("div", { class: "plan-pick-body" }, [
-        el("h3", {}, mealPlan.weekLabel(mealPlan.currentWeekKey())),
-        makeGrid(mealPlan.currentWeekKey()),
-        el("h3", {}, mealPlan.weekLabel(mealPlan.nextWeekKey())),
-        makeGrid(mealPlan.nextWeekKey()),
+      dayList,
+    ]);
+  }
+
+  // --- sidebar (right) at wide screens, inline (below hero) on mobile ---
+  function sidebar() {
+    return el("aside", { class: "recipe-aside", dataset: { testid: "recipe-aside" } }, [
+      el("div", { class: "servings-control" }, [
+        el("span", { class: "muted" }, "Raciones"), minus, servingsLabel, plus,
       ]),
+      iconBar,
+      planPicker(),
+      plannedChips(),
     ]);
   }
 
   const backBtn = el("button",
-    { type: "button", class: "ghost", id: "back-to-search", onClick: onBack },
-    "← Search");
+    { type: "button", class: "ghost", id: "back-to-search", onClick: onBack }, "← Search");
 
   const outstanding = supermarket ? supermarket.size() : 0;
 
   const screen = el("section", { class: "screen screen-recipe", id: "screen-recipe" }, [
     backBtn,
-    el("img", {
-      class: "hero",
-      src: (recipe.image && recipe.image.url) || "",
-      alt: "",
-      loading: "lazy",
-    }),
-    el("h1", { class: "recipe-title" }, recipe.title),
-    recipe.description ? el("p", { class: "recipe-desc" }, recipe.description) : null,
-    el("div", { class: "servings-control" }, [
-      el("span", { class: "muted" }, "Servings"),
-      minus,
-      servingsLabel,
-      plus,
+    el("div", { class: "recipe-main" }, [
+      el("img", { class: "hero", src: (recipe.image && recipe.image.url) || "", alt: "", loading: "lazy" }),
+      el("h1", { class: "recipe-title" }, recipe.title),
+      recipe.description ? el("p", { class: "recipe-desc" }, recipe.description) : null,
+      el("h2", {}, "Ingredientes"),
+      ingredientsList,
+      recipe.needs_review
+        ? el("p", { class: "needs-review" }, "Esta receta está marcada para revisión — ver notas en el JSON de origen.")
+        : null,
     ]),
-    el("div", { class: "cta-row" }, [addBtn, startBtn]),
-    mealPlan ? planBtn : null,
-    el("h2", {}, "Ingredients"),
-    ingredientsList,
-    recipe.needs_review
-      ? el("p", { class: "needs-review" },
-          "This recipe is flagged for review — see notes in the source JSON.")
-      : null,
-    planPickerNode(),
+    sidebar(),
     navBar("search", { outstanding, onSelect: onSelectTab || (() => {}) }),
   ]);
 
