@@ -1,19 +1,20 @@
 :root {
-  /* Refined family-cookbook palette — editorial × vintage analog */
-  --paper: #f5ecd7;              /* page */
-  --cream: #faf5e6;              /* raised surfaces (cards, buttons) */
-  --ink: #2a241a;                /* body text — AAA contrast */
-  --muted: #7a6f5f;              /* secondary text */
-  --accent: #a0522d;             /* sienna, the family-recipe burnt orange */
-  --accent-soft: #c67a4a;        /* hover + lighter touches */
-  --teal: #4a7b7c;               /* muted teal — cooking "current step", chip accent */
-  --sage: #6b7d4c;               /* kitchen sage — veg / vegan diet state */
-  --border: #e3d8be;
-  --rule: #d9c89a;               /* hand-drawn divider colour */
+  /* Natasha's-Kitchen-inspired farmhouse palette */
+  --paper: #e8e5dd;              /* off-white page */
+  --cream: #f3f1ec;              /* slightly lighter raised surface */
+  --ink: #0c0a08;                /* near-black body — AAA */
+  --muted: #5a5b50;              /* secondary text on paper (≥4.8:1) */
+  --accent: #2a3723;             /* deep forest green — primary / CTA */
+  --accent-soft: #4a5e3f;        /* hover + lighter touches */
+  --teal: #2a3723;               /* re-map legacy token to forest */
+  --sage: #b9bba8;               /* soft sage — chips, borders, outlines */
+  --wheat: #dcbc98;              /* warm wheat — highlights, meat chip */
+  --border: #cfd1c2;             /* sage-tinted border */
+  --rule: #b9bba8;               /* dashed rule colour */
   --shadow-paper:
-    0 1px 0 rgba(42, 36, 26, 0.04),
-    0 2px 6px rgba(42, 36, 26, 0.06),
-    0 10px 20px -8px rgba(42, 36, 26, 0.08);
+    0 1px 0 rgba(12, 10, 8, 0.05),
+    0 2px 8px rgba(12, 10, 8, 0.07),
+    0 14px 28px -10px rgba(12, 10, 8, 0.12);
   --max-width: 720px;
   color-scheme: light dark;
 
@@ -949,3 +950,98 @@ button.secondary {
   border-radius: 10px; padding: 0.4rem 0.75rem; margin-bottom: 0.75rem;
 }
 .sm-global-value { min-width: 2ch; text-align: center; font-weight: 700; color: var(--accent); }
+
+/* ---- Natasha's-Kitchen flavour: airy hierarchy, image-forward ---- */
+
+/* Deep-forest primary buttons + wheat accents */
+button.primary {
+  background: var(--accent);
+  color: var(--paper);
+  border-color: transparent;
+  letter-spacing: 0.02em;
+}
+button.primary:hover:not(:disabled) {
+  background: var(--accent-soft);
+}
+button.secondary {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+/* Tighter, editorial type hierarchy with a forest-green display heading */
+h1 {
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  color: var(--accent);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+h2 {
+  font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+  color: var(--accent);
+}
+.recipe-title {
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  color: var(--ink);
+}
+
+/* Image-first recipe cards (lose the horizontal thumb look at mobile) */
+.thumb { background: var(--sage); }
+.hero  { background: var(--sage); }
+
+/* Diet chip colour-coding retuned to new palette (meat = wheat,
+ * fish = forest, veg/vegan = sage) */
+[data-chip="meat"].chip-active        { background: var(--wheat); color: var(--ink);  border-color: transparent; }
+[data-chip="fish"].chip-active        { background: var(--accent); color: var(--paper); border-color: transparent; }
+[data-chip="vegetarian"].chip-active  { background: var(--sage);  color: var(--ink);  border-color: transparent; }
+[data-chip="vegan"].chip-active       { background: #8a9d6f;      color: var(--ink);  border-color: transparent; }
+
+/* Replace the hand-drawn swash with a clean forest underline — closer to
+ * Natasha's airy editorial feel. */
+.screen-recipe > h2::after,
+.sm-group-heading::after {
+  background: none;
+  width: 42px;
+  height: 2px;
+  margin-top: 6px;
+  content: "";
+  display: block;
+  background-color: var(--accent);
+  opacity: 0.8;
+  border-radius: 1px;
+}
+
+/* Softer paper texture (she doesn't do grain — keep it smooth) */
+body { background-image: none; }
+
+/* Supermarket groups: cleaner card style */
+.sm-group {
+  background: var(--cream);
+  border: 1px solid var(--border);
+}
+.sm-group-heading { color: var(--accent); border-bottom-color: var(--sage); }
+
+/* Drop cap in forest green */
+.recipe-desc::first-letter { color: var(--accent); }
+
+/* Tab bar: forest for active, wheat count badge */
+.tab-active { color: var(--accent); font-weight: 700; }
+.tab-badge  { background: var(--wheat); color: var(--ink); }
+
+/* Dark mode retuned to the new palette */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0c0a08;
+    --cream: #15130f;
+    --ink: #e8e5dd;
+    --muted: #b9bba8;
+    --accent: #cfe0b8;           /* lift forest for contrast on dark */
+    --accent-soft: #a8be8a;
+    --sage: #3a4733;
+    --wheat: #dcbc98;
+    --border: #2a2a24;
+    --rule: #3a4733;
+  }
+  button.primary { color: var(--paper); }
+  body { background-image: none; }
+}
