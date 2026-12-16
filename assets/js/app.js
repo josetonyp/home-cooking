@@ -53,13 +53,24 @@ async function main() {
   ]);
   document.title = config.title;
 
+  // The PIN is client-side obfuscation on a public repo (MISSION invariant #2),
+  // not real auth — so remembering a successful unlock in localStorage is
+  // equivalent to remembering that she already typed a 4-digit code visible
+  // in the source anyway. The stored value is the PIN itself so that changing
+  // config.pin invalidates the memory (new PIN != stored) and re-prompts.
+  const PIN_MEMORY_KEY = "home_cooking:pin_unlocked_with";
+  const rememberedPin = (() => {
+    try { return window.localStorage.getItem(PIN_MEMORY_KEY); } catch { return null; }
+  })();
+  const startUnlocked = rememberedPin && rememberedPin === String(config.pin);
+
   const state = {
     config,
     index,
     recipeCache: new Map(),
     supermarket: createSupermarketStore({ storage: window.localStorage }),
     mealPlan: createMealPlanStore({ storage: window.localStorage }),
-    unlocked: false,
+    unlocked: !!startUnlocked,
     // Remember where she wanted to go if she was deep-linking into a recipe
     // and had to unlock first.
     pendingRoute: parseHash(),
@@ -150,6 +161,7 @@ async function main() {
 
   function onUnlocked() {
     state.unlocked = true;
+    try { window.localStorage.setItem(PIN_MEMORY_KEY, String(state.config.pin)); } catch {}
     // After unlock, either honour the deep link in the URL or default to Search.
     const target = state.pendingRoute || { name: "search" };
     navigate(target, { replace: true });
@@ -164,8 +176,12 @@ async function main() {
   const initialRoute = parseHash();
   history.replaceState(initialRoute, "", hashFor(initialRoute));
 
-  // Always start at PIN; onUnlocked will route to the desired screen.
-  renderPinScreen(root, { configuredPin: state.config.pin }, onUnlocked);
+  if (state.unlocked) {
+    // Already-authenticated session — go straight to the requested route.
+    void renderRoute(initialRoute);
+  } else {
+    renderPinScreen(root, { configuredPin: state.config.pin }, onUnlocked);
+  }
 }
 
 main().catch((err) => {
