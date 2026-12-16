@@ -104,8 +104,9 @@ async function main() {
         {
           onSelectTab: selectTab,
           onOpenRecipe: (slug) => navigate({ name: "recipe", slug }),
-          onBuildCart: () => {
-            for (const slug of state.mealPlan.uniqueSlugs()) {
+          onBuildCart: (weekKey) => {
+            const k = weekKey || state.mealPlan.nextWeekKey();
+            for (const slug of state.mealPlan.uniqueSlugs(k)) {
               state.supermarket.add(slug, 4);
             }
             navigate({ name: "supermarket" });
@@ -126,7 +127,7 @@ async function main() {
       if (!recipe) return navigate({ name: "search" }, { replace: true });
       renderRecipeScreen(
         root,
-        { recipe, supermarket: state.supermarket },
+        { recipe, supermarket: state.supermarket, mealPlan: state.mealPlan },
         {
           onBack: () => history.back(),
           onStartCooking: (s) => navigate({ name: "cook", slug: s }),

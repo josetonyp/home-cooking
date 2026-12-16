@@ -1,54 +1,87 @@
 import { el, mount } from "./dom.mjs";
 import { navBar } from "./nav-bar.mjs";
 import { searchRecipes } from "../sim/search.mjs";
-import { DAYS, DAY_LABELS, MEALS, MEAL_LABELS } from "../sim/meal-plan.mjs";
+import { DAYS, DAY_LABELS_ES, MEALS, MEAL_LABELS_ES } from "../sim/meal-plan.mjs";
 
-export function renderMealPlanScreen(root, { index, mealPlan, supermarket, loadRecipe },
+export function renderMealPlanScreen(root, { index, mealPlan, supermarket },
                                       { onSelectTab, onOpenRecipe, onBuildCart }) {
-  // Resolve slug → light summary from the index for the card label
   const byIdx = new Map();
   for (const r of index.recipes || []) byIdx.set(r.slug, r);
 
-  let pickingSlot = null;   // { day, meal } when the picker is open
+  let pickingSlot = null;     // { weekKey, day, meal }
   let pickerQuery = "";
 
   const screen = el("section", { class: "screen screen-mealplan", id: "screen-mealplan" }, []);
 
-  function slotNode(day, meal) {
-    const slug = mealPlan.get(day, meal);
+  function slotNode(weekKey, day, meal) {
+    const slug = mealPlan.get(weekKey, day, meal);
+    const editable = mealPlan.canEdit(weekKey, day);
     const summary = slug ? byIdx.get(slug) : null;
     const base = {
-      class: `mp-slot ${slug ? "mp-filled" : "mp-empty"}`,
-      dataset: { day, meal, testid: `mp-slot-${day}-${meal}` },
+      class: `mp-slot ${slug ? "mp-filled" : "mp-empty"} ${editable ? "" : "mp-locked"}`,
+      dataset: { week: weekKey, day, meal, testid: `mp-slot-${weekKey}-${day}-${meal}` },
     };
+
+    const dayLabel = el("span", { class: "mp-slot-day" }, DAY_LABELS_ES[day]);
+    const mealLabel = el("span", { class: "mp-slot-meal" }, MEAL_LABELS_ES[meal]);
+
     if (!slug) {
+      if (!editable) {
+        return el("div", base, [dayLabel, mealLabel, el("span", { class: "mp-slot-lock" }, "—")]);
+      }
       return el("button", {
-        ...base,
-        type: "button",
-        "aria-label": `Add recipe for ${DAY_LABELS[day]} ${MEAL_LABELS[meal]}`,
-        onClick: () => { pickingSlot = { day, meal }; render(); },
-      }, [
-        el("span", { class: "mp-slot-day" }, DAY_LABELS[day]),
-        el("span", { class: "mp-slot-meal" }, MEAL_LABELS[meal]),
-        el("span", { class: "mp-slot-add" }, "+ Add"),
-      ]);
+        ...base, type: "button",
+        "aria-label": `Añadir receta — ${DAY_LABELS_ES[day]} ${MEAL_LABELS_ES[meal]}`,
+        onClick: () => { pickingSlot = { weekKey, day, meal }; render(); },
+      }, [dayLabel, mealLabel, el("span", { class: "mp-slot-add" }, "+ Añadir")]);
     }
-    return el("div", base, [
-      el("span", { class: "mp-slot-day" }, DAY_LABELS[day]),
-      el("span", { class: "mp-slot-meal" }, MEAL_LABELS[meal]),
+
+    const children = [
+      dayLabel, mealLabel,
       el("button", {
-        type: "button",
-        class: "mp-slot-title",
-        "aria-label": `Open ${summary?.title || slug}`,
+        type: "button", class: "mp-slot-title",
+        "aria-label": `Abrir ${summary?.title || slug}`,
         onClick: () => onOpenRecipe(slug),
       }, summary?.title || slug),
-      el("button", {
-        type: "button",
-        class: "ghost mp-slot-remove",
-        "aria-label": `Remove recipe from ${DAY_LABELS[day]} ${MEAL_LABELS[meal]}`,
-        dataset: { testid: `mp-remove-${day}-${meal}` },
-        onClick: () => { mealPlan.clear(day, meal); render(); },
-      }, "×"),
+    ];
+    if (editable) {
+      children.push(el("button", {
+        type: "button", class: "ghost mp-slot-remove",
+        "aria-label": `Quitar receta`,
+        onClick: () => { mealPlan.clear(weekKey, day, meal); render(); },
+      }, "×"));
+    } else {
+      children.push(el("span", { class: "mp-slot-lock", title: "Día pasado" }, "🔒"));
+    }
+    return el("div", base, children);
+  }
+
+  function weekBlock(weekKey) {
+    const grid = el("div", { class: "mp-grid", dataset: { week: weekKey, testid: `mp-grid-${weekKey}` } });
+    for (const d of DAYS) for (const m of MEALS) grid.append(slotNode(weekKey, d, m));
+    const filled = mealPlan.filledCount(weekKey);
+    return el("section", { class: "mp-week", dataset: { week: weekKey } }, [
+      el("h2", { class: "mp-week-title" }, mealPlan.weekLabel(weekKey)),
+      el("p", { class: "muted" }, `${filled} / 14 recetas asignadas`),
+      grid,
+      el("div", { class: "mp-actions" }, [
+        el("button", {
+          type: "button", class: "primary",
+          dataset: { testid: `mp-build-cart-${weekKey}` },
+          disabled: filled === 0,
+          onClick: () => onBuildCart(weekKey),
+        }, filled === 0 ? "Elige recetas primero" : `Construir la lista de la compra (${filled})`),
+        el("button", {
+          type: "button", class: "ghost",
+          dataset: { testid: `mp-reset-${weekKey}` },
+          onClick: () => {
+            if (filled === 0 || confirm("¿Vaciar los días editables de esta semana?")) {
+              mealPlan.resetWeek(weekKey);
+              render();
+            }
+          },
+        }, "Vaciar días editables"),
+      ]),
     ]);
   }
 
@@ -57,7 +90,7 @@ export function renderMealPlanScreen(root, { index, mealPlan, supermarket, loadR
     const results = searchRecipes(index, pickerQuery).slice(0, 30);
     const input = el("input", {
       type: "search", autocomplete: "off",
-      placeholder: "Search a recipe to assign…",
+      placeholder: "Busca una receta para asignar…",
       dataset: { testid: "mp-picker-input" },
       value: pickerQuery,
       onInput: (e) => { pickerQuery = e.target.value; render(); },
@@ -68,7 +101,7 @@ export function renderMealPlanScreen(root, { index, mealPlan, supermarket, loadR
           type: "button", class: "mp-picker-btn",
           dataset: { slug: r.slug, testid: "mp-picker-result" },
           onClick: () => {
-            mealPlan.set(pickingSlot.day, pickingSlot.meal, r.slug);
+            mealPlan.set(pickingSlot.weekKey, pickingSlot.day, pickingSlot.meal, r.slug);
             pickingSlot = null; pickerQuery = "";
             render();
           },
@@ -76,51 +109,27 @@ export function renderMealPlanScreen(root, { index, mealPlan, supermarket, loadR
           el("img", { class: "thumb-s", src: r.thumb_url || "", alt: "", loading: "lazy" }),
           el("span", {}, r.title),
         ]))));
-    const title = `${DAY_LABELS[pickingSlot.day]} · ${MEAL_LABELS[pickingSlot.meal]}`;
+    const title = `${mealPlan.weekLabel(pickingSlot.weekKey)} · ${DAY_LABELS_ES[pickingSlot.day]} ${MEAL_LABELS_ES[pickingSlot.meal]}`;
     return el("div", { class: "mp-picker", dataset: { testid: "mp-picker" }, role: "dialog", "aria-modal": "true" }, [
       el("div", { class: "mp-picker-head" }, [
         el("span", { class: "mp-picker-title" }, title),
         el("button", { type: "button", class: "ghost",
           dataset: { testid: "mp-picker-cancel" },
-          onClick: () => { pickingSlot = null; pickerQuery = ""; render(); } }, "Cancel"),
+          onClick: () => { pickingSlot = null; pickerQuery = ""; render(); } }, "Cancelar"),
       ]),
       input, list,
     ]);
   }
 
   function render() {
-    const filled = mealPlan.filledCount();
-    const grid = el("div", { class: "mp-grid", dataset: { testid: "mp-grid" } });
-    for (const d of DAYS) {
-      for (const m of MEALS) grid.append(slotNode(d, m));
-    }
-
+    const outstanding = supermarket.size();
     screen.replaceChildren(
-      el("header", { class: "app-header" }, [
-        el("h1", {}, "Meal plan"),
-        el("span", { class: "muted", dataset: { testid: "mp-filled-count" } },
-          `${filled} / 14 slots filled`),
-      ]),
-      el("p", { class: "muted" }, "Pick lunch and dinner for each day of the week. Saved locally — survives refresh."),
-      grid,
-      el("div", { class: "mp-actions" }, [
-        el("button", {
-          type: "button", class: "primary", dataset: { testid: "mp-build-cart" },
-          disabled: filled === 0,
-          onClick: () => onBuildCart(),
-        }, filled === 0 ? "Pick recipes first" : `Build shopping list (${filled})`),
-        el("button", {
-          type: "button", class: "ghost", dataset: { testid: "mp-reset" },
-          onClick: () => {
-            if (filled === 0 || confirm("Clear the whole week?")) {
-              mealPlan.reset();
-              render();
-            }
-          },
-        }, "Reset week"),
-      ]),
+      el("header", { class: "app-header" }, [el("h1", {}, "Plan semanal")]),
+      el("p", { class: "muted" }, "La semana en curso: los días pasados están bloqueados. La semana que viene está abierta para planificar la compra."),
+      weekBlock(mealPlan.currentWeekKey()),
+      weekBlock(mealPlan.nextWeekKey()),
       pickerNode(),
-      navBar("mealplan", { outstanding: supermarket.size(), onSelect: onSelectTab }),
+      navBar("mealplan", { outstanding, onSelect: onSelectTab }),
     );
   }
 
