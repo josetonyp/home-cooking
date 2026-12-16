@@ -110,6 +110,41 @@ export async function renderSupermarketScreen(root, { store, loadRecipe }, { onS
           ])))
     : el("p", { class: "muted" }, scaled.length ? "Everything is pantry already — toggle off “Hide pantry staples” to see those." : "");
 
+  // --- global servings control: applies the same count to every recipe
+  // in the list in one tap. Per-recipe +/- still works for fine-tuning.
+  const globalServings = el("div", {
+    class: "sm-global-servings", dataset: { testid: "sm-global-servings" },
+  }, [
+    el("span", { class: "muted" }, "Servings for all"),
+    el("button", {
+      type: "button", class: "servings-btn",
+      dataset: { testid: "sm-global-minus" },
+      "aria-label": "Fewer servings for every recipe",
+      onClick: () => {
+        for (const slug of Object.keys(entries)) {
+          const cur = Math.max(1, (entries[slug]?.servings || 4) - 1);
+          store.setServings(slug, cur);
+        }
+        rerender();
+      },
+    }, "−"),
+    el("span", { class: "sm-global-value", dataset: { testid: "sm-global-value" } },
+       scaled.length ? String(Math.round(
+         scaled.reduce((s, r) => s + (r.servings || 4), 0) / scaled.length)) : "—"),
+    el("button", {
+      type: "button", class: "servings-btn",
+      dataset: { testid: "sm-global-plus" },
+      "aria-label": "More servings for every recipe",
+      onClick: () => {
+        for (const slug of Object.keys(entries)) {
+          const cur = Math.min(12, (entries[slug]?.servings || 4) + 1);
+          store.setServings(slug, cur);
+        }
+        rerender();
+      },
+    }, "+"),
+  ]);
+
   // --- actions
   const hideToggle = el("label", { class: "sm-toggle" }, [
     el("input", {
@@ -145,6 +180,7 @@ export async function renderSupermarketScreen(root, { store, loadRecipe }, { onS
       summary,
     ]),
     recipeChips,
+    scaled.length ? globalServings : null,
     actions,
     groupsList,
     navBar("supermarket", { outstanding, onSelect: onSelectTab }),

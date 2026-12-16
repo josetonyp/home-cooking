@@ -4,6 +4,8 @@ import { renderRecipeScreen } from "./ui/recipe-screen.mjs";
 import { renderCookingScreen } from "./ui/cooking-screen.mjs";
 import { renderSupermarketScreen } from "./ui/supermarket-screen.mjs";
 import { createSupermarketStore } from "./sim/supermarket-state.mjs";
+import { renderMealPlanScreen } from "./ui/meal-plan-screen.mjs";
+import { createMealPlanStore } from "./sim/meal-plan.mjs";
 
 const root = document.getElementById("app");
 
@@ -27,6 +29,7 @@ function parseHash() {
   const raw = (window.location.hash || "").replace(/^#/, "");
   if (!raw || raw === "/") return { name: "search" };
   if (raw === "/supermarket") return { name: "supermarket" };
+  if (raw === "/mealplan") return { name: "mealplan" };
   const r = raw.match(/^\/recipe\/(.+)$/);
   if (r) return { name: "recipe", slug: decodeURIComponent(r[1]) };
   const c = raw.match(/^\/cook\/(.+)$/);
@@ -37,6 +40,7 @@ function parseHash() {
 function hashFor(route) {
   if (route.name === "search") return "#/";
   if (route.name === "supermarket") return "#/supermarket";
+  if (route.name === "mealplan") return "#/mealplan";
   if (route.name === "recipe") return `#/recipe/${encodeURIComponent(route.slug)}`;
   if (route.name === "cook") return `#/cook/${encodeURIComponent(route.slug)}`;
   return "#/";
@@ -54,6 +58,7 @@ async function main() {
     index,
     recipeCache: new Map(),
     supermarket: createSupermarketStore({ storage: window.localStorage }),
+    mealPlan: createMealPlanStore({ storage: window.localStorage }),
     unlocked: false,
     // Remember where she wanted to go if she was deep-linking into a recipe
     // and had to unlock first.
@@ -90,6 +95,21 @@ async function main() {
         {
           onOpen: (slug) => navigate({ name: "recipe", slug }),
           onSelectTab: selectTab,
+        },
+      );
+    } else if (route.name === "mealplan") {
+      renderMealPlanScreen(
+        root,
+        { index: state.index, mealPlan: state.mealPlan, supermarket: state.supermarket, loadRecipe },
+        {
+          onSelectTab: selectTab,
+          onOpenRecipe: (slug) => navigate({ name: "recipe", slug }),
+          onBuildCart: () => {
+            for (const slug of state.mealPlan.uniqueSlugs()) {
+              state.supermarket.add(slug, 4);
+            }
+            navigate({ name: "supermarket" });
+          },
         },
       );
     } else if (route.name === "supermarket") {

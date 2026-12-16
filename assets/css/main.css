@@ -871,3 +871,81 @@ button.secondary {
   }
   .recipe-desc { color: #e9ddc2; }
 }
+
+/* ---- Meal plan screen ---- */
+.mp-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+@media (min-width: 720px) { .mp-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 1080px) { .mp-grid { grid-template-columns: repeat(7, 1fr); } }
+.mp-slot {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 0.25rem;
+  padding: 0.6rem 0.65rem;
+  min-height: 110px;
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: var(--shadow-paper);
+  cursor: pointer;
+}
+.mp-slot.mp-empty { color: var(--muted); }
+.mp-slot.mp-filled { cursor: default; }
+.mp-slot-day { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; }
+.mp-slot-meal { font-size: 0.8rem; color: var(--muted); }
+.mp-slot-add { font-size: 0.95rem; color: var(--ink); align-self: center; justify-self: center; }
+.mp-slot-title {
+  background: transparent; border: none; padding: 0; text-align: left;
+  font: inherit; color: var(--ink); min-height: auto; cursor: pointer;
+  text-decoration: underline; text-decoration-color: var(--rule);
+}
+.mp-slot-remove {
+  min-height: 30px; padding: 0 0.5rem; font-size: 0.9rem;
+  justify-self: end; margin-top: 0.25rem;
+}
+.mp-actions { display: flex; gap: 0.5rem; margin-top: 1rem; flex-wrap: wrap; }
+.mp-actions > .primary { flex: 1; }
+
+/* Picker (modal-ish, inline) */
+.mp-picker {
+  position: fixed; inset: 0; z-index: 20;
+  background: rgba(42, 36, 26, 0.5);
+  display: grid; grid-template-rows: auto 1fr; padding: 1rem;
+  overflow: auto;
+}
+.mp-picker > * { background: var(--paper); }
+.mp-picker-head {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 0.75rem 1rem; border-radius: 10px 10px 0 0;
+  max-width: 560px; margin: 0 auto; width: 100%;
+}
+.mp-picker-title { font-family: "Iowan Old Style", Palatino, Georgia, serif; font-size: 1.1rem; }
+.mp-picker input[type="search"] {
+  max-width: 560px; margin: 0 auto 0.5rem; display: block;
+  border-radius: 0;
+}
+.mp-picker-list {
+  list-style: none; padding: 0.5rem 1rem 2rem;
+  max-width: 560px; margin: 0 auto; width: 100%;
+  border-radius: 0 0 10px 10px;
+}
+.mp-picker-item { padding: 0.3rem 0; }
+.mp-picker-btn {
+  width: 100%; display: flex; gap: 0.6rem; align-items: center;
+  background: var(--cream); border: 1px solid var(--border);
+  padding: 0.4rem 0.6rem; text-align: left;
+}
+.thumb-s { width: 48px; height: 48px; object-fit: cover; border-radius: 6px; background: var(--border); }
+
+/* Supermarket global servings control */
+.sm-global-servings {
+  display: flex; align-items: center; gap: 0.5rem;
+  background: var(--cream); border: 1px solid var(--border);
+  border-radius: 10px; padding: 0.4rem 0.75rem; margin-bottom: 0.75rem;
+}
+.sm-global-value { min-width: 2ch; text-align: center; font-weight: 700; color: var(--accent); }
