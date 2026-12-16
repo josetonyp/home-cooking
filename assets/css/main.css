@@ -1173,3 +1173,45 @@ body { background-image: none; }
 @media (min-width: 1080px) {
   .screen-recipe { grid-template-columns: minmax(0, 1.7fr) minmax(300px, 1fr); max-width: 1200px; }
 }
+
+/* ---- Top nav override (replaces bottom-fixed behavior) ---- */
+.nav-bar.nav-bar-top {
+  position: sticky; top: 0; bottom: auto;
+  padding: 0.3rem 0.75rem;
+  border-top: none;
+  border-bottom: 1px solid var(--border);
+  background: rgba(243, 241, 236, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 20;
+  justify-content: center;
+  gap: 0.25rem;
+}
+@media (prefers-color-scheme: dark) {
+  .nav-bar.nav-bar-top { background: rgba(21, 19, 15, 0.9); }
+}
+.nav-bar-top .tab {
+  min-width: 0;
+  padding: 0.35rem 0.75rem;
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  position: relative;
+}
+.tab-icon {
+  display: inline-flex; width: 20px; height: 20px;
+  align-items: center; justify-content: center;
+  color: inherit;
+}
+.tab-icon svg { display: block; }
+.nav-bar-top .tab-label { font-size: 0.9rem; }
+@media (max-width: 420px) {
+  /* Very narrow phones: labels under icons for tap targets */
+  .nav-bar-top .tab { flex-direction: column; gap: 0.1rem; padding: 0.3rem 0.5rem; min-height: 48px; }
+  .nav-bar-top .tab-label { font-size: 0.72rem; }
+}
+
+/* Screens no longer need bottom padding reserved for a fixed nav */
+.screen { padding-bottom: 1rem; }
+
+/* icon-glyph wrap in recipe action icons also inherits currentColor */
+.icon-glyph { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; }
+.icon-glyph svg { display: block; }

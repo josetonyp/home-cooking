@@ -62,12 +62,13 @@ export function renderRecipeScreen(root, { recipe, supermarket, mealPlan }, { on
     }, children);
   }
 
-  // Inline-SVG icon factory — a single-colour stroke icon that inherits currentColor.
-  const svgIcon = (pathD, viewBox = "0 0 24 24") => el("svg", {
-    width: "22", height: "22", viewBox, fill: "none", stroke: "currentColor",
-    "stroke-width": "1.8", "stroke-linecap": "round", "stroke-linejoin": "round",
-    "aria-hidden": "true",
-  }, [el("path", { d: pathD })]);
+  // Inline-SVG icon — createElement("svg") would make a plain HTMLElement
+  // without the SVG namespace, so the path never renders. innerHTML lets
+  // the browser's parser pick up the SVG namespace correctly.
+  const svgIcon = (pathD, vb = "0 0 24 24") => el("span", {
+    class: "icon-glyph", "aria-hidden": "true",
+    innerHTML: `<svg width="22" height="22" viewBox="${vb}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${pathD}"/></svg>`,
+  });
 
   const ICON_CART = "M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L21.5 8H6.5M10 21a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm10 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0z";
   const ICON_POT  = "M3 10h18M4 10v7a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-7M8 6V3M12 6V2M16 6V3";
