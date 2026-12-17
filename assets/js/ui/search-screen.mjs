@@ -1,6 +1,7 @@
 import { el, mount } from "./dom.mjs";
 import { filterRecipes, facetCounts, cuisinesByFrequency } from "../sim/filters.mjs";
 import { DIET_LABELS, DIET_ORDER } from "../sim/diet.mjs";
+import { pageSizeFor, totalPages, clampPage, sliceForPage } from "../sim/pagination.mjs";
 import { navBar } from "./nav-bar.mjs";
 
 const CUISINE_CHIP_LIMIT = 8;   // shown as chips; rest live under "More…"
@@ -12,6 +13,8 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
   const cuisineSet = new Set();    // multi-select across cuisines
   let showAllCuisines = false;
   let query = "";
+  let page = 0;
+  let pageSize = pageSizeFor(typeof window !== "undefined" ? window.innerWidth : 0);
 
   const input = el("input", {
     type: "search",
@@ -21,6 +24,7 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
   });
 
   const list = el("ul", { class: "recipe-list", id: "recipe-list" });
+  const pager = el("nav", { class: "pager", dataset: { testid: "pager" }, hidden: true });
   const dietRow = el("div", { class: "chip-row", dataset: { testid: "diet-chips" } });
   const cuisineRow = el("div", { class: "chip-row", dataset: { testid: "cuisine-chips" } });
   const resultsSummary = el("p", { class: "muted results-summary", dataset: { testid: "results-summary" } }, "");
@@ -82,7 +86,7 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
         class: `chip ${active ? "chip-active" : ""}`,
         dataset: { chip: key, kind, testid: `chip-${kind}-${key}` },
         "aria-pressed": active ? "true" : "false",
-        onClick: () => { onToggle(); refresh(); },
+        onClick: () => { onToggle(); page = 0; refresh(); },
       },
       [
         el("span", { class: "chip-label" }, label),
@@ -148,6 +152,41 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
     }
 
     cuisineRow.replaceChildren(...chips);
+  }
+
+  function renderPager(total) {
+    const pages = totalPages(total, pageSize);
+    if (pages <= 1) {
+      pager.hidden = true;
+      pager.replaceChildren();
+      return;
+    }
+    pager.hidden = false;
+    const prev = el("button", {
+      type: "button",
+      class: "pager-btn",
+      dataset: { testid: "pager-prev" },
+      disabled: page === 0,
+      onClick: () => {
+        page = clampPage(page - 1, total, pageSize);
+        refresh();
+      },
+    }, "‹ Prev");
+    const next = el("button", {
+      type: "button",
+      class: "pager-btn",
+      dataset: { testid: "pager-next" },
+      disabled: page >= pages - 1,
+      onClick: () => {
+        page = clampPage(page + 1, total, pageSize);
+        refresh();
+      },
+    }, "Next ›");
+    const label = el("span", {
+      class: "pager-label",
+      dataset: { testid: "pager-label" },
+    }, `Page ${page + 1} of ${pages}`);
+    pager.replaceChildren(prev, label, next);
   }
 
   function renderList(results) {
@@ -220,6 +259,7 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
 
   function refresh() {
     const results = filteredResults();
+    page = clampPage(page, results.length, pageSize);
     const { byDiet, byCuisine } = facetCounts(index, {
       query,
       diets: [...dietSet],
@@ -227,7 +267,8 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
     });
     renderDietChips(byDiet);
     renderCuisineChips(byCuisine);
-    renderList(results);
+    renderList(sliceForPage(results, page, pageSize));
+    renderPager(results.length);
     // Cart icon reflects BOTH roles: shows the running recipe count AND the
     // select-mode state (accent-coloured when selecting; neutral otherwise).
     cartCount.textContent = String(supermarket.size());
@@ -255,12 +296,13 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
 
   input.addEventListener("input", () => {
     query = input.value;
+    page = 0;
     refresh();
   });
 
   const clearFiltersBtn = el("button", {
     type: "button", class: "ghost chip-clear", dataset: { testid: "clear-filters" },
-    onClick: () => { dietSet.clear(); cuisineSet.clear(); refresh(); },
+    onClick: () => { dietSet.clear(); cuisineSet.clear(); page = 0; refresh(); },
   }, "Clear filters");
 
   const filterToggle = el("button", {
@@ -296,6 +338,7 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
     el("div", { class: "filter-header" }, [filterToggle, resultsSummary]),
     filtersPanel,
     list,
+    pager,
     addBatchBtn,
     navBar("search", { outstanding, onSelect: onSelectTab }),
   ]);
@@ -303,4 +346,15 @@ export function renderSearchScreen(root, { index, supermarket }, { onOpen, onSel
   mount(root, screen);
   refresh();
   input.focus();
+
+  if (typeof window !== "undefined") {
+    window.addEventListener("resize", () => {
+      const next = pageSizeFor(window.innerWidth);
+      if (next !== pageSize) {
+        pageSize = next;
+        page = 0;
+        refresh();
+      }
+    });
+  }
 }

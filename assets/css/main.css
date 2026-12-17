@@ -382,13 +382,42 @@ button.secondary {
 }
 .recipe-card-check.checked { background: var(--accent); color: #fff; border-color: transparent; }
 .recipe-card-btn { grid-template-columns: 90px 1fr auto; }
+/* Multi-select CTA: pinned above the bottom nav so Playwright (and the
+ * shopper) can always reach it, regardless of scroll position or how many
+ * cards the current page renders. `hidden` collapses it via display:none
+ * so it doesn't eat taps when select-mode is off. */
 .sticky-cta {
-  position: sticky;
-  bottom: 80px;
-  width: 100%;
-  margin-top: 0.5rem;
-  z-index: 5;
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+  width: min(calc(100% - 2rem), var(--max-width));
+  margin: 0;
+  z-index: 15;
+  box-shadow: var(--shadow-paper);
 }
+.sticky-cta[hidden] { display: none; }
+
+/* Pager under the recipe list — kept slim; only shows when needed */
+.pager {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.75rem 0 1rem;
+}
+.pager[hidden] { display: none; }
+.pager-btn {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  color: var(--ink);
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  min-height: 40px;
+  font: inherit;
+}
+.pager-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.pager-label { color: var(--muted); font-size: 0.9rem; }
 
 /* ---- Supermarket screen ---- */
 .sm-summary { margin-left: auto; }
