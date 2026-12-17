@@ -1215,3 +1215,20 @@ body { background-image: none; }
 /* icon-glyph wrap in recipe action icons also inherits currentColor */
 .icon-glyph { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; }
 .icon-glyph svg { display: block; }
+
+/* ---- Fix: top nav anclada al viewport (no depende del DOM order) ---- */
+.nav-bar.nav-bar-top {
+  position: fixed; top: 0; left: 0; right: 0;
+  bottom: auto;
+}
+.screen { padding-top: 64px; }
+@media (max-width: 420px) { .screen { padding-top: 76px; } }
+/* En la rejilla del Recipe (wide) cancelamos el 'grid-area: nav' por si quedaba */
+.screen-recipe > .nav-bar { grid-area: auto; position: fixed; }
+
+/* Paginación controles */
+.pager {
+  display: flex; gap: 0.5rem; align-items: center; justify-content: center;
+  padding: 1rem 0 0.5rem;
+}
+.pager .page-info { color: var(--muted); font-size: 0.9rem; min-width: 6rem; text-align: center; }
