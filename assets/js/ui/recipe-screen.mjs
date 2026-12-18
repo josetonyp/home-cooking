@@ -108,7 +108,19 @@ export function renderRecipeScreen(
     testid: "add-to-plan", id: "add-to-plan",
     active: vs.planPickerOpen,
     children: svgIcon(ICON_CAL),
-    onClick: () => { vs.planPickerOpen = !vs.planPickerOpen; rerender(); },
+    onClick: () => {
+      vs.planPickerOpen = !vs.planPickerOpen;
+      rerender();
+      // On mobile the sidebar sits far below the recipe body, so the picker
+      // opens off-screen and the tap looks like a no-op. Bring it into view.
+      if (vs.planPickerOpen) {
+        requestAnimationFrame(() => {
+          document
+            .querySelector('[data-testid="plan-pick-inline"]')
+            ?.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      }
+    },
   });
 
   const iconBar = el("div", { class: "action-icons", dataset: { testid: "action-icons" } }, [
