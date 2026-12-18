@@ -39,6 +39,17 @@ test("the wife opens the app and cooks step 2 of a curry", async ({ page, baseUR
   await expect(page.locator(".recipe-title")).toContainText("Curry Chicken");
   step("recipe_opened");
 
+  // --- STEP 4b: the "Añadir al plan" icon opens the day picker (regression
+  // test for the rerender-wipes-local-state bug — the picker's open-flag
+  // used to live in a closure that rerender() replaced on every click).
+  await page.click('[data-testid="add-to-plan"]');
+  await expect(page.locator('[data-testid="plan-pick-inline"]')).toBeVisible();
+  await expect(page.locator('[data-testid^="plan-pick-day-"]').first()).toBeVisible();
+  // Close it so the rest of the journey continues from a clean state.
+  await page.click('[data-testid="add-to-plan"]');
+  await expect(page.locator('[data-testid="plan-pick-inline"]')).toHaveCount(0);
+  step("plan_picker_opens");
+
   // --- STEP 5: scale servings down to 2 and assert rice re-computed
   await page.click("#servings-minus"); // 4 → 3
   await page.click("#servings-minus"); // 3 → 2
@@ -197,6 +208,19 @@ test("the wife opens the app and cooks step 2 of a curry", async ({ page, baseUR
   await expect(page.locator('[data-testid="step-counter"]')).toBeVisible();
   await expect(page.locator('[data-testid="all-steps"]')).toHaveCount(0);
   step("cooking_back_to_stepwise");
+
+  // --- STEP 25: Plan tab shows 4 week blocks, each week groups its 7 days
+  // into day-cards, and each week has an "Añadir todo a la compra" button.
+  await page.click('[data-testid="tab-mealplan"]');
+  await expect(page.locator("#screen-mealplan")).toBeVisible();
+  const weekGrids = await page.locator('[data-testid^="mp-grid-"]').count();
+  expect(weekGrids).toBe(4);
+  // Each of those grids should contain 7 day-cards.
+  const firstGrid = page.locator('[data-testid^="mp-grid-"]').first();
+  await expect(firstGrid.locator('[data-testid^="mp-day-"]')).toHaveCount(7);
+  const buildButtons = await page.locator('[data-testid^="mp-build-cart-"]').count();
+  expect(buildButtons).toBe(4);
+  step("mealplan_four_week_day_cards");
 
   // Final marker — the gate greps for exactly this format
   // eslint-disable-next-line no-console

@@ -903,42 +903,61 @@ button.secondary {
 }
 
 /* ---- Meal plan screen ---- */
-.mp-grid {
+.mp-week-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr;
   gap: 0.5rem;
   margin: 1rem 0;
 }
-@media (min-width: 720px) { .mp-grid { grid-template-columns: repeat(4, 1fr); } }
-@media (min-width: 1080px) { .mp-grid { grid-template-columns: repeat(7, 1fr); } }
-.mp-slot {
+@media (min-width: 720px) { .mp-week-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1080px) { .mp-week-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 1400px) { .mp-week-grid { grid-template-columns: repeat(7, 1fr); } }
+.mp-day {
   display: grid;
-  grid-template-rows: auto auto 1fr auto;
-  gap: 0.25rem;
-  padding: 0.6rem 0.65rem;
-  min-height: 110px;
+  grid-template-rows: auto auto auto;
+  gap: 0.4rem;
+  padding: 0.65rem 0.75rem 0.75rem;
   background: var(--cream);
   border: 1px solid var(--border);
   border-radius: 10px;
-  text-align: left;
   box-shadow: var(--shadow-paper);
+}
+.mp-day-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  border-bottom: 1px dashed var(--rule); padding-bottom: 0.35rem;
+}
+.mp-day-name { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; }
+.mp-day-date { font-size: 0.8rem; }
+.mp-day-locked { opacity: 0.65; }
+.mp-slot {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  gap: 0.4rem;
+  align-items: center;
+  padding: 0.35rem 0.4rem;
+  min-height: 42px;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-align: left;
   cursor: pointer;
+  font: inherit;
+  color: var(--ink);
 }
 .mp-slot.mp-empty { color: var(--muted); }
 .mp-slot.mp-filled { cursor: default; }
-.mp-slot-day { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; }
-.mp-slot-meal { font-size: 0.8rem; color: var(--muted); }
-.mp-slot-add { font-size: 0.95rem; color: var(--ink); align-self: center; justify-self: center; }
+.mp-slot-meal { font-size: 0.75rem; color: var(--muted); font-weight: 600; letter-spacing: 0.02em; }
+.mp-slot-add { font-size: 0.9rem; color: var(--ink); }
 .mp-slot-title {
   background: transparent; border: none; padding: 0; text-align: left;
   font: inherit; color: var(--ink); min-height: auto; cursor: pointer;
   text-decoration: underline; text-decoration-color: var(--rule);
 }
 .mp-slot-remove {
-  min-height: 30px; padding: 0 0.5rem; font-size: 0.9rem;
-  justify-self: end; margin-top: 0.25rem;
+  min-height: 28px; padding: 0 0.45rem; font-size: 0.9rem;
 }
-.mp-actions { display: flex; gap: 0.5rem; margin-top: 1rem; flex-wrap: wrap; }
+.mp-week-count { margin: -0.25rem 0 0.25rem; }
+.mp-actions { display: flex; gap: 0.5rem; margin-top: 0.75rem; flex-wrap: wrap; }
 .mp-actions > .primary { flex: 1; }
 
 /* Picker (modal-ish, inline) */

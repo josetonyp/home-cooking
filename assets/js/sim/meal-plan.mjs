@@ -75,7 +75,11 @@ export function createMealPlanStore({ storage = null, today = new Date() } = {})
   // Treat the legacy plan as the current week.
   const currentMonday = mondayOf(today);
   const currentKey = weekKey(currentMonday);
-  const nextKey = weekKey(addDays(currentMonday, 7));
+  // Four editable weeks: current + 3 ahead. Jose plans up to a month out, with
+  // past days still locked read-only by canEditSlot. nextKey kept as an alias
+  // for the second week (legacy callers rely on it).
+  const editableKeys = [0, 1, 2, 3].map((n) => weekKey(addDays(currentMonday, 7 * n)));
+  const nextKey = editableKeys[1];
 
   if (data && !data.weeks && data.slots) {
     data = { weeks: { [currentKey]: { slots: data.slots, updated: data.updated } } };
@@ -96,8 +100,7 @@ export function createMealPlanStore({ storage = null, today = new Date() } = {})
     if (storage) storage.setItem(KEY, JSON.stringify(data));
   }
 
-  ensureWeek(currentKey);
-  ensureWeek(nextKey);
+  for (const k of editableKeys) ensureWeek(k);
   persist();
 
   function stamp(k) { data.weeks[k].updated = new Date().toISOString(); }
@@ -105,7 +108,7 @@ export function createMealPlanStore({ storage = null, today = new Date() } = {})
   return {
     currentWeekKey: () => currentKey,
     nextWeekKey: () => nextKey,
-    editableWeekKeys: () => [currentKey, nextKey],
+    editableWeekKeys: () => [...editableKeys],
     knownWeekKeys: () => Object.keys(data.weeks).sort(),
     weekLabel(k) {
       const [y, m, d] = k.split("-").map(Number);
@@ -115,6 +118,8 @@ export function createMealPlanStore({ storage = null, today = new Date() } = {})
       let prefix = "Semana del";
       if (k === currentKey) prefix = "Esta semana —";
       else if (k === nextKey) prefix = "La semana que viene —";
+      else if (k === editableKeys[2]) prefix = "En dos semanas —";
+      else if (k === editableKeys[3]) prefix = "En tres semanas —";
       return `${prefix} ${fmt(base)} – ${fmt(end)}`;
     },
     slots(k) { ensureWeek(k); return { ...data.weeks[k].slots }; },

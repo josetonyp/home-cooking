@@ -13,18 +13,28 @@ function shortDate(d) {
   return `${d.getDate()} ${["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"][d.getMonth()]}`;
 }
 
-export function renderRecipeScreen(root, { recipe, supermarket, mealPlan }, { onBack, onStartCooking, onSelectTab }) {
+export function renderRecipeScreen(
+  root,
+  { recipe, supermarket, mealPlan },
+  { onBack, onStartCooking, onSelectTab },
+  viewState,
+) {
   const baseServings = recipe.servings || 4;
-  let currentServings = baseServings;
-  let planPickerOpen = false;
-  let planPickerMeal = "lunch";
+  // View-state has to survive rerender() — this function re-executes top-to-bottom on
+  // every refresh. Without a persisted holder, planPickerOpen snaps back to false on
+  // the very next tick, so the picker never actually opens. Pass the same object by
+  // reference through rerender to keep transient UI state alive.
+  const vs = viewState || {};
+  if (vs.currentServings == null) vs.currentServings = baseServings;
+  if (vs.planPickerOpen == null) vs.planPickerOpen = false;
+  if (vs.planPickerMeal == null) vs.planPickerMeal = "lunch";
 
   // --- ingredients render ---
-  const servingsLabel = el("span", { id: "servings-value", class: "servings-value" }, String(currentServings));
+  const servingsLabel = el("span", { id: "servings-value", class: "servings-value" }, String(vs.currentServings));
   const ingredientsList = el("ul", { class: "ingredients", id: "ingredients-list" });
 
   function renderIngredients() {
-    const scaled = scaleIngredients(recipe.ingredients, baseServings, currentServings);
+    const scaled = scaleIngredients(recipe.ingredients, baseServings, vs.currentServings);
     ingredientsList.replaceChildren(
       ...scaled.map((i) =>
         el("li", { dataset: { ingredient: i.name, testid: "ingredient" } }, [
@@ -40,11 +50,11 @@ export function renderRecipeScreen(root, { recipe, supermarket, mealPlan }, { on
 
   const minus = el("button", {
     type: "button", class: "servings-btn", id: "servings-minus", "aria-label": "Fewer servings",
-    onClick: () => { if (currentServings > 1) { currentServings -= 1; servingsLabel.textContent = String(currentServings); renderIngredients(); } },
+    onClick: () => { if (vs.currentServings > 1) { vs.currentServings -= 1; servingsLabel.textContent = String(vs.currentServings); renderIngredients(); } },
   }, "−");
   const plus = el("button", {
     type: "button", class: "servings-btn", id: "servings-plus", "aria-label": "More servings",
-    onClick: () => { if (currentServings < 12) { currentServings += 1; servingsLabel.textContent = String(currentServings); renderIngredients(); } },
+    onClick: () => { if (vs.currentServings < 12) { vs.currentServings += 1; servingsLabel.textContent = String(vs.currentServings); renderIngredients(); } },
   }, "+");
 
   // --- icon-bar: cart, pot, calendar ---
@@ -81,7 +91,7 @@ export function renderRecipeScreen(root, { recipe, supermarket, mealPlan }, { on
     onClick: () => {
       if (!supermarket) return;
       if (supermarket.has(recipe.slug)) supermarket.remove(recipe.slug);
-      else supermarket.add(recipe.slug, currentServings);
+      else supermarket.add(recipe.slug, vs.currentServings);
       rerender();
     },
   });
@@ -96,9 +106,9 @@ export function renderRecipeScreen(root, { recipe, supermarket, mealPlan }, { on
   const planBtn = iconBtn({
     label: "Añadir al plan de la semana",
     testid: "add-to-plan", id: "add-to-plan",
-    active: planPickerOpen,
+    active: vs.planPickerOpen,
     children: svgIcon(ICON_CAL),
-    onClick: () => { planPickerOpen = !planPickerOpen; rerender(); },
+    onClick: () => { vs.planPickerOpen = !vs.planPickerOpen; rerender(); },
   });
 
   const iconBar = el("div", { class: "action-icons", dataset: { testid: "action-icons" } }, [
@@ -136,14 +146,14 @@ export function renderRecipeScreen(root, { recipe, supermarket, mealPlan }, { on
 
   // --- plan picker: meal toggle + day list ---
   function planPicker() {
-    if (!planPickerOpen || !mealPlan) return null;
+    if (!vs.planPickerOpen || !mealPlan) return null;
 
     const mealToggle = el("div", { class: "seg-toggle", role: "radiogroup", dataset: { testid: "plan-pick-meal" } },
       MEALS.map((m) => el("button", {
-        type: "button", class: `seg-opt ${planPickerMeal === m ? "seg-opt-active" : ""}`,
-        role: "radio", "aria-checked": planPickerMeal === m ? "true" : "false",
+        type: "button", class: `seg-opt ${vs.planPickerMeal === m ? "seg-opt-active" : ""}`,
+        role: "radio", "aria-checked": vs.planPickerMeal === m ? "true" : "false",
         dataset: { testid: `plan-pick-meal-${m}` },
-        onClick: () => { planPickerMeal = m; rerender(); },
+        onClick: () => { vs.planPickerMeal = m; rerender(); },
       }, MEAL_LABELS_ES[m])));
 
     // Build the list of editable (week, day) pairs in chronological order
@@ -152,7 +162,7 @@ export function renderRecipeScreen(root, { recipe, supermarket, mealPlan }, { on
       for (const d of DAYS) {
         if (!mealPlan.canEdit(wk, d)) continue;
         const dt = slotDate(wk, d);
-        const already = mealPlan.get(wk, d, planPickerMeal);
+        const already = mealPlan.get(wk, d, vs.planPickerMeal);
         options.push({ wk, d, dt, already });
       }
     }
@@ -165,8 +175,8 @@ export function renderRecipeScreen(root, { recipe, supermarket, mealPlan }, { on
           disabled: already && already !== recipe.slug,
           dataset: { testid: `plan-pick-day-${wk}-${d}` },
           onClick: () => {
-            mealPlan.set(wk, d, planPickerMeal, recipe.slug);
-            planPickerOpen = false;
+            mealPlan.set(wk, d, vs.planPickerMeal, recipe.slug);
+            vs.planPickerOpen = false;
             rerender();
           },
         }, [
@@ -220,7 +230,7 @@ export function renderRecipeScreen(root, { recipe, supermarket, mealPlan }, { on
     navBar("search", { outstanding, onSelect: onSelectTab || (() => {}) }),
   ]);
 
-  function rerender() { renderRecipeScreen(root, { recipe, supermarket, mealPlan }, { onBack, onStartCooking, onSelectTab }); }
+  function rerender() { renderRecipeScreen(root, { recipe, supermarket, mealPlan }, { onBack, onStartCooking, onSelectTab }, vs); }
 
   mount(root, screen);
   renderIngredients();
