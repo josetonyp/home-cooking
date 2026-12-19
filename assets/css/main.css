@@ -1138,9 +1138,24 @@ body { background-image: none; }
   box-shadow: var(--shadow-paper);
   transition: background var(--t-fast), color var(--t-fast), transform var(--t-fast);
 }
-.icon-btn:hover:not(:disabled) { background: var(--paper); border-color: var(--accent-soft); }
-.icon-btn-active { background: var(--accent); color: var(--paper); border-color: transparent; }
+/* Touch screens keep :hover on the last-tapped element, which used to paint
+   --paper over an active button whose icon is also --paper. */
+@media (hover: hover) {
+  .icon-btn:hover:not(:disabled) { background: var(--paper); border-color: var(--accent-soft); }
+}
+.icon-btn.icon-btn-active,
+.icon-btn.icon-btn-active:hover:not(:disabled) { background: var(--accent); color: var(--paper); border-color: transparent; }
 .icon-btn:active:not(:disabled) { transform: translateY(1px); }
+
+.cart-added-inline {
+  margin-top: 0.75rem; padding: 0.75rem;
+  display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-start;
+  background: var(--cream); border: 1px solid var(--border); border-radius: 12px;
+}
+.cart-added-text { margin: 0; font-weight: 600; color: var(--ink); }
+
+/* scrollIntoView targets: clear the fixed top nav (64px, 76px ≤420px). */
+.plan-pick-inline, .cart-added-inline { scroll-margin-top: 88px; }
 
 /* Plan-already chips */
 .plan-already { margin-top: 1rem; }

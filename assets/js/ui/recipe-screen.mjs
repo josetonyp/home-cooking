@@ -28,6 +28,7 @@ export function renderRecipeScreen(
   if (vs.currentServings == null) vs.currentServings = baseServings;
   if (vs.planPickerOpen == null) vs.planPickerOpen = false;
   if (vs.planPickerMeal == null) vs.planPickerMeal = "lunch";
+  if (vs.cartNoticeOpen == null) vs.cartNoticeOpen = false;
 
   // --- ingredients render ---
   const servingsLabel = el("span", { id: "servings-value", class: "servings-value" }, String(vs.currentServings));
@@ -66,10 +67,21 @@ export function renderRecipeScreen(
       id,
       class: `icon-btn ${active ? "icon-btn-active" : ""}`,
       "aria-label": label,
+      "aria-pressed": active ? "true" : "false",
       title: label,
       dataset: { testid },
       onClick,
     }, children);
+  }
+
+  // Sidebar sits below the recipe body on mobile, so anything opened from the
+  // icon bar lands off-screen and the tap looks like a no-op without this.
+  function scrollToTestid(testid, block = "nearest") {
+    requestAnimationFrame(() => {
+      document
+        .querySelector(`[data-testid="${testid}"]`)
+        ?.scrollIntoView({ behavior: "smooth", block });
+    });
   }
 
   // Inline-SVG icon — createElement("svg") would make a plain HTMLElement
@@ -90,9 +102,16 @@ export function renderRecipeScreen(
     active: inCart, children: svgIcon(ICON_CART),
     onClick: () => {
       if (!supermarket) return;
-      if (supermarket.has(recipe.slug)) supermarket.remove(recipe.slug);
-      else supermarket.add(recipe.slug, vs.currentServings);
+      if (supermarket.has(recipe.slug)) {
+        supermarket.remove(recipe.slug);
+        vs.cartNoticeOpen = false;
+      } else {
+        supermarket.add(recipe.slug, vs.currentServings);
+        vs.cartNoticeOpen = true;
+        vs.planPickerOpen = false;
+      }
       rerender();
+      if (vs.cartNoticeOpen) scrollToTestid("cart-added-inline");
     },
   });
 
@@ -110,18 +129,24 @@ export function renderRecipeScreen(
     children: svgIcon(ICON_CAL),
     onClick: () => {
       vs.planPickerOpen = !vs.planPickerOpen;
+      if (vs.planPickerOpen) vs.cartNoticeOpen = false;
       rerender();
-      // On mobile the sidebar sits far below the recipe body, so the picker
-      // opens off-screen and the tap looks like a no-op. Bring it into view.
-      if (vs.planPickerOpen) {
-        requestAnimationFrame(() => {
-          document
-            .querySelector('[data-testid="plan-pick-inline"]')
-            ?.scrollIntoView({ behavior: "smooth", block: "start" });
-        });
-      }
+      if (vs.planPickerOpen) scrollToTestid("plan-pick-inline", "start");
     },
   });
+
+  function cartNotice() {
+    if (!vs.cartNoticeOpen || !supermarket || !supermarket.has(recipe.slug)) return null;
+    const servings = supermarket.list()[recipe.slug].servings;
+    return el("div", { class: "cart-added-inline", role: "status", dataset: { testid: "cart-added-inline" } }, [
+      el("p", { class: "cart-added-text" }, `✓ Añadida a la compra · ${servings} raciones`),
+      el("button", {
+        type: "button", class: "secondary",
+        dataset: { testid: "cart-go-to-list" },
+        onClick: () => (onSelectTab || (() => {}))("supermarket"),
+      }, "Ver lista de la compra →"),
+    ]);
+  }
 
   const iconBar = el("div", { class: "action-icons", dataset: { testid: "action-icons" } }, [
     cartBtn, cookBtn, mealPlan ? planBtn : null,
@@ -216,6 +241,7 @@ export function renderRecipeScreen(
         el("span", { class: "muted" }, "Raciones"), minus, servingsLabel, plus,
       ]),
       iconBar,
+      cartNotice(),
       planPicker(),
       plannedChips(),
     ]);
